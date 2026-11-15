@@ -1,0 +1,28 @@
+{
+  "final_test_A07": {
+    "confirmed_by_A": false,
+    "confirmed_by_B": false,
+    "config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+    "protocol_manifest_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+    "checkpoints": [
+      {
+        "training_seed": 0,
+        "path": "checkpoints/seed_0/best.pt",
+        "sha256": "b86f2737517d2daa092ae54fd52fa52ab79b0691537054594ebf38b8da2caba4"
+      },
+      {
+        "training_seed": 1,
+        "path": "checkpoints/seed_1/best.pt",
+        "sha256": "7ea2b05a3363b44156eb785d09f69feee6132ddd5b51397f09c7af009f32d6ae"
+      },
+      {
+        "training_seed": 2,
+        "path": "checkpoints/seed_2/best.pt",
+        "sha256": "af0ec795b32c2b93dce237af695acefd6bb1bc68b70c2bc5cb7dc4f44c0b21ab"
+      }
+    ],
+    "mixture_weights_sha256": "bfb28af155261b885a9957a8956ff064de3cc503eb2ad01b7bde8d93f4e7ae5c",
+    "confirmed_at": null,
+    "notes": "Proposal only. Both approvals remain false; record actual agreement before final test."
+  }
+}

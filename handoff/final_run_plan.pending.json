@@ -1,0 +1,72 @@
+{
+  "status": "DRAFT_PENDING_JOINT_A07_NOT_AUTHORIZATION",
+  "source_repository": "1215025737-glitch/seven-model-dqn",
+  "source_commit": "77b92e9519cdb2f9c686ec5c1e003d6dd44c53ae",
+  "config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+  "protocol_manifest_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+  "test_manifest_path": "artifacts/protocol/test_episodes.json",
+  "test_manifest_sha256": "b53679e908958272e98f7076e6a35c46ee7b23b334b9cfe6b24267817dce62d4",
+  "methods": [
+    "fixed_0",
+    "fixed_1",
+    "fixed_2",
+    "fixed_3",
+    "fixed_4",
+    "fixed_5",
+    "fixed_6",
+    "uniform_affordable",
+    "reserve_random",
+    "static_mixture",
+    "reserve_mean_greedy",
+    "dqn"
+  ],
+  "checkpoints": [
+    {
+      "training_seed": 0,
+      "path": "checkpoints/seed_0/best.pt",
+      "sha256": "b86f2737517d2daa092ae54fd52fa52ab79b0691537054594ebf38b8da2caba4"
+    },
+    {
+      "training_seed": 1,
+      "path": "checkpoints/seed_1/best.pt",
+      "sha256": "7ea2b05a3363b44156eb785d09f69feee6132ddd5b51397f09c7af009f32d6ae"
+    },
+    {
+      "training_seed": 2,
+      "path": "checkpoints/seed_2/best.pt",
+      "sha256": "af0ec795b32c2b93dce237af695acefd6bb1bc68b70c2bc5cb7dc4f44c0b21ab"
+    }
+  ],
+  "mixture_weights_path": "artifacts/baseline_validation_v1/mixture_weights.json",
+  "mixture_weights_sha256": "bfb28af155261b885a9957a8956ff064de3cc503eb2ad01b7bde8d93f4e7ae5c",
+  "expected_final_rows": 400,
+  "frozen_file_hashes": {
+    "config_frozen.json": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+    "artifacts/protocol/protocol_manifest.json": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+    "artifacts/protocol/val_episodes.json": "7a2feb98e67e5591b728707d9f64464a143eac89e4664707d5b677337f228f3b",
+    "artifacts/protocol/test_episodes.json": "b53679e908958272e98f7076e6a35c46ee7b23b334b9cfe6b24267817dce62d4",
+    "artifacts/protocol/training_means.json": "5e078438c713cc5cff9a860ea5c001920ea863d54a62ed0e1c686115fd67614f",
+    "artifacts/baseline_validation_v1/mixture_weights.json": "bfb28af155261b885a9957a8956ff064de3cc503eb2ad01b7bde8d93f4e7ae5c",
+    "data/train.jsonl": "ee5c699bad8c996fb55a51afe9cb29d5bdf80c9f660338a4e4fb1b6fc47525db",
+    "data/val.jsonl": "b9d2f0741d2c8d2c334bab55266cdee08595cc284e2ce965885eec1a35801544",
+    "data/test.jsonl": "99c10bf4dcd66a011e737cfb675f20018caca024482c9e9dcd02c5378437e89f",
+    "src/dqn_agent.py": "77fae235f1ad3ad13eba10a7255a6447b0295c636625cef6b2d62abd2d3ff30b",
+    "src/train_dqn.py": "8bfe6031d238b8e8655df75d271799b1cc67254f3f4cc5847d87b9c34578689c",
+    "src/evaluate_multi.py": "d3a776df0e7798adc330ff96d7e6ff14910b2c31776b25d80b2b1fadd6cd3267",
+    "src/multi_model_env.py": "d1057c28820faba23676ae7f09f3a98b28b197e6be5f31732e42f3ff66a24304",
+    "src/baselines_multi.py": "f6ee6e64d2397f4824a32ca1480208b36a4a66bdb38fff008a1e724ff73b6289",
+    "src/summarize_results.py": "96df2fc8bea4cbdf436ab8d52b5ad4a2e39818a1030a8f4139acb3c77a784536",
+    "tools/protocol_lib.py": "9416d1309640bc425fc5e7d089ca690a4f02b2807642463264cf2caadbaa9f75",
+    "interfaces/contracts.py": "4a7a93efccf8d995d5a84c53af9b9ec12ad161ca910df5426c104fac1dba1cd2",
+    "interfaces/episode_result.schema.json": "30664688e137339b8d86bcf1771d046ec899393812fb8bba31fa82f38efc8fe6",
+    "checkpoints/seed_0/best.pt": "b86f2737517d2daa092ae54fd52fa52ab79b0691537054594ebf38b8da2caba4",
+    "checkpoints/seed_1/best.pt": "7ea2b05a3363b44156eb785d09f69feee6132ddd5b51397f09c7af009f32d6ae",
+    "checkpoints/seed_2/best.pt": "af0ec795b32c2b93dce237af695acefd6bb1bc68b70c2bc5cb7dc4f44c0b21ab"
+  },
+  "notes": [
+    "This file proposes exact artifacts for the next discussion; it records no approval.",
+    "Do not use final test performance to change model selection, costs, weights or checkpoints.",
+    "Current evaluate_multi.py CLI supports fixed_0 validation only; final matrix runner remains B task.",
+    "Validation helper does not authorize or execute final testing."
+  ]
+}

@@ -26,6 +26,25 @@ python -B src/evaluate_multi.py --config config_frozen.json --mode baselines --s
 
 如果 `python` 指向系统别名，在 VS Code 选好解释器，或把命令开头换成 `& '解释器完整路径'`。复跑评估时使用新的输出目录。
 
+## 统一评估和 A07
+
+阶段 5、6 的三份权重与静态混合概率由 [待确认运行计划](handoff/final_run_plan.pending.json) 固定。以下命令在项目根目录的 VS Code PowerShell 中运行。使用现有 Python 和 PyTorch，评估在 CPU 上运行。
+
+```powershell
+python -X utf8 -B src/run_frozen_evaluation.py --split val --plan handoff/final_run_plan.pending.json --output results/validation/full_v1
+```
+
+每次使用新输出目录。完整矩阵为 20 次运行、400 个回合、40,000 条逐题记录。输出包括合并的 `episodes.csv`、各次运行的 CSV 和 JSONL、带运行计划哈希及 Git 提交的 `run.json` 和 `summary/comparison.html`。
+
+双人核对三份权重、静态混合、配置和测试清单后，把双方实际同意的时间与来源记录到 `agreements.json` 的 `final_test_A07`，并将共同核对的计划保存为 `artifacts/final_run_plan.json`。[待确认示例](handoff/A07.pending.example.json) 中的两个确认值均为 false。A07 的文件哈希必须与计划及实际文件一致。
+
+```powershell
+python -X utf8 -B src/run_frozen_evaluation.py --split test --plan artifacts/final_run_plan.json --check-only
+python -X utf8 -B src/run_frozen_evaluation.py --split test --plan artifacts/final_run_plan.json --output results/test/final_v1
+```
+
+先通过第一条命令，再执行第二条。正式测试交回合并成绩、20 组逐题轨迹和运行记录、双方确认的 A07、最终计划及实际代码提交。
+
 ## 两人协作
 
 首次用 GitHub 私有仓库的 HTTPS 地址克隆。工作前更新 `main`，为这一项任务创建分支，然后通过 Pull Request 合并。
