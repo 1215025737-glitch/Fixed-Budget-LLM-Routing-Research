@@ -1,5 +1,16 @@
 # 七模型 DQN 预算路由
 
+## 阶段 6 正式训练结果
+
+DQN 已用种子 `0、1、2` 各训练 500 回合。三个最佳检查点的验证集每请求得分分别为 **0.5815、0.5615、0.5925**，平均 **0.5785**。最终测试待 A07 共同确认。
+
+- [阶段 6 验收报告与复现命令](artifacts/stage6/stage6_report.md)
+- [60 个验证时点的汇总表](artifacts/stage6/validation_summary.csv) · [检查点哈希与选模指标](artifacts/stage6/selected_checkpoints.json)
+- [种子 0 权重](checkpoints/seed_0/best.pt) · [种子 1 权重](checkpoints/seed_1/best.pt) · [种子 2 权重](checkpoints/seed_2/best.pt)
+- [正式训练日志](logs/dqn) · [阶段 5 DQN 联调验收](artifacts/阶段5_DQN联调验收.md)
+
+## 环境与公共评估器
+
 v5 的阶段 3 实现了七模型预算环境，阶段 4 实现了公共评估器。模型顺序、成本和预算以 `config_frozen.json` 为准，验证与测试清单在 `artifacts/protocol/`。策略接入方式和输出字段见 [阶段 4 验收](artifacts/阶段4_公共评估器验收.md)。
 
 ## 验证当前版本
