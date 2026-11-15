@@ -1,0 +1,158 @@
+{
+  "description": "A01-A06 confirmed from explicit user report of joint agreement; A07 pending.",
+  "initial_decisions": [
+    {
+      "id": "A01",
+      "confirmed_by_A": true,
+      "confirmed_by_B": true,
+      "agreed_values": {
+        "models": [
+          "mistralai/mistral-7b-chat",
+          "WizardLM/WizardLM-13B-V1.2",
+          "mistralai/mixtral-8x7b-chat",
+          "zero-one-ai/Yi-34B-Chat",
+          "claude-instant-v1",
+          "gpt-3.5-turbo-1106",
+          "gpt-4-1106-preview"
+        ],
+        "action_dim": 8,
+        "skip_action": 7
+      },
+      "confirmed_at": "2026-11-14T18:02:44",
+      "notes": "用户转述双方已沟通同意；仅第二个模型成本改为1.5，其余接受默认。",
+      "confirmation_source": "user_report_of_joint_agreement_in_current_chat"
+    },
+    {
+      "id": "A02",
+      "confirmed_by_A": true,
+      "confirmed_by_B": true,
+      "agreed_values": {
+        "costs": [
+          1,
+          1.5,
+          3,
+          4,
+          4,
+          5,
+          50
+        ],
+        "budget": 300,
+        "episode_length": 100,
+        "cost_unit": "coarse_simulation_unit_not_currency"
+      },
+      "confirmed_at": "2026-11-14T18:02:44",
+      "notes": "用户转述双方已沟通同意；仅第二个模型成本改为1.5，其余接受默认。",
+      "confirmation_source": "user_report_of_joint_agreement_in_current_chat"
+    },
+    {
+      "id": "A03",
+      "confirmed_by_A": true,
+      "confirmed_by_B": true,
+      "agreed_values": {
+        "state_version": "budget_progress_charlen_v1",
+        "state_features": [
+          "remaining_budget/initial_budget_or_1",
+          "remaining_requests/initial_request_count",
+          "current_full_prompt_characters/1000"
+        ],
+        "state_dim": 3
+      },
+      "confirmed_at": "2026-11-14T18:02:44",
+      "notes": "用户转述双方已沟通同意；仅第二个模型成本改为1.5，其余接受默认。",
+      "confirmation_source": "user_report_of_joint_agreement_in_current_chat"
+    },
+    {
+      "id": "A04",
+      "confirmed_by_A": true,
+      "confirmed_by_B": true,
+      "agreed_values": {
+        "required_baselines": [
+          "fixed_0",
+          "fixed_1",
+          "fixed_2",
+          "fixed_3",
+          "fixed_4",
+          "fixed_5",
+          "fixed_6",
+          "uniform_affordable",
+          "reserve_random",
+          "static_mixture",
+          "reserve_mean_greedy"
+        ],
+        "primary_metric": "reward_per_arriving_request"
+      },
+      "confirmed_at": "2026-11-14T18:02:44",
+      "notes": "用户转述双方已沟通同意；仅第二个模型成本改为1.5，其余接受默认。",
+      "confirmation_source": "user_report_of_joint_agreement_in_current_chat"
+    },
+    {
+      "id": "A05",
+      "confirmed_by_A": true,
+      "confirmed_by_B": true,
+      "agreed_values": {
+        "train_seeds": [
+          0,
+          1,
+          2
+        ],
+        "baseline_seeds": [
+          0,
+          1,
+          2
+        ],
+        "evaluation_episodes": 20,
+        "validation_manifest_seed": 2026,
+        "test_manifest_seed": 2027,
+        "checkpoint_rule": "val_reward_then_lower_cost_then_earlier",
+        "dqn": {
+          "hidden_sizes": [
+            64,
+            64
+          ],
+          "activation": "ReLU",
+          "optimizer": "Adam",
+          "learning_rate": 0.001,
+          "gamma": 1.0,
+          "batch_size": 64,
+          "replay_capacity": 20000,
+          "warmup_env_steps": 1000,
+          "train_every_env_steps": 1,
+          "target_sync_gradient_steps": 500,
+          "epsilon_start": 1.0,
+          "epsilon_end": 0.05,
+          "epsilon_decay_env_steps": 20000,
+          "loss": "SmoothL1/Huber",
+          "gradient_clip_norm": 10.0,
+          "smoke_episodes": 30,
+          "formal_episodes_per_seed": 500,
+          "validate_every_episodes": 25
+        }
+      },
+      "confirmed_at": "2026-11-14T18:02:44",
+      "notes": "用户转述双方已沟通同意；仅第二个模型成本改为1.5，其余接受默认。",
+      "confirmation_source": "user_report_of_joint_agreement_in_current_chat"
+    },
+    {
+      "id": "A06",
+      "confirmed_by_A": true,
+      "confirmed_by_B": true,
+      "agreed_values": {
+        "scope": "offline_historical_7model_main",
+        "ownership": "A_baselines_B_env_dqn_v1"
+      },
+      "confirmed_at": "2026-11-14T18:02:44",
+      "notes": "用户转述双方已沟通同意；仅第二个模型成本改为1.5，其余接受默认。",
+      "confirmation_source": "user_report_of_joint_agreement_in_current_chat"
+    }
+  ],
+  "final_test_A07": {
+    "confirmed_by_A": false,
+    "confirmed_by_B": false,
+    "config_sha256": null,
+    "protocol_manifest_sha256": null,
+    "checkpoints": [],
+    "mixture_weights_sha256": null,
+    "confirmed_at": null,
+    "notes": "Complete before final test; never fabricate approval."
+  }
+}

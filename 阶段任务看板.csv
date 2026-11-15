@@ -1,0 +1,12 @@
+﻿阶段,时间,负责人,任务,关键文件,交付与验收,状态
+0,第1天,B,收包检查和版本记录,00_先读我.html、tools/check_package.py,检查输出、依赖版本,未开始
+1,第1天,双方,A01—A06已确认、配置冻结及协议生成,config_frozen.json、agreements.json,协议哈希、动作与成本确认,已完成
+2,第1—2天,B,旧例子与两模型测试,reference/routerbench_env,能解释的手算轨迹,未开始
+3,第2天,B,七模型环境与验收,src/multi_model_env.py,测试通过、提前交给A,未开始
+4,第3天,B,公共评估器,src/evaluate_multi.py,统一轨迹与回合结果,未开始
+5A,第3—5天,A,11基准与静态混合验证,src/baselines_multi.py、src/tune_mixture.py,71候选表和冻结概率,未开始
+5B,第4—5天,B,DQN smoke和保存加载,src/dqn_agent.py、src/train_dqn.py,30回合日志与正确性测试,未开始
+6,第6—7天,B,3种子训练与验证,checkpoints/、logs/,每种子验证最优检查点,未开始
+7,第7—8天,双方,A07测试冻结,final_run_plan.json,双方确认的配置与权重哈希,待前置阶段
+8,第8天,双方,统一最终测试,results/final/,所有方法同清单完整结果,未开始
+9,第9—10天,双方,独立复现和报告,README_复现.md、报告PPT,另一人能跑、结论诚实,未开始

@@ -1,0 +1,24 @@
+{
+  "public_costs": [
+    1,
+    1.5,
+    3,
+    4,
+    4,
+    5,
+    50
+  ],
+  "public_budget": 300,
+  "public_units_per_tick": 0.5,
+  "costs_ticks": [
+    2,
+    3,
+    6,
+    8,
+    8,
+    10,
+    100
+  ],
+  "budget_ticks": 600,
+  "note": "Internal representation only; obs, info and outputs must use public units."
+}
