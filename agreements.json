@@ -146,13 +146,32 @@
     }
   ],
   "final_test_A07": {
-    "confirmed_by_A": false,
-    "confirmed_by_B": false,
-    "config_sha256": null,
-    "protocol_manifest_sha256": null,
-    "checkpoints": [],
-    "mixture_weights_sha256": null,
-    "confirmed_at": null,
-    "notes": "Complete before final test; never fabricate approval."
+    "confirmed_by_A": true,
+    "confirmed_by_B": true,
+    "config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+    "protocol_manifest_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+    "checkpoints": [
+      {
+        "training_seed": 0,
+        "path": "checkpoints/seed_0/best.pt",
+        "sha256": "b86f2737517d2daa092ae54fd52fa52ab79b0691537054594ebf38b8da2caba4"
+      },
+      {
+        "training_seed": 1,
+        "path": "checkpoints/seed_1/best.pt",
+        "sha256": "7ea2b05a3363b44156eb785d09f69feee6132ddd5b51397f09c7af009f32d6ae"
+      },
+      {
+        "training_seed": 2,
+        "path": "checkpoints/seed_2/best.pt",
+        "sha256": "af0ec795b32c2b93dce237af695acefd6bb1bc68b70c2bc5cb7dc4f44c0b21ab"
+      }
+    ],
+    "mixture_weights_sha256": "bfb28af155261b885a9957a8956ff064de3cc503eb2ad01b7bde8d93f4e7ae5c",
+    "confirmed_at": "2026-11-15T03:15:14-08:00",
+    "notes": "用户在本次对话中转达 A 与 B 均同意按所链接的待确认运行计划进行最终测试。时间为收到确认的记录时间（America/Los_Angeles）。",
+    "test_manifest_sha256": "b53679e908958272e98f7076e6a35c46ee7b23b334b9cfe6b24267817dce62d4",
+    "final_run_plan_sha256": "b7d7856874ff6aba539ef1bff2d1db75b51db84739b15473370ecf3b53ffb827",
+    "confirmation_source": "user_report_of_joint_agreement_in_current_chat"
   }
 }
