@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>七模型训练集探索分析</title><style>
+body{font-family:"Microsoft YaHei",sans-serif;margin:32px auto;padding:0 24px;max-width:1250px;line-height:1.8;color:#213348}
+h1,h2{line-height:1.4}table{border-collapse:collapse;width:100%;font-size:14px;margin:16px 0}
+th,td{border:1px solid #cdd7e3;padding:8px;text-align:left}th{background:#e9f0f7}
+.note{padding:16px;background:#fff3d2}.scroll{overflow-x:auto}small{overflow-wrap:anywhere;color:#566779}</style>
+<h1>七模型训练集探索分析</h1>
+<p class="note">仅分析 6025 条训练记录。这是已观察到的数据特征，不是策略测试成绩，也没有运行 DQN。</p>
+<h2>当前最有用的发现</h2>
+<ul><li>Yi 总体正确率为 73.38%，Claude Instant 为 58.06%，两者仿真成本都是 4。
+但有 666 题 Claude Instant 对、Yi 错；另有 1589 题 Yi 对、Claude Instant 错。模型存在互补。</li>
+<li>按训练集完整题目长度的四分位点分组，≤550 字符的一组有 1508 题：
+Claude Instant 正确率 63.13%，Yi 为 57.82%。&gt;1138 字符的一组有 1496 题：
+Yi 为 84.02%，Claude Instant 为 56.95%。长度是值得检验的可观测线索。</li>
+<li>这些统计支持继续按已冻结的三个状态特征开展实验，但不能证明 DQN 一定能学到规律。
+最终仍比较同一测试清单、预算和评价器下的 11 个基准与 DQN。</li></ul>
+<h2>1. 各模型训练集表现</h2><table><thead><tr><th>动作</th><th>模型</th><th>仿真成本</th><th>答对数 / 6025</th><th>训练集正确率</th></tr></thead><tbody><tr><td>0</td><td>mistralai/mistral-7b-chat</td><td>1</td><td>1522</td><td>25.26%</td></tr><tr><td>1</td><td>WizardLM/WizardLM-13B-V1.2</td><td>1.5</td><td>2041</td><td>33.88%</td></tr><tr><td>2</td><td>mistralai/mixtral-8x7b-chat</td><td>3</td><td>2520</td><td>41.83%</td></tr><tr><td>3</td><td>zero-one-ai/Yi-34B-Chat</td><td>4</td><td>4421</td><td>73.38%</td></tr><tr><td>4</td><td>claude-instant-v1</td><td>4</td><td>3498</td><td>58.06%</td></tr><tr><td>5</td><td>gpt-3.5-turbo-1106</td><td>5</td><td>3574</td><td>59.32%</td></tr><tr><td>6</td><td>gpt-4-1106-preview</td><td>50</td><td>5075</td><td>84.23%</td></tr></tbody></table>
+<p>上表是假设每题均调用该模型时的边际正确率，不受每回合 300 预算限制。
+例如 GPT-4 成本 50，每回合预算只能覆盖 6 题，不能把 84.23% 直接当作固定 GPT-4 策略的主指标。</p>
+<h2>2. 题目长度分组</h2><div class="scroll"><table><thead><tr><th>完整题目字符数</th><th>题数</th><th>Mistral 7B</th><th>WizardLM</th><th>Mixtral</th><th>Yi-34B</th><th>Claude Instant</th><th>GPT-3.5</th><th>GPT-4</th></tr></thead><tbody><tr><td>≤ 550</td><td>1508</td><td>24.93%</td><td>43.77%</td><td>55.90%</td><td>57.82%</td><td>63.13%</td><td>70.16%</td><td>78.25%</td></tr><tr><td>550 &lt; 长度 ≤ 1004</td><td>1508</td><td>25.73%</td><td>33.36%</td><td>40.25%</td><td>70.09%</td><td>59.68%</td><td>58.22%</td><td>85.61%</td></tr><tr><td>1004 &lt; 长度 ≤ 1138</td><td>1513</td><td>26.50%</td><td>29.74%</td><td>35.49%</td><td>81.63%</td><td>52.48%</td><td>50.50%</td><td>85.72%</td></tr><tr><td>&gt; 1138</td><td>1496</td><td>23.86%</td><td>28.61%</td><td>35.63%</td><td>84.02%</td><td>56.95%</td><td>58.42%</td><td>87.37%</td></tr></tbody></table></div>
+<p>长度使用与第三个状态特征相同的完整 question 字符数，包括题干、选项和指令。
+分界点 550、1004、1138 仅用于描述训练数据；相同长度不会拆到不同组，所以各组题数略有差异。
+长题不必然更难，组间差异可能来自题目构成；不能解释为长度导致正确率变化。</p>
+<h2>3. 两两互补性</h2><div class="scroll"><table><thead><tr><th>模型 A</th><th>模型 B</th><th>A对、B错</th><th>A错、B对</th><th>都对</th><th>都错</th></tr></thead><tbody><tr><td>Mistral 7B</td><td>WizardLM</td><td>265</td><td>784</td><td>1257</td><td>3719</td></tr><tr><td>Mistral 7B</td><td>Mixtral</td><td>251</td><td>1249</td><td>1271</td><td>3254</td></tr><tr><td>Mistral 7B</td><td>Yi-34B</td><td>221</td><td>3120</td><td>1301</td><td>1383</td></tr><tr><td>Mistral 7B</td><td>Claude Instant</td><td>719</td><td>2695</td><td>803</td><td>1808</td></tr><tr><td>Mistral 7B</td><td>GPT-3.5</td><td>995</td><td>3047</td><td>527</td><td>1456</td></tr><tr><td>Mistral 7B</td><td>GPT-4</td><td>147</td><td>3700</td><td>1375</td><td>803</td></tr><tr><td>WizardLM</td><td>Mixtral</td><td>505</td><td>984</td><td>1536</td><td>3000</td></tr><tr><td>WizardLM</td><td>Yi-34B</td><td>278</td><td>2658</td><td>1763</td><td>1326</td></tr><tr><td>WizardLM</td><td>Claude Instant</td><td>642</td><td>2099</td><td>1399</td><td>1885</td></tr><tr><td>WizardLM</td><td>GPT-3.5</td><td>958</td><td>2491</td><td>1083</td><td>1493</td></tr><tr><td>WizardLM</td><td>GPT-4</td><td>134</td><td>3168</td><td>1907</td><td>816</td></tr><tr><td>Mixtral</td><td>Yi-34B</td><td>480</td><td>2381</td><td>2040</td><td>1124</td></tr><tr><td>Mixtral</td><td>Claude Instant</td><td>857</td><td>1835</td><td>1663</td><td>1670</td></tr><tr><td>Mixtral</td><td>GPT-3.5</td><td>977</td><td>2031</td><td>1543</td><td>1474</td></tr><tr><td>Mixtral</td><td>GPT-4</td><td>196</td><td>2751</td><td>2324</td><td>754</td></tr><tr><td>Yi-34B</td><td>Claude Instant</td><td>1589</td><td>666</td><td>2832</td><td>938</td></tr><tr><td>Yi-34B</td><td>GPT-3.5</td><td>1701</td><td>854</td><td>2720</td><td>750</td></tr><tr><td>Yi-34B</td><td>GPT-4</td><td>476</td><td>1130</td><td>3945</td><td>474</td></tr><tr><td>Claude Instant</td><td>GPT-3.5</td><td>1109</td><td>1185</td><td>2389</td><td>1342</td></tr><tr><td>Claude Instant</td><td>GPT-4</td><td>245</td><td>1822</td><td>3253</td><td>705</td></tr><tr><td>GPT-3.5</td><td>GPT-4</td><td>380</td><td>1881</td><td>3194</td><td>570</td></tr></tbody></table></div>
+<p>七模型至少一个答对的训练题共 5831 题，全部答错共 194 题。
+“至少一个答对”利用了事后全部得分标签，未施加预算约束，不能作为可实现的路由成绩或公平基准。</p>
+<h2>4. 后续实验如何使用这些发现</h2>
+<p>保留全部七个模型和现有基准配置。让同学在训练与验证阶段检查策略是否合理利用长度、剩余预算和剩余题数；
+测试集用于最终评价。此报告不新增规则、不改变混合候选、不修改 A01—A07，也不预先规定 DQN 应该胜出。</p>
+<small>训练文件 SHA256：ee5c699bad8c996fb55a51afe9cb29d5bdf80c9f660338a4e4fb1b6fc47525db<br>配置 SHA256：38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948</small></html>

@@ -1,0 +1,1351 @@
+[
+  {
+    "candidate_id": 13,
+    "label": "pair_0_3_weight_0.25",
+    "probabilities": [
+      0.25,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3579,
+    "total_cost_ticks": 35754,
+    "mean_total_reward": 59.65,
+    "mean_reward_per_request": 0.5965,
+    "mean_spent_cost": 297.95
+  },
+  {
+    "candidate_id": 28,
+    "label": "pair_1_3_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.25,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3573,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 59.55,
+    "mean_reward_per_request": 0.5955,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 3,
+    "label": "one_hot_3",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3536,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 58.93333333333333,
+    "mean_reward_per_request": 0.5893333333333334,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 40,
+    "label": "pair_2_3_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.25,
+      0.75,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3385,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 56.416666666666664,
+    "mean_reward_per_request": 0.5641666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 54,
+    "label": "pair_3_4_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.25,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3379,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 56.31666666666667,
+    "mean_reward_per_request": 0.5631666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 29,
+    "label": "pair_1_3_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.5,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3280,
+    "total_cost_ticks": 32785,
+    "mean_total_reward": 54.666666666666664,
+    "mean_reward_per_request": 0.5466666666666666,
+    "mean_spent_cost": 273.2083333333333
+  },
+  {
+    "candidate_id": 53,
+    "label": "pair_3_4_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3226,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 53.766666666666666,
+    "mean_reward_per_request": 0.5376666666666666,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 57,
+    "label": "pair_3_5_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.25,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3213,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 53.55,
+    "mean_reward_per_request": 0.5355,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 41,
+    "label": "pair_2_3_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3156,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 52.6,
+    "mean_reward_per_request": 0.526,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 52,
+    "label": "pair_3_4_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.75,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3081,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 51.35,
+    "mean_reward_per_request": 0.5135,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 14,
+    "label": "pair_0_3_weight_0.5",
+    "probabilities": [
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 3079,
+    "total_cost_ticks": 29760,
+    "mean_total_reward": 51.31666666666667,
+    "mean_reward_per_request": 0.5131666666666667,
+    "mean_spent_cost": 248.0
+  },
+  {
+    "candidate_id": 31,
+    "label": "pair_1_4_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2967,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 49.45,
+    "mean_reward_per_request": 0.4945,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 4,
+    "label": "one_hot_4",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2942,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 49.03333333333333,
+    "mean_reward_per_request": 0.49033333333333334,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 56,
+    "label": "pair_3_5_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.5,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2932,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 48.86666666666667,
+    "mean_reward_per_request": 0.4886666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 16,
+    "label": "pair_0_4_weight_0.25",
+    "probabilities": [
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2930,
+    "total_cost_ticks": 35754,
+    "mean_total_reward": 48.833333333333336,
+    "mean_reward_per_request": 0.48833333333333334,
+    "mean_spent_cost": 297.95
+  },
+  {
+    "candidate_id": 42,
+    "label": "pair_2_3_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.75,
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2888,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 48.13333333333333,
+    "mean_reward_per_request": 0.48133333333333334,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 43,
+    "label": "pair_2_4_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.75,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2873,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 47.88333333333333,
+    "mean_reward_per_request": 0.47883333333333333,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 63,
+    "label": "pair_4_5_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.25,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2833,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 47.21666666666667,
+    "mean_reward_per_request": 0.4721666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 32,
+    "label": "pair_1_4_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2786,
+    "total_cost_ticks": 32785,
+    "mean_total_reward": 46.43333333333333,
+    "mean_reward_per_request": 0.4643333333333333,
+    "mean_spent_cost": 273.2083333333333
+  },
+  {
+    "candidate_id": 44,
+    "label": "pair_2_4_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2758,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 45.96666666666667,
+    "mean_reward_per_request": 0.45966666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 55,
+    "label": "pair_3_5_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.75,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2725,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 45.416666666666664,
+    "mean_reward_per_request": 0.45416666666666666,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 62,
+    "label": "pair_4_5_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2693,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 44.88333333333333,
+    "mean_reward_per_request": 0.4488333333333333,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 30,
+    "label": "pair_1_3_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.75,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2682,
+    "total_cost_ticks": 25555,
+    "mean_total_reward": 44.7,
+    "mean_reward_per_request": 0.447,
+    "mean_spent_cost": 212.95833333333334
+  },
+  {
+    "candidate_id": 45,
+    "label": "pair_2_4_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.25,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2658,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 44.3,
+    "mean_reward_per_request": 0.443,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 35,
+    "label": "pair_1_5_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2633,
+    "total_cost_ticks": 35909,
+    "mean_total_reward": 43.88333333333333,
+    "mean_reward_per_request": 0.43883333333333335,
+    "mean_spent_cost": 299.2416666666667
+  },
+  {
+    "candidate_id": 61,
+    "label": "pair_4_5_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.75,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2608,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 43.46666666666667,
+    "mean_reward_per_request": 0.43466666666666665,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 34,
+    "label": "pair_1_5_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2598,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 43.3,
+    "mean_reward_per_request": 0.433,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 17,
+    "label": "pair_0_4_weight_0.5",
+    "probabilities": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2585,
+    "total_cost_ticks": 29760,
+    "mean_total_reward": 43.083333333333336,
+    "mean_reward_per_request": 0.43083333333333335,
+    "mean_spent_cost": 248.0
+  },
+  {
+    "candidate_id": 19,
+    "label": "pair_0_5_weight_0.25",
+    "probabilities": [
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2561,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 42.68333333333333,
+    "mean_reward_per_request": 0.42683333333333334,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 46,
+    "label": "pair_2_5_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.75,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2553,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 42.55,
+    "mean_reward_per_request": 0.4255,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 47,
+    "label": "pair_2_5_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2544,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 42.4,
+    "mean_reward_per_request": 0.424,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 2,
+    "label": "one_hot_2",
+    "probabilities": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2538,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 42.3,
+    "mean_reward_per_request": 0.423,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 48,
+    "label": "pair_2_5_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.25,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2517,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 41.95,
+    "mean_reward_per_request": 0.4195,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 5,
+    "label": "one_hot_5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2502,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 41.7,
+    "mean_reward_per_request": 0.417,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 20,
+    "label": "pair_0_5_weight_0.5",
+    "probabilities": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2496,
+    "total_cost_ticks": 34832,
+    "mean_total_reward": 41.6,
+    "mean_reward_per_request": 0.416,
+    "mean_spent_cost": 290.26666666666665
+  },
+  {
+    "candidate_id": 33,
+    "label": "pair_1_4_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2419,
+    "total_cost_ticks": 25555,
+    "mean_total_reward": 40.31666666666667,
+    "mean_reward_per_request": 0.4031666666666667,
+    "mean_spent_cost": 212.95833333333334
+  },
+  {
+    "candidate_id": 25,
+    "label": "pair_1_2_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.25,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2407,
+    "total_cost_ticks": 31386,
+    "mean_total_reward": 40.11666666666667,
+    "mean_reward_per_request": 0.40116666666666667,
+    "mean_spent_cost": 261.55
+  },
+  {
+    "candidate_id": 36,
+    "label": "pair_1_5_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2393,
+    "total_cost_ticks": 28577,
+    "mean_total_reward": 39.88333333333333,
+    "mean_reward_per_request": 0.3988333333333333,
+    "mean_spent_cost": 238.14166666666668
+  },
+  {
+    "candidate_id": 15,
+    "label": "pair_0_3_weight_0.75",
+    "probabilities": [
+      0.75,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2374,
+    "total_cost_ticks": 21066,
+    "mean_total_reward": 39.56666666666667,
+    "mean_reward_per_request": 0.39566666666666667,
+    "mean_spent_cost": 175.55
+  },
+  {
+    "candidate_id": 10,
+    "label": "pair_0_2_weight_0.25",
+    "probabilities": [
+      0.25,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2310,
+    "total_cost_ticks": 29848,
+    "mean_total_reward": 38.5,
+    "mean_reward_per_request": 0.385,
+    "mean_spent_cost": 248.73333333333332
+  },
+  {
+    "candidate_id": 26,
+    "label": "pair_1_2_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2282,
+    "total_cost_ticks": 26880,
+    "mean_total_reward": 38.03333333333333,
+    "mean_reward_per_request": 0.38033333333333336,
+    "mean_spent_cost": 224.0
+  },
+  {
+    "candidate_id": 60,
+    "label": "pair_3_6_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2248,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 37.46666666666667,
+    "mean_reward_per_request": 0.37466666666666665,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 27,
+    "label": "pair_1_2_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.75,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2171,
+    "total_cost_ticks": 22533,
+    "mean_total_reward": 36.18333333333333,
+    "mean_reward_per_request": 0.36183333333333334,
+    "mean_spent_cost": 187.775
+  },
+  {
+    "candidate_id": 59,
+    "label": "pair_3_6_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.5
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2137,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 35.61666666666667,
+    "mean_reward_per_request": 0.3561666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 18,
+    "label": "pair_0_4_weight_0.75",
+    "probabilities": [
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2111,
+    "total_cost_ticks": 21066,
+    "mean_total_reward": 35.18333333333333,
+    "mean_reward_per_request": 0.35183333333333333,
+    "mean_spent_cost": 175.55
+  },
+  {
+    "candidate_id": 21,
+    "label": "pair_0_5_weight_0.75",
+    "probabilities": [
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2085,
+    "total_cost_ticks": 24088,
+    "mean_total_reward": 34.75,
+    "mean_reward_per_request": 0.3475,
+    "mean_spent_cost": 200.73333333333332
+  },
+  {
+    "candidate_id": 11,
+    "label": "pair_0_2_weight_0.5",
+    "probabilities": [
+      0.5,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2081,
+    "total_cost_ticks": 23840,
+    "mean_total_reward": 34.68333333333333,
+    "mean_reward_per_request": 0.3468333333333333,
+    "mean_spent_cost": 198.66666666666666
+  },
+  {
+    "candidate_id": 70,
+    "label": "uniform",
+    "probabilities": [
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.14285714285714285
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2081,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 34.68333333333333,
+    "mean_reward_per_request": 0.3468333333333333,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 66,
+    "label": "pair_4_6_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.25
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2077,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 34.61666666666667,
+    "mean_reward_per_request": 0.3461666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 1,
+    "label": "one_hot_1",
+    "probabilities": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2037,
+    "total_cost_ticks": 18000,
+    "mean_total_reward": 33.95,
+    "mean_reward_per_request": 0.3395,
+    "mean_spent_cost": 150.0
+  },
+  {
+    "candidate_id": 65,
+    "label": "pair_4_6_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.5
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2009,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 33.483333333333334,
+    "mean_reward_per_request": 0.3348333333333333,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 39,
+    "label": "pair_1_6_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 2000,
+    "total_cost_ticks": 35676,
+    "mean_total_reward": 33.333333333333336,
+    "mean_reward_per_request": 0.3333333333333333,
+    "mean_spent_cost": 297.3
+  },
+  {
+    "candidate_id": 69,
+    "label": "pair_5_6_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.25
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1990,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 33.166666666666664,
+    "mean_reward_per_request": 0.33166666666666667,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 58,
+    "label": "pair_3_6_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.75
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1954,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 32.56666666666667,
+    "mean_reward_per_request": 0.32566666666666666,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 51,
+    "label": "pair_2_6_weight_0.75",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1941,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 32.35,
+    "mean_reward_per_request": 0.3235,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 7,
+    "label": "pair_0_1_weight_0.25",
+    "probabilities": [
+      0.25,
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1940,
+    "total_cost_ticks": 16462,
+    "mean_total_reward": 32.333333333333336,
+    "mean_reward_per_request": 0.3233333333333333,
+    "mean_spent_cost": 137.18333333333334
+  },
+  {
+    "candidate_id": 68,
+    "label": "pair_5_6_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1923,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 32.05,
+    "mean_reward_per_request": 0.3205,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 64,
+    "label": "pair_4_6_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.75
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1895,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 31.583333333333332,
+    "mean_reward_per_request": 0.31583333333333335,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 50,
+    "label": "pair_2_6_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1881,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 31.35,
+    "mean_reward_per_request": 0.3135,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 12,
+    "label": "pair_0_2_weight_0.75",
+    "probabilities": [
+      0.75,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1863,
+    "total_cost_ticks": 18044,
+    "mean_total_reward": 31.05,
+    "mean_reward_per_request": 0.3105,
+    "mean_spent_cost": 150.36666666666667
+  },
+  {
+    "candidate_id": 67,
+    "label": "pair_5_6_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.75
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1855,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 30.916666666666668,
+    "mean_reward_per_request": 0.30916666666666665,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 8,
+    "label": "pair_0_1_weight_0.5",
+    "probabilities": [
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1836,
+    "total_cost_ticks": 14960,
+    "mean_total_reward": 30.6,
+    "mean_reward_per_request": 0.306,
+    "mean_spent_cost": 124.66666666666667
+  },
+  {
+    "candidate_id": 38,
+    "label": "pair_1_6_weight_0.5",
+    "probabilities": [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1821,
+    "total_cost_ticks": 35955,
+    "mean_total_reward": 30.35,
+    "mean_reward_per_request": 0.3035,
+    "mean_spent_cost": 299.625
+  },
+  {
+    "candidate_id": 49,
+    "label": "pair_2_6_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.75
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1816,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 30.266666666666666,
+    "mean_reward_per_request": 0.30266666666666664,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 6,
+    "label": "one_hot_6",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1800,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 30.0,
+    "mean_reward_per_request": 0.3,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 37,
+    "label": "pair_1_6_weight_0.25",
+    "probabilities": [
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1797,
+    "total_cost_ticks": 36000,
+    "mean_total_reward": 29.95,
+    "mean_reward_per_request": 0.2995,
+    "mean_spent_cost": 300.0
+  },
+  {
+    "candidate_id": 24,
+    "label": "pair_0_6_weight_0.75",
+    "probabilities": [
+      0.75,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1767,
+    "total_cost_ticks": 35520,
+    "mean_total_reward": 29.45,
+    "mean_reward_per_request": 0.2945,
+    "mean_spent_cost": 296.0
+  },
+  {
+    "candidate_id": 22,
+    "label": "pair_0_6_weight_0.25",
+    "probabilities": [
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1759,
+    "total_cost_ticks": 35520,
+    "mean_total_reward": 29.316666666666666,
+    "mean_reward_per_request": 0.2931666666666667,
+    "mean_spent_cost": 296.0
+  },
+  {
+    "candidate_id": 23,
+    "label": "pair_0_6_weight_0.5",
+    "probabilities": [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1758,
+    "total_cost_ticks": 35520,
+    "mean_total_reward": 29.3,
+    "mean_reward_per_request": 0.293,
+    "mean_spent_cost": 296.0
+  },
+  {
+    "candidate_id": 9,
+    "label": "pair_0_1_weight_0.75",
+    "probabilities": [
+      0.75,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1729,
+    "total_cost_ticks": 13511,
+    "mean_total_reward": 28.816666666666666,
+    "mean_reward_per_request": 0.2881666666666667,
+    "mean_spent_cost": 112.59166666666667
+  },
+  {
+    "candidate_id": 0,
+    "label": "one_hot_0",
+    "probabilities": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "evaluated_episodes": 60,
+    "total_reward": 1629,
+    "total_cost_ticks": 12000,
+    "mean_total_reward": 27.15,
+    "mean_reward_per_request": 0.2715,
+    "mean_spent_cost": 100.0
+  }
+]

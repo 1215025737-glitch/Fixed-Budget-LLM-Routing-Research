@@ -1,0 +1,348 @@
+{
+  "scope": "training_split_only_descriptive_not_policy_evaluation",
+  "n": 6025,
+  "config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+  "source_sha256": "ee5c699bad8c996fb55a51afe9cb29d5bdf80c9f660338a4e4fb1b6fc47525db",
+  "models": [
+    {
+      "action": 0,
+      "label": "Mistral 7B",
+      "model": "mistralai/mistral-7b-chat",
+      "simulation_cost": 1,
+      "correct": 1522,
+      "accuracy": 0.25261410788381744
+    },
+    {
+      "action": 1,
+      "label": "WizardLM",
+      "model": "WizardLM/WizardLM-13B-V1.2",
+      "simulation_cost": 1.5,
+      "correct": 2041,
+      "accuracy": 0.3387551867219917
+    },
+    {
+      "action": 2,
+      "label": "Mixtral",
+      "model": "mistralai/mixtral-8x7b-chat",
+      "simulation_cost": 3,
+      "correct": 2520,
+      "accuracy": 0.4182572614107884
+    },
+    {
+      "action": 3,
+      "label": "Yi-34B",
+      "model": "zero-one-ai/Yi-34B-Chat",
+      "simulation_cost": 4,
+      "correct": 4421,
+      "accuracy": 0.7337759336099585
+    },
+    {
+      "action": 4,
+      "label": "Claude Instant",
+      "model": "claude-instant-v1",
+      "simulation_cost": 4,
+      "correct": 3498,
+      "accuracy": 0.5805809128630706
+    },
+    {
+      "action": 5,
+      "label": "GPT-3.5",
+      "model": "gpt-3.5-turbo-1106",
+      "simulation_cost": 5,
+      "correct": 3574,
+      "accuracy": 0.593195020746888
+    },
+    {
+      "action": 6,
+      "label": "GPT-4",
+      "model": "gpt-4-1106-preview",
+      "simulation_cost": 50,
+      "correct": 5075,
+      "accuracy": 0.8423236514522822
+    }
+  ],
+  "pairs": [
+    {
+      "action_a": 0,
+      "action_b": 1,
+      "a_correct_b_wrong": 265,
+      "a_wrong_b_correct": 784,
+      "both_correct": 1257,
+      "both_wrong": 3719
+    },
+    {
+      "action_a": 0,
+      "action_b": 2,
+      "a_correct_b_wrong": 251,
+      "a_wrong_b_correct": 1249,
+      "both_correct": 1271,
+      "both_wrong": 3254
+    },
+    {
+      "action_a": 0,
+      "action_b": 3,
+      "a_correct_b_wrong": 221,
+      "a_wrong_b_correct": 3120,
+      "both_correct": 1301,
+      "both_wrong": 1383
+    },
+    {
+      "action_a": 0,
+      "action_b": 4,
+      "a_correct_b_wrong": 719,
+      "a_wrong_b_correct": 2695,
+      "both_correct": 803,
+      "both_wrong": 1808
+    },
+    {
+      "action_a": 0,
+      "action_b": 5,
+      "a_correct_b_wrong": 995,
+      "a_wrong_b_correct": 3047,
+      "both_correct": 527,
+      "both_wrong": 1456
+    },
+    {
+      "action_a": 0,
+      "action_b": 6,
+      "a_correct_b_wrong": 147,
+      "a_wrong_b_correct": 3700,
+      "both_correct": 1375,
+      "both_wrong": 803
+    },
+    {
+      "action_a": 1,
+      "action_b": 2,
+      "a_correct_b_wrong": 505,
+      "a_wrong_b_correct": 984,
+      "both_correct": 1536,
+      "both_wrong": 3000
+    },
+    {
+      "action_a": 1,
+      "action_b": 3,
+      "a_correct_b_wrong": 278,
+      "a_wrong_b_correct": 2658,
+      "both_correct": 1763,
+      "both_wrong": 1326
+    },
+    {
+      "action_a": 1,
+      "action_b": 4,
+      "a_correct_b_wrong": 642,
+      "a_wrong_b_correct": 2099,
+      "both_correct": 1399,
+      "both_wrong": 1885
+    },
+    {
+      "action_a": 1,
+      "action_b": 5,
+      "a_correct_b_wrong": 958,
+      "a_wrong_b_correct": 2491,
+      "both_correct": 1083,
+      "both_wrong": 1493
+    },
+    {
+      "action_a": 1,
+      "action_b": 6,
+      "a_correct_b_wrong": 134,
+      "a_wrong_b_correct": 3168,
+      "both_correct": 1907,
+      "both_wrong": 816
+    },
+    {
+      "action_a": 2,
+      "action_b": 3,
+      "a_correct_b_wrong": 480,
+      "a_wrong_b_correct": 2381,
+      "both_correct": 2040,
+      "both_wrong": 1124
+    },
+    {
+      "action_a": 2,
+      "action_b": 4,
+      "a_correct_b_wrong": 857,
+      "a_wrong_b_correct": 1835,
+      "both_correct": 1663,
+      "both_wrong": 1670
+    },
+    {
+      "action_a": 2,
+      "action_b": 5,
+      "a_correct_b_wrong": 977,
+      "a_wrong_b_correct": 2031,
+      "both_correct": 1543,
+      "both_wrong": 1474
+    },
+    {
+      "action_a": 2,
+      "action_b": 6,
+      "a_correct_b_wrong": 196,
+      "a_wrong_b_correct": 2751,
+      "both_correct": 2324,
+      "both_wrong": 754
+    },
+    {
+      "action_a": 3,
+      "action_b": 4,
+      "a_correct_b_wrong": 1589,
+      "a_wrong_b_correct": 666,
+      "both_correct": 2832,
+      "both_wrong": 938
+    },
+    {
+      "action_a": 3,
+      "action_b": 5,
+      "a_correct_b_wrong": 1701,
+      "a_wrong_b_correct": 854,
+      "both_correct": 2720,
+      "both_wrong": 750
+    },
+    {
+      "action_a": 3,
+      "action_b": 6,
+      "a_correct_b_wrong": 476,
+      "a_wrong_b_correct": 1130,
+      "both_correct": 3945,
+      "both_wrong": 474
+    },
+    {
+      "action_a": 4,
+      "action_b": 5,
+      "a_correct_b_wrong": 1109,
+      "a_wrong_b_correct": 1185,
+      "both_correct": 2389,
+      "both_wrong": 1342
+    },
+    {
+      "action_a": 4,
+      "action_b": 6,
+      "a_correct_b_wrong": 245,
+      "a_wrong_b_correct": 1822,
+      "both_correct": 3253,
+      "both_wrong": 705
+    },
+    {
+      "action_a": 5,
+      "action_b": 6,
+      "a_correct_b_wrong": 380,
+      "a_wrong_b_correct": 1881,
+      "both_correct": 3194,
+      "both_wrong": 570
+    }
+  ],
+  "full_prompt_character_quartiles": [
+    550.0,
+    1004.0,
+    1138.0
+  ],
+  "length_bins": [
+    {
+      "bin": 1,
+      "lower_exclusive": null,
+      "upper_inclusive": 550.0,
+      "n": 1508,
+      "correct_by_action": [
+        376,
+        660,
+        843,
+        872,
+        952,
+        1058,
+        1180
+      ],
+      "accuracy_by_action": [
+        0.2493368700265252,
+        0.4376657824933687,
+        0.5590185676392573,
+        0.5782493368700266,
+        0.6312997347480106,
+        0.7015915119363395,
+        0.7824933687002652
+      ]
+    },
+    {
+      "bin": 2,
+      "lower_exclusive": 550.0,
+      "upper_inclusive": 1004.0,
+      "n": 1508,
+      "correct_by_action": [
+        388,
+        503,
+        607,
+        1057,
+        900,
+        878,
+        1291
+      ],
+      "accuracy_by_action": [
+        0.2572944297082228,
+        0.33355437665782495,
+        0.40251989389920423,
+        0.7009283819628647,
+        0.596816976127321,
+        0.5822281167108754,
+        0.8561007957559682
+      ]
+    },
+    {
+      "bin": 3,
+      "lower_exclusive": 1004.0,
+      "upper_inclusive": 1138.0,
+      "n": 1513,
+      "correct_by_action": [
+        401,
+        450,
+        537,
+        1235,
+        794,
+        764,
+        1297
+      ],
+      "accuracy_by_action": [
+        0.2650363516192994,
+        0.29742233972240584,
+        0.3549239920687376,
+        0.8162590879048248,
+        0.5247851949768672,
+        0.5049570389953735,
+        0.8572372769332453
+      ]
+    },
+    {
+      "bin": 4,
+      "lower_exclusive": 1138.0,
+      "upper_inclusive": null,
+      "n": 1496,
+      "correct_by_action": [
+        357,
+        428,
+        533,
+        1257,
+        852,
+        874,
+        1307
+      ],
+      "accuracy_by_action": [
+        0.23863636363636365,
+        0.28609625668449196,
+        0.35628342245989303,
+        0.8402406417112299,
+        0.56951871657754,
+        0.5842245989304813,
+        0.8736631016042781
+      ]
+    }
+  ],
+  "at_least_one_correct": 5831,
+  "all_wrong": 194,
+  "all_correct": 253,
+  "score_access": "Offline descriptive analysis only; hidden score labels are never policy features.",
+  "limits": [
+    "No validation/test score files opened.",
+    "Length groups are descriptive training-set quartiles, not frozen policy thresholds.",
+    "Marginal accuracies do not enforce the per-episode budget.",
+    "Complementarity does not prove predictable routing gains or DQN superiority.",
+    "At-least-one-correct is hindsight label access, not an implementable routing score."
+  ]
+}
