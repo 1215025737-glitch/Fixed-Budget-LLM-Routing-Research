@@ -1,0 +1,44 @@
+{
+  "status": "DEVELOPMENT_PILOT_SMOKE",
+  "extension_proposal_sha256": "750d9f44fb26d876862043989abd309645a8c1b363718a45a95b27beff9bc539",
+  "base_config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+  "base_protocol_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+  "validation_episode_manifest_sha256": "7a2feb98e67e5591b728707d9f64464a143eac89e4664707d5b677337f228f3b",
+  "train": {
+    "rows": 6025,
+    "manifest_sha256": "f7e5adddf59731f2b42e8090cb1923e4174ba8f646ec9152d631a0282a5d86c6",
+    "prediction_sha256": "774bfc31709e9f81664ad151324ae4fe04316f616d89f26f5d0cbc6b65f63f1f",
+    "status": "PILOT_NOT_FROZEN_FOR_FINAL_TRAINING",
+    "declared_source": "out_of_fold",
+    "source_order_matches": true
+  },
+  "val": {
+    "rows": 2008,
+    "manifest_sha256": "6e74722272fdc90a100e37599617d9073250589d0911498ceafd401035e22237",
+    "prediction_sha256": "ed1fbf04bb982c40571ec5640b91bf4321539a79e0d4d2e35b91dc2e1094ad7c",
+    "status": "DEVELOPMENT_VALIDATION_NOT_FINAL_TEST",
+    "declared_source": "full_train_fit",
+    "source_order_matches": true
+  },
+  "config_sha256": "b2c7272a1afb27085d9a11af4d0790a67510cc0072020042c4f3712fa07a8263",
+  "checkpoint_sha256": "07a21fea3ff3360de5b7be9d38e3202736006558a783e7bd2e28ffaff287d728",
+  "seed": 0,
+  "device": "cpu",
+  "python_version": "3.12.0",
+  "torch_version": "2.11.0+cu128",
+  "state_dim": 10,
+  "action_dim": 8,
+  "episodes": 30,
+  "env_steps": 3000,
+  "gradient_steps": 2000,
+  "best_development_validation": {
+    "episode": 30,
+    "mean_reward_per_request": 0.1795,
+    "mean_spent_cost": 299.9,
+    "mean_coverage": 0.241
+  },
+  "cpu_reload_same_q_values": true,
+  "all_30_training_episodes_budget_verified": true,
+  "finite_loss_values_verified": 2000,
+  "development_validation_episodes_per_checkpoint": 20
+}
