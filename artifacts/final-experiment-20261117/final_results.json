@@ -1,0 +1,194 @@
+{
+  "version": "final-20261117",
+  "status": "ARCHIVED_EXPLORATORY_REUSED_TEST",
+  "test_scope": {
+    "episodes": 20,
+    "requests_per_episode": 100,
+    "unique_requests": 2000,
+    "budget_per_episode": 300,
+    "evaluation_groups": 31,
+    "episode_rows": 620,
+    "step_rows": 62000
+  },
+  "methods": [
+    {
+      "method": "dqn_reserve_guided",
+      "groups": 3,
+      "score": 0.6493333333333333,
+      "sample_std_across_seeds": 0.0017559422921421036,
+      "mean_cost": 299.48333333333335,
+      "coverage": 1.0,
+      "rank": 1,
+      "display_name": "长度预算规则＋DQN"
+    },
+    {
+      "method": "length_reserve_rule",
+      "groups": 1,
+      "score": 0.648,
+      "sample_std_across_seeds": null,
+      "mean_cost": 299.65,
+      "coverage": 1.0,
+      "rank": 2,
+      "display_name": "长度预算规则"
+    },
+    {
+      "method": "text_reserve_guided_DQN",
+      "groups": 3,
+      "score": 0.6261666666666666,
+      "sample_std_across_seeds": 0.00275378527364304,
+      "mean_cost": 299.93333333333334,
+      "coverage": 1.0,
+      "rank": 3,
+      "display_name": "文本预算规则＋DQN"
+    },
+    {
+      "method": "text_reserve_rule",
+      "groups": 1,
+      "score": 0.62,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "rank": 4,
+      "display_name": "文本预算规则"
+    },
+    {
+      "method": "dqn_reserve_tuned",
+      "groups": 3,
+      "score": 0.6155,
+      "sample_std_across_seeds": 0.023436083290515983,
+      "mean_cost": 292.56666666666666,
+      "coverage": 1.0,
+      "rank": 5,
+      "display_name": "预算预留纯十维 DQN"
+    },
+    {
+      "method": "static_mixture",
+      "groups": 3,
+      "score": 0.5858333333333333,
+      "sample_std_across_seeds": 0.007371114795832,
+      "mean_cost": 297.95,
+      "coverage": 1.0,
+      "rank": 6,
+      "display_name": "静态混合"
+    },
+    {
+      "method": "dqn_v1",
+      "groups": 3,
+      "score": 0.5761666666666667,
+      "sample_std_across_seeds": 0.014364307617610175,
+      "mean_cost": 286.26666666666665,
+      "coverage": 0.9475,
+      "rank": 7,
+      "display_name": "原三维 DQN"
+    },
+    {
+      "method": "fixed_3",
+      "groups": 1,
+      "score": 0.5655,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 0.75,
+      "rank": 8,
+      "display_name": "fixed_3"
+    },
+    {
+      "method": "fixed_4",
+      "groups": 1,
+      "score": 0.4365,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 0.75,
+      "rank": 9,
+      "display_name": "fixed_4"
+    },
+    {
+      "method": "fixed_2",
+      "groups": 1,
+      "score": 0.4075,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "rank": 10,
+      "display_name": "fixed_2"
+    },
+    {
+      "method": "fixed_5",
+      "groups": 1,
+      "score": 0.3475,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 0.6,
+      "rank": 11,
+      "display_name": "fixed_5"
+    },
+    {
+      "method": "reserve_random",
+      "groups": 3,
+      "score": 0.3383333333333333,
+      "sample_std_across_seeds": 0.004310839052125828,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "rank": 12,
+      "display_name": "预算预留随机"
+    },
+    {
+      "method": "fixed_1",
+      "groups": 1,
+      "score": 0.313,
+      "sample_std_across_seeds": null,
+      "mean_cost": 150.0,
+      "coverage": 1.0,
+      "rank": 13,
+      "display_name": "fixed_1"
+    },
+    {
+      "method": "reserve_mean_greedy",
+      "groups": 1,
+      "score": 0.275,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "rank": 14,
+      "display_name": "训练均值贪心"
+    },
+    {
+      "method": "fixed_0",
+      "groups": 1,
+      "score": 0.2455,
+      "sample_std_across_seeds": null,
+      "mean_cost": 100.0,
+      "coverage": 1.0,
+      "rank": 15,
+      "display_name": "fixed_0"
+    },
+    {
+      "method": "uniform_affordable",
+      "groups": 3,
+      "score": 0.19749999999999998,
+      "sample_std_across_seeds": 0.00563471383479232,
+      "mean_cost": 299.7916666666667,
+      "coverage": 0.37866666666666665,
+      "rank": 16,
+      "display_name": "可支付模型均匀随机"
+    },
+    {
+      "method": "fixed_6",
+      "groups": 1,
+      "score": 0.0495,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 0.06,
+      "rank": 17,
+      "display_name": "fixed_6"
+    }
+  ],
+  "sources": {
+    "original_16_methods": "text_routing_tuned_test/recorded_test/run.json",
+    "supplementary_method": "text_guided_supplement/recorded_B/test_summary.json"
+  },
+  "notes": [
+    "All three training seeds are reported; deterministic methods have one group.",
+    "Supplement was added after earlier test exposure; this is not a fresh blind test.",
+    "Best hybrid versus length rule: +0.0013333333; paired episode interval crosses zero."
+  ]
+}
