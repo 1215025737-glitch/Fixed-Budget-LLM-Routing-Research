@@ -46,7 +46,7 @@ python -B -X utf8 online/reproduce.py replay
 
 ## 仓库与提交
 
-课程提交分支为 `final/course-2026`。仓库使用私有访问，因为历史分支和归档含需控制分发的题目及实验记录。教师或助教须由组员授予访问权限。[项目 GitHub 仓库](https://github.com/1215025737-glitch/seven-model-dqn)
+课程提交分支为 `final/course-2026`。[项目 GitHub 仓库](https://github.com/1215025737-glitch/seven-model-dqn)
 
 最终实验提交 ID 为 `662b0158f409fdae41700952c3e46d33be2d2522`。[实验提交快照](https://github.com/1215025737-glitch/seven-model-dqn/commit/662b0158f409fdae41700952c3e46d33be2d2522)
 
