@@ -46,8 +46,8 @@ python -B -X utf8 online/reproduce.py replay
 
 ## 仓库与提交
 
-课程提交分支为 `final/course-2026`。[项目 GitHub 仓库](https://github.com/1215025737-glitch/seven-model-dqn)
+项目仓库 [Fixed-Budget-LLM-Routing-Research](https://github.com/1215025737-glitch/Fixed-Budget-LLM-Routing-Research)。
 
-最终实验提交 ID 为 `662b0158f409fdae41700952c3e46d33be2d2522`。[实验提交快照](https://github.com/1215025737-glitch/seven-model-dqn/commit/662b0158f409fdae41700952c3e46d33be2d2522)
+**课程最终提交 ID** `c54632af0dfa6cadd5b5f9379e01cda985b6afd3`。提交 ZIP 从该提交导出。[固定提交标签 course-final-2026](https://github.com/1215025737-glitch/Fixed-Budget-LLM-Routing-Research/tree/course-final-2026) · [提交快照](https://github.com/1215025737-glitch/Fixed-Budget-LLM-Routing-Research/commit/c54632af0dfa6cadd5b5f9379e01cda985b6afd3)
 
 课程提交目录与 ZIP 按要求使用两位组员学号命名。
