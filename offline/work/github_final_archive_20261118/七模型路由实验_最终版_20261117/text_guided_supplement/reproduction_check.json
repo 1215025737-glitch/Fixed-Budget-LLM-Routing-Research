@@ -1,0 +1,56 @@
+{
+  "status": "REPRODUCED",
+  "validation_candidates_all_match": true,
+  "winner_alpha": 0.2,
+  "validation_score": 0.644,
+  "test_score": 0.6261666666666666,
+  "test_seeds": [
+    {
+      "seed": 0,
+      "score": 0.623,
+      "mean_cost": 300.0,
+      "coverage": 1.0
+    },
+    {
+      "seed": 1,
+      "score": 0.6275,
+      "mean_cost": 300.0,
+      "coverage": 1.0
+    },
+    {
+      "seed": 2,
+      "score": 0.628,
+      "mean_cost": 299.8,
+      "coverage": 1.0
+    }
+  ],
+  "all_60_test_episode_metrics_match": true,
+  "all_6000_step_trace_bytes_match": true,
+  "test_steps_sha256": "18046ef1fd14be9e8139b907f19cd2e94e003b99d170b3c442b9af52e6b40f32",
+  "A_environment": {
+    "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+    "python_executable": "D:\\conda_envs\\dqn\\python.exe",
+    "torch": "2.15.0+cpu",
+    "device": "cpu",
+    "torch_threads": 1,
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2"
+  },
+  "B_environment": {
+    "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "python_executable": "D:\\python\\python.exe",
+    "torch": "2.11.0+cu128",
+    "device": "cpu",
+    "torch_threads": 1,
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2"
+  },
+  "test_summary_expected_metadata_differences": [
+    "environment",
+    "selection_sha256"
+  ]
+}
