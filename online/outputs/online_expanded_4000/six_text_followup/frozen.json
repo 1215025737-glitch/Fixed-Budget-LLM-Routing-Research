@@ -1,0 +1,33 @@
+{
+  "hashes": {
+    "config.json": "b6eb38152382ea45c42ce63ed9597f1a64ddce3d45e4e1f4a167ce3430cf7bba",
+    "seed0.pt": "8cb140f26ac03572ee9f65bc4ea15aecdf219311b2233461451581aac0fbd94f",
+    "seed1.pt": "f720dea1d612b352afc39d755de2fc1ee42ecb4f7f542cbaeabc5f4e44884f8e",
+    "seed2.pt": "2e4b71ad76930ed2a8e26262978890d9af4d21e80c875e236d1c6ab404d06497",
+    "selected.json": "1b33e8bc0a5e9867ff51aafe798b8e555235b3abe17c306ef79eeb343d642456"
+  },
+  "plan_sha256": "73ac6933bc673ddbaad46160fdab914ac5871ebb3169d70afdc03f9330bae68e",
+  "scores": [
+    {
+      "correct": 261.3333333333333,
+      "name": "original",
+      "tokens": 83586.66666666667
+    },
+    {
+      "correct": 297.3333333333333,
+      "name": "shaped",
+      "tokens": 80501.33333333333
+    },
+    {
+      "correct": 293,
+      "name": "scaled",
+      "tokens": 80244.66666666667
+    },
+    {
+      "correct": 294.6666666666667,
+      "name": "scaled_double",
+      "tokens": 80362
+    }
+  ],
+  "winner": "shaped"
+}

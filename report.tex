@@ -1,0 +1,315 @@
+% !TeX program = xelatex
+% UTF-8. Run XeLaTeX twice or use tectonic report.tex.
+\documentclass[UTF8,a4paper,zihao=-4,fontset=fandol]{ctexart}
+\usepackage[top=2.31cm,bottom=2.21cm,left=2.32cm,right=2.32cm,headheight=16pt,headsep=13pt]{geometry}
+\usepackage{amsmath,amssymb,bm,booktabs,tabularx,array,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{muted}{HTML}{485B68}
+\hypersetup{pdftitle={固定预算下的多模型路由：从历史评分到真实 API 作答}}
+\ctexset{section={format=\Large\bfseries,beforeskip=1ex,afterskip=.7ex},
+ subsection={format=\large\bfseries,beforeskip=1.1ex,afterskip=.4ex}}
+\setlength{\parskip}{.2em}
+\setlength{\parindent}{2em}
+\renewcommand{\arraystretch}{1.11}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\routemph}[1]{\textbf{#1}}
+\newcommand{\tbl}[1]{\par\smallskip\noindent{\small\bfseries#1}\par\nobreak\smallskip}
+\newcommand{\note}[1]{\par{\small\noindent\color{muted}#1\par}}
+\newcommand{\routehead}[1]{\markright{#1}}
+\makeatletter
+\def\ps@project{\def\@oddhead{\small\color{muted}数据科学中的计算机技能\hfill\rightmark}
+\let\@evenhead\@oddhead
+\def\@oddfoot{\small\color{muted}固定预算下的多模型路由\hfill\thepage\enspace/\enspace8}
+\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{project}
+\raggedbottom
+\begin{document}
+\routehead{课程项目报告}
+\begin{center}
+{\LARGE\bfseries 固定预算下的多模型路由\par}
+\vspace{.3em}
+{\large 从历史评分到真实 API 作答的序贯决策实验\par}
+\end{center}
+\noindent\routemph{摘要}\quad
+逐题到达的请求共享一笔预算。路由器需要决定何时花费额度，以及调用哪个模型。我们在硬预算下比较固定模型、预测规则、深度 Q 网络（DQN）及混合策略。七模型 HellaSwag 回放中，归档的长度规则＋DQN 得分最高（65.60\%），纯十维 DQN 从 61.55\% 提升到 63.60\%。在硅基流动采集的 MMLU-Pro 作答上，六模型优化文本 DQN 在固定 Token 预算下达到 49.70\%，比原文本 DQN 高 6.20 个百分点。三模型在固定人民币预算下的最高分为 46.73\%，来自文本规则＋DQN。
+
+\section{问题背景与研究设计}
+给 50 道题分配 7,500 Token，每题平均只有 150 Token。六个候选模型在这批测试题上完整作答的平均消耗均超过 230 Token。即使一直选择平均用量最低的模型，也必须跳过一部分题。此时，一道长题的代价可能是后面两道短题的作答机会。
+
+我们从两个角度观察这种取舍。第一，固定各模型的仿真成本后，学习策略能否超过简单的长度规则？第二，换成逐题变化的真实用量后，路由器能否把预算集中到更有把握的题目上？我们用 RouterBench 历史评分研究前者，用硅基流动 API 采集的千问作答研究后者\cite{router,sf}。
+
+\tbl{表 1\quad 三组主实验的比较范围}
+{\small\noindent\begin{tabularx}{\linewidth}{Yrrl}
+\toprule
+任务与模型池 & 测试题数 & 每回合题数 & 每回合预算\\
+\midrule
+HellaSwag，七模型 & 2,000 & 100 & 300 仿真单位\\
+MMLU-Pro，六模型 & 1,000 & 50 & 7,500 Total Token\\
+MMLU-Pro，三模型 & 1,000 & 50 & 0.005853 元\\
+\bottomrule
+\end{tabularx}\par}
+两组 MMLU-Pro 实验共享题单。每组内部所有策略面对相同的题序、可选模型和计费规则。
+
+七模型的静态混合在 7 个单模型向量、63 个两两组合和 1 个均匀向量中选参。单模型向量仍执行预留和零概率回退，可能调用其他模型。
+
+\subsection*{评价标准}
+设 \(T\) 为到达题数，\(S\) 为实际作答数，\(C\) 为答对数。主要指标是全部到达题目的答对率。跳过和答错都计零分。当 \(S>0\) 时，可将总答对率分解为
+\[
+ \underbrace{C/T}_{\text{总答对率}}
+ =\underbrace{S/T}_{\text{覆盖率}}\times
+ \underbrace{C/S}_{\text{已作答题正确率}} .
+\]
+这使我们能分别判断策略是靠多作答得分，还是在相同作答量下选得更准。
+
+\clearpage
+\routehead{序贯决策与算法}
+\begingroup
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\section{预算约束下的选模方法}
+\subsection{环境、可见信息与动作}
+第 \(t\) 步，路由器知道当前题面 \(q_t\)、剩余预算 \(b_t\) 和含当前题在内的剩余题数 \(n_t=T-t+1\)。动作是调用 \(K\) 个模型之一或跳过 \(\bot\)。记 \(u_t(m)\) 为调用前能算出的成本上界，\(c_t(m)\) 为选定后实际扣费。跳过的成本和奖励均为零。
+\begin{align}
+ A_t(b)&=\{m:u_t(m)\le b\},\qquad \mathcal A_t(b)=A_t(b)\cup\{\bot\},\\
+ b_1&=B,\qquad b_{t+1}=b_t-c_t(a_t),\qquad 0\le c_t(a_t)\le u_t(a_t),\\
+ \pi^*&\in\arg\max_{\pi}\ \mathbb E_\pi\!\left[\sum_{t=1}^{T} r_t\right],
+ \quad a_t\in\mathcal A_t(b_t),\quad r_t=\mathbf1\{\text{本题答对}\}.
+\end{align}
+环境先接收动作，再读取所选模型的评分与用量。当前题其他模型的结果和未来题面均对策略隐藏。为给后续请求预留资源，部分策略优先在
+\(F_t=\{m\in A_t(b_t):b_t-u_t(m)\ge(n_t-1)\rho\}\)
+中选模。\(\rho\) 是每道后续题的参考预留量。若 \(F_t\) 为空则回到可支付集合，两个集合都为空时跳过。
+
+\subsection{预测规则与深度 Q 网络}
+用逻辑回归估计模型 \(m\) 的条件答对概率 \(\hat p_m(q_t)\)。长度规则只用题长，文本规则使用 TF--IDF 特征。训练题采用三折交叉拟合，每题的预测来自未见过该题标签的预测器。验证与测试使用完整训练集拟合的预测器。规则和混合策略按下式排序。
+\begin{equation}
+ H_t(m)=\hat p_m(q_t)-\lambda\,\bar c_t(m)+\alpha\,\widetilde Q_t(m).
+\end{equation}
+七模型使用仿真成本，API 组使用按参考成本归一化的预留额。\(\widetilde Q\) 在可选模型间作极差归一化，极差为零时取零。\(\alpha=0\) 对应纯规则。纯 DQN 选择合法动作中 Q 值最大者。七模型中，三维 DQN 只用剩余预算、剩余题数和题长，可主动跳过。预留十维 DQN 另用七个文本预测值，只在无可支付模型时跳过。
+
+DQN 以两层各 64 个单元的 ReLU 网络估计动作价值\cite{dqn}。从经验池抽样，最小化 \(y_t-Q_\theta(s_t,a_t)\) 的 Huber 损失。记 \(d_t\) 为终止标志，目标为
+\begin{equation}
+ y_t=r'_t+\gamma(1-d_t)\max_{a\in\mathcal M_{t+1}}Q_{\theta^-}(s_{t+1},a).
+\end{equation}
+探索、贪心和目标最大值均使用对应策略的合法掩码 \(\mathcal M_t\)。每 25 回合验证一次，每个种子分别保留验证最优权重，评估时关闭探索与参数更新。
+
+\subsection{比较基准}
+固定模型超预算时跳过。两种随机策略分别从可支付集、预留优先集均匀抽样。静态混合按验证集选出的概率在候选集内重新归一化，概率和为零时均匀抽样。均值贪心选训练均分最高的候选模型。预算版 LinUCB 训练时加入线性置信奖励，评估时使用冻结估计和预算惩罚\cite{li}。
+
+\clearpage
+\endgroup
+\routehead{七模型历史评分实验}
+\section{七模型离线实验}
+\subsection{固定仿真成本与训练设置}
+RouterBench 提供 HellaSwag 常识续写题和七模型评分\cite{router,hella}。训练集有 6,025 题，从 2,008 道验证题和 2,009 道测试候选题中各取 2,000 题。每回合 100 题、预算 300 仿真单位。
+
+\tbl{表 2\quad 七模型池及固定使用时的预算约束}
+{\small\noindent\begin{tabularx}{\linewidth}{Yrrr}
+\toprule
+模型 & 单题成本 & 最多作答 / 100 & 总答对率（\%）\\
+\midrule
+Mistral-7B-Chat & 1 & 100 & 24.55\\
+WizardLM-13B & 1.5 & 100 & 31.30\\
+Mixtral-8$\times$7B & 3 & 100 & 40.75\\
+Yi-34B-Chat & 4 & 75 & 56.55\\
+Claude Instant & 4 & 75 & 43.65\\
+GPT-3.5 Turbo & 5 & 60 & 34.75\\
+GPT-4 Preview & 50 & 6 & 4.95\\
+\bottomrule
+\end{tabularx}\par}
+三维输入 \(z_t=(b_t/300,n_t/100,L_t/1000)\)，其中 \(L_t\) 是题面字符数。十维网络追加七个预测值，结构为 \(10\to64\to64\to8\)。预留策略为后续每题留出 1 单位。
+
+\subsection{同题同序的两版结果}
+更新版取 \(\gamma=0.99\)（课堂版为 1），三维和十维 DQN 各训练三种子、每种子 500 回合。两类规则的 \(\lambda\) 从 0.10 调至 0.15，文本混合的 \(\alpha\) 保持 0.20。长度混合的外层规则始终用长度预测。验证搜索 \(\alpha\) 时，Q 网络接收文本预测，选得 0.10（验证 67.33\%）。归档评分保持该权重，Q 网络改用长度预测（验证 67.22\%）。表 3 沿用归档成绩。
+
+\tbl{表 3\quad HellaSwag 主结果（17 种策略节选，按更新版排序）}
+{\small\noindent\begin{tabularx}{\linewidth}{rYrrrrr}
+\toprule
+名次 & 策略 & 课堂版 & 更新版 & 种子标准差 & 覆盖率 & 回合成本\\
+\midrule
+1 & 长度规则＋DQN & 64.93 & \routemph{65.60} & 0.18 & 100.00 & 298.88\\
+2 & 长度规则 & 64.80 & 65.40 & --- & 100.00 & 298.70\\
+3 & 文本规则＋DQN & 62.62 & 65.23 & 0.21 & 100.00 & 296.08\\
+4 & 文本规则 & 62.00 & 64.40 & --- & 100.00 & 293.35\\
+5 & 预留十维 DQN & 61.55 & 63.60 & 1.05 & 100.00 & 298.08\\
+6 & 三维 DQN & 57.62 & 60.63 & 1.28 & 91.08 & 296.48\\
+7 & 静态混合 & 58.58 & 58.58 & 0.74 & 100.00 & 297.95\\
+8 & 固定 Yi-34B & 56.55 & 56.55 & --- & 75.00 & 300.00\\
+\bottomrule
+\end{tabularx}\par}
+\note{答对率、覆盖率以百分数计。后三列为更新版数据，标准差以百分点计。}
+事后复核沿用原网络权重，统一用长度预测选参和评分。五档中选出 \(\alpha=0.20\)（验证 67.30\%），历史题答对率为 65.70\%。相对纯长度规则，归档版和复核版分别高 0.20、0.30 个百分点，配对区间为 \([0.00,0.40]\)、\([0.07,0.53]\)。
+
+\clearpage
+\routehead{配对分析与跨任务检验}
+\section{改进能否迁移到其他题目}
+\subsection{把算法变化与题目难度分开}
+每回合 100 题，各策略面对相同题序。先对各训练种子的答对率取平均，再计算策略间差值。设 \(R_{j,e}\) 为策略 \(j\) 在回合 \(e\) 的平均答对率，配对差为
+\[
+ \Delta=\frac{100}{E}\sum_{e=1}^{E}(R_{1,e}-R_{0,e}) .
+\]
+以整个回合为单位有放回抽样 20,000 次，取差值均值的第 2.5 和 97.5 百分位。种子间样本标准差另行报告。
+
+\tbl{表 4\quad 固定七模型的主要配对差值（单位为百分点）}
+{\small\setlength{\tabcolsep}{3.3pt}\noindent\begin{tabularx}{\linewidth}{lrYrr}
+\toprule
+任务 & 题数／回合数 & 比较方向 & 均值差 & 95\% 配对区间\\
+\midrule
+HellaSwag 历史题 & 2,000 / 20 & 更新版纯十维 DQN 减课堂版 & $+2.05$ & $[1.32,2.73]$\\
+ & & 纯 DQN 与长度规则的差距缩小量 & $+1.45$ & $[0.42,2.48]$\\
+ & & 更新版长度混合减课堂版 & $+0.67$ & $[-0.02,1.40]$\\
+ & & 更新版文本混合减同版文本规则 & $+0.83$ & $[0.30,1.42]$\\
+HellaSwag 验证题 & 2,000 / 20 & 只将 \(\gamma\) 从 1 改为 0.99 & $+0.30$ & $[-0.40,1.02]$\\
+\midrule
+MMLU & 3,000 / 30 & 更新版文本混合减同版文本规则 & $+1.03$ & $[0.64,1.42]$\\
+ & & 同环境重训，\(\gamma=0.99\) 减 \(\gamma=1\) & $+3.71$ & $[2.98,4.47]$\\
+ & & 更新版长度混合减课堂版 & $-1.66$ & $[-2.34,-0.97]$\\
+WinoGrande & 1,200 / 12 & 更新版纯 DQN 减课堂版 & $-0.22$ & $[-1.47,1.14]$\\
+ARC-Challenge & 1,400 / 14 & 更新版纯 DQN 减课堂版 & $-0.55$ & $[-1.57,0.55]$\\
+\bottomrule
+\end{tabularx}\par}
+\note{区间描述固定权重在现有题单上的回合波动。历史题复用、选参和多项探索性比较限制其推广范围。}
+\subsection{任务和对照组会改变结论}
+在 HellaSwag 历史题上，更新版纯十维 DQN 比课堂版高 2.05 个百分点。单独考察折扣因子时，在同一环境下分别以 \(\gamma=1\) 和 \(0.99\) 训练。后者在验证题上高 0.30 个百分点，配对区间含零。
+
+跨任务回放沿用在 HellaSwag 上训练并冻结的预测器和策略权重，未用目标任务数据重新拟合。在 MMLU 上，更新版纯十维 DQN（\(\gamma=0.99\)）答对率为 54.97\%，比同环境重训的 \(\gamma=1\) 组（51.26\%）高 3.71 个百分点。若与课堂归档组（54.68\%）比较，差值为 \(+0.29\) 个百分点，95\% 配对区间为 \([-0.38,0.99]\)，包含零。
+
+固定更新版的文本预测器和成本系数，加入 DQN 后，HellaSwag 答对率从 64.40\% 升至 65.23\%，原版 MMLU\cite{mmlu} 从 48.00\% 升至 49.03\%。HellaSwag 同版长度规则为 65.40\%。MMLU 上课堂版纯文本规则以 59.70\% 居首。
+
+在 HellaSwag 上，文本混合相对纯文本的增益比课堂版扩大 0.22 个百分点，区间 \([-0.45,0.87]\)。WinoGrande 与 ARC-Challenge 的纯 DQN 差值区间也均含零。
+
+\clearpage
+\routehead{真实 API 作答与大模型路由基准}
+\section{真实 API 作答与大模型路由基准}
+\subsection{从一道选择题到一行回放数据}
+在 MMLU-Pro 多学科选择题上，两个模型池均取自千问系列，以减少厂商差异\cite{pro}。对同一份 4,000 题清单，2,400 题用于拟合，600 题用于选择参数，1,000 题用于对照。验证与测试各有 12 和 20 个固定回合。智能体训练则从训练集抽取每回合的 50 题。
+
+API 接收题干和选项，以 JSON 返回选项字母。评分表保留题号、模型、答案、正误、用量、响应状态和请求标识。两组共 36,000 个题目与模型组合，含初始 18,000 条、扩充时沿用的 2,456 条训练记录及新入库的 15,544 条（15,542 次正常作答、2 次拒答计零）。扩充共发出 15,956 次请求，含 412 次限流或错误尝试。重试按请求计数，同一组合只入库一次。
+
+\subsection{决策前预留，调用后结算}
+记输入和输出用量为 \(I_t,O_t\)，\(p_m^{\rm in},p_m^{\rm out}\) 为每百万 Token 的输入、输出价格（元）。两组分别按 Token 和元结算，人民币费用向上取整到 0.000001 元。
+\[
+ c_t^{\rm tok}=I_t+O_t,\qquad
+ c_t^{\rm CNY}=10^{-6}\left\lceil I_t p_m^{\rm in}+O_t p_m^{\rm out}\right\rceil .
+\]
+选择前用提示词 UTF-8 字节数加 128 的输入余量和输出上限构造 \(u_t\)。六模型组的 27B 预留 256 个输出 Token，其余模型预留 48 个。若已记录拒答且无用量，则保留预留额并计零分。回放器按行核对预算，余额不足以覆盖一次预留时仍可能有少量结余。
+
+\subsection{按课堂反馈新增大模型路由基准}
+通过硅基流动 API 调用 DeepSeek-V4.1-Flash 实时选模。每步提供当前题面、题长、类别、剩余预算和题数、可支付模型及其预留成本，并附上由 1,200 道训练题统计的模型表现和典型用量。大模型输出模型编号或跳过，环境回放所选模型的作答并扣费。每组评估原实验 500 题、10 个回合，沿用各自的答题预算。
+
+\tbl{表 5\quad DeepSeek-V4.1-Flash 路由基准（每组 500 题）}
+{\small\noindent\begin{tabularx}{\linewidth}{lrrYr}
+\toprule
+实验 & 答对数 & 名次 & 同题榜首（答对数） & 选模费（元）\\
+\midrule
+六模型 Token & 213 & 并列 5/20 & 文本 DQN（227.33） & 0.490656\\
+三模型人民币 & 167 & 15/17 & 文本规则＋DQN（242.33） & 0.332586\\
+\bottomrule
+\end{tabularx}\par}
+\note{仅按答对数排名。六模型组中，路由与固定 Qwen3.5-27B 同为 213 题，并列第 5，按答题成本排序则列第 6。榜首取原 500 题对照的三种子均值。大模型路由每组运行一次。选模费按未缓存费率估算，不计入答题预算。}
+两组均无预算违规。大模型路由分别少答对 14.33 和 75.33 题，另产生 611 次选模调用，两组调用费合计约 0.82 元。
+
+\clearpage
+\routehead{六模型与固定 Token 预算}
+\section{六模型实验：学习预算的未来价值}
+\subsection{文本输入与奖励整形}
+在余额、剩余题数、题面字节长度三个归一化变量上，加入六个文本正确率预测和六个归一化成本上界，构成 \(15\to64\to64\to7\) 的网络。仅反馈版把六个预测槽置零。三维版只用前三个变量。三个版本的输出均包含跳过。
+
+原始二元奖励对消耗 150 和 500 Token 的两次正确作答都返回 1。我们用势函数 \(\Phi(n,b)\) 近似剩余预算能换来的未来答对数，让消耗预算的影响更早进入学习信号\cite{ng}。令 \(\mu_m\) 为模型在 \(N=2{,}400\) 道训练题上的平均答对率，\(c_{im}\) 为训练用量，\(h\) 为各题最小预留额与最小实际用量之差的中位数，\([x]_+=\max(0,x)\)。
+\begin{align}
+ \Phi(n,b)&=\min_{\eta\in\Lambda}
+ \left\{\eta[b-h]_+ + \frac nN\sum_{i=1}^N
+ \left[\max_m(\mu_m-\eta c_{im})\right]_+\right\},\\
+ r'_t&=r_t+\Phi(n_t-1,b_{t+1})-\Phi(n_t,b_t).
+\end{align}
+在 81 个非负候选价格上预计算势函数。取 \(\gamma=1\) 且 \(\Phi(0,b)=0\)，则整回合训练奖励为 \(\sum_t r_t-\Phi(T,B)\)。初始项固定，策略优劣仍由累计答对数决定。测试时只统计实际答对数。
+
+\subsection{验证选型与结果}
+首轮比较后增加三种配置，均将目标网络同步间隔从 1,000 缩至 250 次更新。原文本版、整形版、整形并缩放成本输入版以及缩放后加入 Double DQN 版在验证集平均答对 261.33、297.33、293.00 和 294.67 题。据此选定整形版，分别加载三个种子的最佳检查点，与原有 19 种策略同题比较。
+
+\tbl{表 6\quad 六模型主要结果（每回合 7,500 Token）}
+{\small\noindent\begin{tabularx}{\linewidth}{rYrrrr}
+\toprule
+名次 & 方法 & 答对数 / 1,000 & 种子标准差 & 覆盖率 & 回合 Token\\
+\midrule
+1 & 优化文本 DQN & \routemph{497.00} & 5.00 & 66.77\% & 6,714.3\\
+2 & 三维 DQN & 441.67 & 4.51 & 66.63\% & 7,008.7\\
+3 & 原文本 DQN & 435.00 & 13.86 & 64.60\% & 6,983.8\\
+4 & 仅反馈 DQN & 430.00 & 7.00 & 62.80\% & 7,049.4\\
+5 & 长度规则＋DQN & 428.00 & 0.00 & 62.20\% & 7,058.2\\
+8 & Budgeted LinUCB & 424.00 & 8.72 & 62.23\% & 7,056.6\\
+10 & 固定 Qwen3.5-27B & 422.00 & --- & 60.20\% & 6,843.6\\
+\bottomrule
+\end{tabularx}\par}
+三个种子分别答对 502、492、497 题，平均答对率 49.70\%，比原文本 DQN 的 43.50\% 高 6.20 个百分点。相对三维 DQN，优化版在 20 个回合中领先 18 个，平均高 5.53 个百分点，配对区间为 \([4.03,6.97]\)。两者覆盖率接近，已作答题正确率分别为 74.44\% 与 66.28\%。收益对应奖励整形与同步间隔共同调整后的配置。
+
+\clearpage
+\routehead{三模型人民币预算实验}
+\section{三模型人民币预算实验}
+\subsection{人民币预算下，混合策略改变了多少次选模}
+三模型组每回合预算为 0.005853 元。文本 DQN 使用基础变量、正确率预测、岭回归费用预测和成本上界各 3 维，输出 4 个 Q 值。仅反馈版去掉费用预测并将正确率槽置零，保留 9 维。文本 DQN 采用预算势函数整形，有可支付模型时作答。文本混合取 \(\lambda=0.05,\alpha=0.01\)。
+
+\tbl{表 7\quad 人民币预算下的 16 种策略节选}
+{\small\noindent\begin{tabularx}{\linewidth}{rYrrrr}
+\toprule
+名次 & 方法 & 答对数 / 1,000 & 种子标准差 & 覆盖率 & 回合平均花费（元）\\
+\midrule
+1 & 文本规则＋DQN & \routemph{467.33} & 1.53 & 100.00\% & 0.0050624\\
+2 & 文本预测＋成本规则 & 465.00 & --- & 100.00\% & 0.0050790\\
+3 & 文本 DQN & 459.67 & 3.79 & 99.73\% & 0.0051695\\
+4 & 预算预留文本 DQN & 459.33 & 4.04 & 99.73\% & 0.0051677\\
+5 & 长度规则＋DQN & 458.67 & 5.51 & 99.90\% & 0.0050334\\
+6 & 静态混合 & 453.33 & 2.52 & 95.17\% & 0.0055530\\
+8 & Budgeted LinUCB & 446.67 & 5.51 & 95.10\% & 0.0056253\\
+9 & 三维 DQN & 438.67 & 11.55 & 95.40\% & 0.0048730\\
+10 & 固定 7B（Pro） & 433.00 & --- & 100.00\% & 0.0040671\\
+\bottomrule
+\end{tabularx}\par}
+混合策略在三个种子下分别答对 469、467、466 题。相对纯文本规则，每千题仅改变 22、25、22 次动作。合计 69 次不同选择中，13 次由错变对，6 次由对变错，其余 50 次得分相同。平均提升 0.23 个百分点，配对区间为 \([-0.13,0.63]\)。在 3,000 次决策中，7B、14B、32B 各被选中 2,180、742、78 次。
+
+\clearpage
+\routehead{计算实现、结论与参考资料}
+\setlength{\parskip}{.12em}
+\linespread{1.22}\selectfont
+\section{计算实现与核验}
+Adam 批量为 64。GPU 并行训练三个种子，各用独立经验池。CUDA Graph 捕获前预热，每回合将统计量拷回 CPU 并同步。表 8 的 CPU 数据来自三轮并行训练，两组 GPU 基础配置各记录一次。
+
+\tbl{表 8\quad 训练配置与运行时间}
+{\small\noindent\begin{tabularx}{\linewidth}{Yrrrr}
+\toprule
+设置 & 每种子回合 & 经验池 & 文本网络学习率 & 运行时间\\
+\midrule
+七模型更新版，CPU & 500 & 20,000 & 0.001 & \(355.8 \pm 31.9\) 秒\\
+六模型，GPU 三类网络 & 600 & 60,000 & 0.0003 & 合计 180 秒\\
+三模型，GPU 三类网络 & 1,200 & 60,000 & 0.00015 & 合计 386 秒\\
+\bottomrule
+\end{tabularx}\par}
+\note{\raggedright 七模型更新版用 Ryzen 5 3500U 和 PyTorch 2.15.0+cpu，六任务并行，各用单线程。各进程预热 25 回合后，每轮重新初始化，三轮含验证总耗时为 322、360、385 秒。三维、十维 DQN 单任务核心训练分别用 \(315.9 \pm 28.7\)、\(328.6 \pm 28.6\) 秒（每轮先对三种子取均值），不含验证和写盘。课堂版十维 DQN 用 PyTorch 2.11.0+cu128，在 CPU 上单线程训练。API 训练用 RTX 4070 Laptop、Python 3.12.0、PyTorch 2.11.0+cu128、NumPy 1.26.4 和 scikit-learn 1.6.1。GPU 合计含初始化、图捕获与验证。另对三套整形候选重复三轮，每轮合计 \(88.4\pm3.1\) 秒（均值与样本标准差）。}
+
+七模型更新版的 17 种策略按种子展开为 31 个运行实例。配对分析基于共同的 20 个测试回合，共核对 \(31\times20=620\) 条回合记录，含 62,000 次决策。两组 API 实验加载权重重算验证和测试轨迹，逐题核对动作、标签、扣费与余额，整次回放约 71 秒。全知动态规划在相同预留限制下求解
+\(V_t(b)=\max_{a\in\mathcal A_t(b)}\{r_t(a)+V_{t+1}(b-c_t(a))\}\)，
+终值为零。其六模型和三模型上界为 689 和 706 题，计算依赖未来作答表，故单列。
+
+\section{结论与局限}
+HellaSwag 上，更新版纯十维 DQN 比课堂版高 2.05 个百分点，与同版长度规则的差距从 3.25 缩至 1.80 个百分点。归档长度混合领先纯长度规则 0.20 个百分点，区间含零。
+
+相对同版纯文本规则，更新版文本混合在 HellaSwag 和 MMLU 上分别提高 0.83 和 1.03 个百分点，两个 95\% 配对区间均排除零。在这两组回放中，加入 DQN 提高了文本规则的答对率，增益随任务和基线而异。
+
+六模型优化版与三维 DQN 覆盖率接近，答对率高 5.53 个百分点。两项训练改动的单独贡献仍待验证。三模型文本混合仅改变少量动作，准确率收益存在不确定性。实际部署还需测量延迟、模型更新和价格变化的影响。
+
+\renewcommand{\refname}{参考资料}
+{\linespread{1.00}\fontsize{9.9pt}{12.0pt}\selectfont
+\begin{thebibliography}{8}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{router} Hu Q J, et al. \href{https://arxiv.org/abs/2403.12031}{RouterBench: A Benchmark for Multi-LLM Routing System}. arXiv:2403.12031, 2024.
+\bibitem{sf} 硅基流动. \href{https://docs.siliconflow.cn/docs/api/chat-completions-post}{Chat Completions 接口与用量字段说明}. 访问日期 2026-12-13.
+\bibitem{dqn} Mnih V, et al. \href{https://doi.org/10.1038/nature14236}{Human-level control through deep reinforcement learning}. Nature, 2015.
+\bibitem{li} Li L, et al. \href{https://arxiv.org/abs/1003.0146}{A Contextual-Bandit Approach to Personalized News Article Recommendation}. WWW, 2010.
+\bibitem{hella} Zellers R, et al. \href{https://aclanthology.org/P19-1472/}{HellaSwag: Can a Machine Really Finish Your Sentence?} ACL, 2019.
+\bibitem{mmlu} Hendrycks D, et al. \href{https://arxiv.org/abs/2009.03300}{Measuring Massive Multitask Language Understanding}. ICLR, 2021.
+\bibitem{pro} Wang Y, et al. \href{https://arxiv.org/abs/2406.01574}{MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark}. NeurIPS, 2024.
+\bibitem{ng} Ng A Y, Harada D, Russell S. \href{https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/NgHaradaRussell-shaping-ICML1999.pdf}{Policy Invariance Under Reward Transformations: Theory and Application to Reward Shaping}. ICML, 1999.
+\end{thebibliography}}
+\end{document}

@@ -1,0 +1,73 @@
+{
+  "benchmark": "TIGER-Lab/MMLU-Pro",
+  "source_partition": "test",
+  "source_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+  "model_order": [
+    "Qwen/Qwen3.5-9B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.5-35B-A3B",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-30B-A3B-Instruct-2507"
+  ],
+  "seed": 20261126,
+  "splits": {
+    "train": {
+      "rows": 1200,
+      "sha256": "c5115adb430a36580de308995b52f4d2a515631ba4d538d0aaeae0c3a79cfdd2",
+      "cached_attempts": 6850,
+      "new_attempts": 350
+    },
+    "val": {
+      "rows": 300,
+      "sha256": "c3acef814820a752ac18484a72fe073b7338bcf4173eb50d60a712ba144667bf",
+      "cached_attempts": 1650,
+      "new_attempts": 150
+    },
+    "test": {
+      "rows": 500,
+      "sha256": "7688f2aeef87073c1d4f13135bf8af3d9c911b0527ec5843f6d17e54364edf39",
+      "cached_attempts": 0,
+      "new_attempts": 3000,
+      "category_counts": {
+        "health": 36,
+        "history": 36,
+        "math": 36,
+        "biology": 35,
+        "business": 36,
+        "chemistry": 35,
+        "economics": 35,
+        "physics": 36,
+        "philosophy": 36,
+        "psychology": 36,
+        "law": 36,
+        "other": 35,
+        "computer science": 36,
+        "engineering": 36
+      }
+    }
+  },
+  "answers_sha256": "ace35ed3e50d71c6001c1e1d30314a902b2ba19d8153c7900b06137959257bec",
+  "reuse": {
+    "rows": 1500,
+    "attempts": 8500,
+    "sha256": "48334343c4a6d22f56174fa818050a9f5f47328cd4bf272202433b39485217d7",
+    "source_exports": {
+      "siliconflow-live/artifacts/qwen_development/train.jsonl": "628ab163b8852b8b5aed08dcca3a0a3f6a1941bc3715b58cd01f49f1bca79ab7",
+      "siliconflow-live/artifacts/qwen_development/val.jsonl": "ce9d9b04878e990fa0908d072a0cc39b00c271a475eba2ce06c72e08728e49fe",
+      "siliconflow-live/artifacts/qwen_final_test/test.jsonl": "e9f6cb0ab31d38d0f77906cd6923b02ca2acc8ceb593fe4a93d617b9ff53b8f3",
+      "qwen-five-2000/artifacts/dataset/train.jsonl": "6bab559ab0b2dc2e5488bca74ec09dc34fd850866ecfde916a65cb9dbddfa0fe",
+      "qwen-five-2000/artifacts/dataset/val.jsonl": "a7da6f66175b122240a0e89894d927431fb39874be462d91f6d57a95302a2247"
+    }
+  },
+  "test_freshness": {
+    "prior_projects": [
+      "siliconflow-live",
+      "qwen-five-2000"
+    ],
+    "excluded_ids": 2090,
+    "excluded_stems": 2090,
+    "overlap_ids": 0,
+    "overlap_stems": 0
+  }
+}

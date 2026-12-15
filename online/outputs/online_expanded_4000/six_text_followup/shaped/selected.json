@@ -1,0 +1,44 @@
+{
+  "accuracy": 0.4955555555555555,
+  "correct": 297.3333333333333,
+  "held_tokens": 0,
+  "observed_cost_cny": 0.056201666666666664,
+  "reported_tokens": 80501.33333333333,
+  "seeds": [
+    {
+      "accuracy": 0.5,
+      "correct": 300,
+      "episode": 600,
+      "held_tokens": 0,
+      "observed_cost_cny": 0.058281,
+      "reported_tokens": 81794,
+      "seed": 0,
+      "served": 412,
+      "tokens_charged": 81794
+    },
+    {
+      "accuracy": 0.49166666666666664,
+      "correct": 295,
+      "episode": 400,
+      "held_tokens": 0,
+      "observed_cost_cny": 0.055899,
+      "reported_tokens": 80104,
+      "seed": 1,
+      "served": 405,
+      "tokens_charged": 80104
+    },
+    {
+      "accuracy": 0.495,
+      "correct": 297,
+      "episode": 500,
+      "held_tokens": 0,
+      "observed_cost_cny": 0.054425,
+      "reported_tokens": 79606,
+      "seed": 2,
+      "served": 401,
+      "tokens_charged": 79606
+    }
+  ],
+  "served": 406,
+  "tokens_charged": 80501.33333333333
+}
