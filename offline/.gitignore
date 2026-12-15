@@ -1,0 +1,23 @@
+/.venv/
+/.repro_scratch/
+/generated/
+/outputs/fresh_*/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+
+# Local inputs and reconstructed artifacts
+*.pkl
+*.joblib
+/data/*.jsonl
+**/data/train.jsonl
+**/data/val.jsonl
+**/data/test.jsonl
+**/*steps.jsonl
+**/training_actions.jsonl
+**/early_updates.json
+/outputs/*候选题*.zip
+/reference/demo.csv
