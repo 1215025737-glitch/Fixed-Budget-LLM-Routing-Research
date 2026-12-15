@@ -1,0 +1,36 @@
+{
+  "accuracy": 0.4988888888888889,
+  "correct": 299.3333333333333,
+  "cost_cny": 0.06198466666666667,
+  "cost_micro": 61984.666666666664,
+  "seeds": [
+    {
+      "accuracy": 0.5,
+      "correct": 300,
+      "cost_cny": 0.063665,
+      "cost_micro": 63665,
+      "episode": 1200,
+      "seed": 0,
+      "served": 599
+    },
+    {
+      "accuracy": 0.5,
+      "correct": 300,
+      "cost_cny": 0.061055,
+      "cost_micro": 61055,
+      "episode": 475,
+      "seed": 1,
+      "served": 597
+    },
+    {
+      "accuracy": 0.49666666666666665,
+      "correct": 298,
+      "cost_cny": 0.061234,
+      "cost_micro": 61234,
+      "episode": 175,
+      "seed": 2,
+      "served": 597
+    }
+  ],
+  "served": 597.6666666666666
+}

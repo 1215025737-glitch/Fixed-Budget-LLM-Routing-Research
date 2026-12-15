@@ -1,0 +1,71 @@
+{
+  "action_dim": 4,
+  "budget_per_episode_cny": 0.005853,
+  "budget_per_episode_micro": 5853,
+  "budget_unit": "CNY_micro",
+  "costs": "reference_rate_input_and_output",
+  "dataset_sha256": {
+    "train": "45f19385ba5bf339d5c6c0e18181a5ae92ad8402268585a058753e2bae120cb7",
+    "val": "ce03171b33ee2fbe71ec1abc79b23cc44e6f08b3ef584592b9a15d5f75a09c43"
+  },
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "dqn": {
+    "activation": "ReLU",
+    "batch_size": 64,
+    "epsilon_decay_env_steps": 10000,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 1.0,
+    "gradient_clip_norm": 10.0,
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "learning_rate": 0.0003,
+    "loss": "SmoothL1/Huber",
+    "optimizer": "Adam",
+    "replay_capacity": 60000,
+    "target_sync_gradient_steps": 1000,
+    "train_every_env_steps": 1,
+    "warmup_env_steps": 500
+  },
+  "dqn_seeds": [
+    0,
+    1,
+    2
+  ],
+  "episode_length": 50,
+  "models": [
+    "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "Qwen/Qwen2.5-14B-Instruct",
+    "Qwen/Qwen2.5-32B-Instruct"
+  ],
+  "output_token_reservations": [
+    48,
+    48,
+    48
+  ],
+  "rates": {
+    "Pro/Qwen/Qwen2.5-7B-Instruct": [
+      "0.35",
+      "0.35"
+    ],
+    "Qwen/Qwen2.5-14B-Instruct": [
+      "0.70",
+      "0.70"
+    ],
+    "Qwen/Qwen2.5-32B-Instruct": [
+      "1.26",
+      "1.26"
+    ]
+  },
+  "reference_micro": 117.06,
+  "reserve_per_future_request": 757,
+  "selection_every": 25,
+  "state_dim": 9,
+  "state_version": "ladder3_feedback_only_cny_v1",
+  "torch_version": "2.11.0+cu128",
+  "training_episodes_per_seed": 1200,
+  "validate_every": 25
+}

@@ -1,0 +1,461 @@
+{
+  "budget_per_episode": 7500,
+  "data_sha256": "7065ef7469c2774645a14a94f098832b64d3cceca327c44c839f9d93acda74f1",
+  "episode_length": 50,
+  "episode_offset": 10,
+  "freeze_sha256": "e3a136afe67ca73e19182e6328d11c5dedeb58ad5b27ab25fd660da59917d8f5",
+  "methods": {
+    "budgeted_linucb": {
+      "accuracy": 0.41533333333333333,
+      "correct": 207.66666666666666,
+      "correct_sd": 5.131601439446884,
+      "cost": 70574,
+      "coverage": 0.614,
+      "label": "Budgeted LinUCB",
+      "seeds": [
+        {
+          "correct": 212,
+          "cost": 70611,
+          "covered": 307,
+          "seed": "0"
+        },
+        {
+          "correct": 202,
+          "cost": 70591,
+          "covered": 307,
+          "seed": "1"
+        },
+        {
+          "correct": 209,
+          "cost": 70520,
+          "covered": 307,
+          "seed": "2"
+        }
+      ]
+    },
+    "dqn_3_features": {
+      "accuracy": 0.4373333333333333,
+      "correct": 218.66666666666666,
+      "correct_sd": 3.2145502536643185,
+      "cost": 69963.33333333333,
+      "coverage": 0.6633333333333333,
+      "label": "三维 DQN",
+      "seeds": [
+        {
+          "correct": 215,
+          "cost": 69010,
+          "covered": 333,
+          "seed": "0"
+        },
+        {
+          "correct": 220,
+          "cost": 70458,
+          "covered": 335,
+          "seed": "1"
+        },
+        {
+          "correct": 221,
+          "cost": 70422,
+          "covered": 327,
+          "seed": "2"
+        }
+      ]
+    },
+    "dqn_feedback": {
+      "accuracy": 0.4246666666666667,
+      "correct": 212.33333333333334,
+      "correct_sd": 4.509249752822894,
+      "cost": 70516,
+      "coverage": 0.6226666666666666,
+      "label": "仅反馈 DQN",
+      "seeds": [
+        {
+          "correct": 208,
+          "cost": 70528,
+          "covered": 314,
+          "seed": "0"
+        },
+        {
+          "correct": 212,
+          "cost": 70576,
+          "covered": 307,
+          "seed": "1"
+        },
+        {
+          "correct": 217,
+          "cost": 70444,
+          "covered": 313,
+          "seed": "2"
+        }
+      ]
+    },
+    "dqn_text": {
+      "accuracy": 0.424,
+      "correct": 212,
+      "correct_sd": 7.0,
+      "cost": 69979,
+      "coverage": 0.636,
+      "label": "文本 DQN",
+      "seeds": [
+        {
+          "correct": 217,
+          "cost": 69570,
+          "covered": 312,
+          "seed": "0"
+        },
+        {
+          "correct": 215,
+          "cost": 70655,
+          "covered": 319,
+          "seed": "1"
+        },
+        {
+          "correct": 204,
+          "cost": 69712,
+          "covered": 323,
+          "seed": "2"
+        }
+      ]
+    },
+    "fixed_0": {
+      "accuracy": 0.338,
+      "correct": 169,
+      "correct_sd": null,
+      "cost": 70568,
+      "coverage": 0.614,
+      "label": "固定 Qwen/Qwen3.5-9B",
+      "seeds": [
+        {
+          "correct": 169,
+          "cost": 70568,
+          "covered": 307,
+          "seed": "0"
+        }
+      ]
+    },
+    "fixed_1": {
+      "accuracy": 0.418,
+      "correct": 209,
+      "correct_sd": null,
+      "cost": 68709,
+      "coverage": 0.6,
+      "label": "固定 Qwen/Qwen3.5-27B",
+      "seeds": [
+        {
+          "correct": 209,
+          "cost": 68709,
+          "covered": 300,
+          "seed": "0"
+        }
+      ]
+    },
+    "fixed_2": {
+      "accuracy": 0.398,
+      "correct": 199,
+      "correct_sd": null,
+      "cost": 70615,
+      "coverage": 0.614,
+      "label": "固定 Qwen/Qwen3.5-35B-A3B",
+      "seeds": [
+        {
+          "correct": 199,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "0"
+        }
+      ]
+    },
+    "fixed_3": {
+      "accuracy": 0.346,
+      "correct": 173,
+      "correct_sd": null,
+      "cost": 70488,
+      "coverage": 0.626,
+      "label": "固定 Qwen/Qwen3-14B",
+      "seeds": [
+        {
+          "correct": 173,
+          "cost": 70488,
+          "covered": 313,
+          "seed": "0"
+        }
+      ]
+    },
+    "fixed_4": {
+      "accuracy": 0.328,
+      "correct": 164,
+      "correct_sd": null,
+      "cost": 70488,
+      "coverage": 0.626,
+      "label": "固定 Qwen/Qwen3-32B",
+      "seeds": [
+        {
+          "correct": 164,
+          "cost": 70488,
+          "covered": 313,
+          "seed": "0"
+        }
+      ]
+    },
+    "fixed_5": {
+      "accuracy": 0.368,
+      "correct": 184,
+      "correct_sd": null,
+      "cost": 70341,
+      "coverage": 0.634,
+      "label": "固定 Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "seeds": [
+        {
+          "correct": 184,
+          "cost": 70341,
+          "covered": 317,
+          "seed": "0"
+        }
+      ]
+    },
+    "length_reserve_guided_dqn": {
+      "accuracy": 0.42,
+      "correct": 210,
+      "correct_sd": 0.0,
+      "cost": 70615,
+      "coverage": 0.614,
+      "label": "长度预算规则＋DQN",
+      "seeds": [
+        {
+          "correct": 210,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "0"
+        },
+        {
+          "correct": 210,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "1"
+        },
+        {
+          "correct": 210,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "2"
+        }
+      ]
+    },
+    "length_reserve_rule": {
+      "accuracy": 0.42,
+      "correct": 210,
+      "correct_sd": null,
+      "cost": 70615,
+      "coverage": 0.614,
+      "label": "长度预算规则",
+      "seeds": [
+        {
+          "correct": 210,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "0"
+        }
+      ]
+    },
+    "reserve_mean_greedy": {
+      "accuracy": 0.42,
+      "correct": 210,
+      "correct_sd": null,
+      "cost": 70615,
+      "coverage": 0.614,
+      "label": "预算感知平均得分贪心",
+      "seeds": [
+        {
+          "correct": 210,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "0"
+        }
+      ]
+    },
+    "reserve_random": {
+      "accuracy": 0.3606666666666667,
+      "correct": 180.33333333333334,
+      "correct_sd": 5.033222956847166,
+      "cost": 70607.66666666667,
+      "coverage": 0.622,
+      "label": "预算预留随机",
+      "seeds": [
+        {
+          "correct": 181,
+          "cost": 70327,
+          "covered": 309,
+          "seed": "0"
+        },
+        {
+          "correct": 175,
+          "cost": 70737,
+          "covered": 312,
+          "seed": "1"
+        },
+        {
+          "correct": 185,
+          "cost": 70759,
+          "covered": 312,
+          "seed": "2"
+        }
+      ]
+    },
+    "reserve_text_dqn": {
+      "accuracy": 0.40066666666666667,
+      "correct": 200.33333333333334,
+      "correct_sd": 11.590225767142472,
+      "cost": 70508.33333333333,
+      "coverage": 0.6153333333333334,
+      "label": "预算预留文本 DQN",
+      "seeds": [
+        {
+          "correct": 208,
+          "cost": 70517,
+          "covered": 307,
+          "seed": "0"
+        },
+        {
+          "correct": 206,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "1"
+        },
+        {
+          "correct": 187,
+          "cost": 70393,
+          "covered": 309,
+          "seed": "2"
+        }
+      ]
+    },
+    "static_mixture": {
+      "accuracy": 0.414,
+      "correct": 207,
+      "correct_sd": 2.0,
+      "cost": 70615,
+      "coverage": 0.614,
+      "label": "静态混合",
+      "seeds": [
+        {
+          "correct": 207,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "0"
+        },
+        {
+          "correct": 209,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "1"
+        },
+        {
+          "correct": 205,
+          "cost": 70615,
+          "covered": 307,
+          "seed": "2"
+        }
+      ]
+    },
+    "text_rule_guided_dqn": {
+      "accuracy": 0.4106666666666667,
+      "correct": 205.33333333333334,
+      "correct_sd": 12.897028081435403,
+      "cost": 70514.66666666667,
+      "coverage": 0.6146666666666666,
+      "label": "文本预算规则＋DQN",
+      "seeds": [
+        {
+          "correct": 209,
+          "cost": 70403,
+          "covered": 306,
+          "seed": "0"
+        },
+        {
+          "correct": 216,
+          "cost": 70595,
+          "covered": 307,
+          "seed": "1"
+        },
+        {
+          "correct": 191,
+          "cost": 70546,
+          "covered": 309,
+          "seed": "2"
+        }
+      ]
+    },
+    "text_token_rule": {
+      "accuracy": 0.392,
+      "correct": 196,
+      "correct_sd": null,
+      "cost": 70540,
+      "coverage": 0.616,
+      "label": "文本预测＋成本规则",
+      "seeds": [
+        {
+          "correct": 196,
+          "cost": 70540,
+          "covered": 308,
+          "seed": "0"
+        }
+      ]
+    },
+    "uniform_affordable": {
+      "accuracy": 0.3606666666666667,
+      "correct": 180.33333333333334,
+      "correct_sd": 5.033222956847166,
+      "cost": 70607.66666666667,
+      "coverage": 0.622,
+      "label": "可支付模型均匀随机",
+      "seeds": [
+        {
+          "correct": 181,
+          "cost": 70327,
+          "covered": 309,
+          "seed": "0"
+        },
+        {
+          "correct": 175,
+          "cost": 70737,
+          "covered": 312,
+          "seed": "1"
+        },
+        {
+          "correct": 185,
+          "cost": 70759,
+          "covered": 312,
+          "seed": "2"
+        }
+      ]
+    }
+  },
+  "oracle_dp": {
+    "correct": 342,
+    "cost": 67917,
+    "covered": 342
+  },
+  "questions": 500,
+  "ranking": [
+    "dqn_3_features",
+    "dqn_feedback",
+    "dqn_text",
+    "length_reserve_guided_dqn",
+    "length_reserve_rule",
+    "reserve_mean_greedy",
+    "fixed_1",
+    "budgeted_linucb",
+    "static_mixture",
+    "text_rule_guided_dqn",
+    "reserve_text_dqn",
+    "fixed_2",
+    "text_token_rule",
+    "fixed_5",
+    "reserve_random",
+    "uniform_affordable",
+    "fixed_3",
+    "fixed_0",
+    "fixed_4"
+  ],
+  "unit": "total_tokens"
+}
