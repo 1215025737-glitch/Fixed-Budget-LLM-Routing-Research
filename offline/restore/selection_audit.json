@@ -1,0 +1,33 @@
+{
+  "status": "candidate_pool_before_replay",
+  "source": "https://huggingface.co/datasets/withmartian/routerbench",
+  "source_snapshot_sha256": "ba4f77f19517610a707c374e99322d7750c30fc4ae7ff5527888595a1e65d36d",
+  "mmlu_rows_with_all_seven_binary_scores": 14042,
+  "unique_normalized_stems": 13855,
+  "accessible_mmlu_pro_question_records_checked": 3500,
+  "distinct_mmlu_pro_stems_checked": 3500,
+  "excluded_by_identical_normalized_stem": 2111,
+  "excluded_by_high_character_tfidf_similarity": 126,
+  "similarity_threshold": 0.92,
+  "remaining_candidates": 11618,
+  "selected_questions": 3000,
+  "selected_subjects": 57,
+  "model_order": [
+    "mistralai/mistral-7b-chat",
+    "WizardLM/WizardLM-13B-V1.2",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat",
+    "claude-instant-v1",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview"
+  ],
+  "selection": "Order by SHA-256 of ASCII 20261212:sample_id. Take the first 3000 eligible records as an inspectable candidate set.",
+  "scope": "MMLU cross-task candidate only. Dedup checks use accessible B MMLU-Pro records and text similarity, rather than any proof of semantic non-overlap.",
+  "references": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ad236edc564f3e3156e1b2feafb99a24-Abstract-Datasets_and_Benchmarks_Track.html"
+  ],
+  "files_sha256": {
+    "候选题预览.txt": "0bc2bc391c28bea00da7c7d4bc08dab8bf173554fea03828a081d13af8fa11d6",
+    "questions_scored.jsonl": "a86f1a596e6a5cbf34995dd6481aa755501408ab3c6c5c09562765b622e0bcdc"
+  }
+}
