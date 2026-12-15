@@ -1,0 +1,67 @@
+{
+  "result": {
+    "weight": 0.2,
+    "score": 0.6261666666666666,
+    "sample_std_across_seeds": 0.00275378527364304,
+    "mean_cost": 299.93333333333334,
+    "coverage": 1.0,
+    "seeds": [
+      {
+        "seed": 0,
+        "score": 0.623,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "score": 0.6275,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "score": 0.628,
+        "mean_cost": 299.8,
+        "coverage": 1.0
+      }
+    ]
+  },
+  "comparisons": [
+    {
+      "method": "dqn_reserve_guided",
+      "groups": 3,
+      "score": 0.6493333333333333,
+      "sample_std_across_seeds": 0.0017559422921421036,
+      "mean_cost": 299.48333333333335,
+      "coverage": 1.0,
+      "new_method_score_minus_this": -0.02316666666666667
+    },
+    {
+      "method": "length_reserve_rule",
+      "groups": 1,
+      "score": 0.648,
+      "sample_std_across_seeds": null,
+      "mean_cost": 299.65,
+      "coverage": 1.0,
+      "new_method_score_minus_this": -0.02183333333333337
+    },
+    {
+      "method": "text_reserve_rule",
+      "groups": 1,
+      "score": 0.62,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "new_method_score_minus_this": 0.006166666666666654
+    },
+    {
+      "method": "dqn_reserve_tuned",
+      "groups": 3,
+      "score": 0.6155,
+      "sample_std_across_seeds": 0.023436083290515983,
+      "mean_cost": 292.56666666666666,
+      "coverage": 1.0,
+      "new_method_score_minus_this": 0.010666666666666602
+    }
+  ]
+}

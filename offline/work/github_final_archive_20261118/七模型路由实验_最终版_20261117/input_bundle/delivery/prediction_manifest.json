@@ -1,0 +1,44 @@
+{
+  "status": "PILOT_NOT_FROZEN_FOR_FINAL_TRAINING",
+  "split": "train",
+  "feature_version": "tfidf_lr_pred7_oof_v1",
+  "models": [
+    "mistralai/mistral-7b-chat",
+    "WizardLM/WizardLM-13B-V1.2",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat",
+    "claude-instant-v1",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview"
+  ],
+  "row_count": 6025,
+  "prediction_source": "out_of_fold",
+  "fold_count": 3,
+  "fold_seed": 1601,
+  "source_train_sha256": "ee5c699bad8c996fb55a51afe9cb29d5bdf80c9f660338a4e4fb1b6fc47525db",
+  "extension_config_sha256": "750d9f44fb26d876862043989abd309645a8c1b363718a45a95b27beff9bc539",
+  "script_sha256": "8f8ad153337a4acc008406fa6e906fb78d7325f4aba53234d0c6496dad97d187",
+  "prediction_sha256": "774bfc31709e9f81664ad151324ae4fe04316f616d89f26f5d0cbc6b65f63f1f",
+  "folds_sha256": "71bd124efb946c4fae9247576bd79744c1c6f5a0f303e9337fea48abae6f64b0",
+  "python_version": "3.13.5",
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.1.3",
+  "elapsed_seconds": 16.162247000000207,
+  "input_fields": [
+    "question"
+  ],
+  "target_fields": [
+    "scores[ordered_model]"
+  ],
+  "agent_input_excludes": [
+    "scores",
+    "recorded_costs",
+    "sample_id",
+    "task",
+    "fold_id"
+  ],
+  "full_train_predictor_saved": false,
+  "validation_read": false,
+  "test_read": false,
+  "final_test_approval": false
+}

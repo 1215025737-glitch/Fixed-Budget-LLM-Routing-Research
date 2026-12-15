@@ -1,0 +1,2 @@
+# Keep exact bytes across Windows and Unix for the frozen package SHA-256 checks.
+* -text
