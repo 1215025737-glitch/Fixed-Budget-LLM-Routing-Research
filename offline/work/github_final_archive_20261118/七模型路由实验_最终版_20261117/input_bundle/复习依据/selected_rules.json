@@ -1,0 +1,71 @@
+{
+  "status": "SELECTED_ON_EXISTING_VALIDATION_ONLY_NOT_FINAL_FROZEN",
+  "models": [
+    "mistralai/mistral-7b-chat",
+    "WizardLM/WizardLM-13B-V1.2",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat",
+    "claude-instant-v1",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview"
+  ],
+  "costs": [
+    1,
+    1.5,
+    3,
+    4,
+    4,
+    5,
+    50
+  ],
+  "budget": 300,
+  "episode_length": 100,
+  "rule": {
+    "name": "predicted_reserve_rule",
+    "score": "p_i - lambda * public_cost_i",
+    "lambda_candidates": [
+      0,
+      0.002,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.5,
+      1
+    ],
+    "selection": "development/validation reward then lower cost then smaller lambda",
+    "reserve": "budget-cost >= (remaining_requests-1)*min_cost",
+    "fallback": "affordable set if no reserved action; skip only if none affordable"
+  },
+  "selected_lambda": {
+    "prior_reserve_rule": 0.005,
+    "length_reserve_rule": 0.1,
+    "text_reserve_rule": 0.1
+  },
+  "static_mixture_probabilities": [
+    0.25,
+    0.0,
+    0.0,
+    0.75,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "state_order": [
+    "remaining_budget/300",
+    "remaining_requests/100",
+    "full_question_characters/1000",
+    "predicted_score_action_0",
+    "predicted_score_action_1",
+    "predicted_score_action_2",
+    "predicted_score_action_3",
+    "predicted_score_action_4",
+    "predicted_score_action_5",
+    "predicted_score_action_6"
+  ],
+  "train_state_source": "existing_training_OOF_only",
+  "validation_state_source": "predictions/val_text_predictions.jsonl",
+  "not_a_DQN_checkpoint": true
+}

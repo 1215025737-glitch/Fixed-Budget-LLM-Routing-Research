@@ -1,0 +1,8 @@
+{
+  "original_and_reserved_questions": 3500,
+  "prior_ids_checked_against_additional_test": 4092,
+  "additional_test_ids": 500,
+  "additional_test_prior_id_overlap": 0,
+  "additional_test_prior_normalized_stem_overlap": 0,
+  "additional_questions_prior_independent_overlap": 0
+}

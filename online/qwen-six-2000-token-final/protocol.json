@@ -1,0 +1,79 @@
+{
+  "budget_per_episode_tokens": 7500,
+  "development_exports_sha256": {
+    "train": "8e6fa674473559d9d3cf961f0ebed77e708e152e3c12566a0014a653267aba72",
+    "val": "31d67535429a29b3c73bb22adbad6246752beb606d916438454c09c73fc788a9"
+  },
+  "episode_length": 50,
+  "models": [
+    "Qwen/Qwen3.5-9B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.5-35B-A3B",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-30B-A3B-Instruct-2507"
+  ],
+  "original_budget_per_episode_tokens": 10563,
+  "output_token_reservations": [
+    48,
+    256,
+    48,
+    48,
+    48,
+    48
+  ],
+  "policy_sha256": {
+    "artifacts/policies/feedback_dqn/config.json": "e4f78c359c7b940aff0e6b058ea61d2d19625f37933a51ab680f76b6af97d253",
+    "artifacts/policies/feedback_dqn/seed0.pt": "8cf8603b5f844a8ce3eb0952777e3ba83f3f30069b4a86bbfc50575ee01a8428",
+    "artifacts/policies/feedback_dqn/seed0_history.json": "014be0e8e2eb21d465a56182879ad1cc842c8c246fa88748ecdddededdbf9aa2",
+    "artifacts/policies/feedback_dqn/seed0_loss.json": "d0a9d4ad08ecdafdb9db419696883a3fe84fd3738e09d888d7fe6ad38e428205",
+    "artifacts/policies/feedback_dqn/seed1.pt": "06558afc5c4b5824721702f0947d71ed7cff7f9909cb94329cd2ebf77645c446",
+    "artifacts/policies/feedback_dqn/seed1_history.json": "6aa8ce30bbb522127a7e79f304f4278d526f11b12eaeb315c81bc4a01220b686",
+    "artifacts/policies/feedback_dqn/seed1_loss.json": "bbd2ec6b8967d1172b78aaeebef206a1bcdb9fdcf5420946295080ab70a7227b",
+    "artifacts/policies/feedback_dqn/seed2.pt": "92edd7cf76e281f9656501092df988d302325c273c5d3818b7c2170fcc89f079",
+    "artifacts/policies/feedback_dqn/seed2_history.json": "526eb3761064775fc8dd007a4a96c2ce8d833e59772fdd9f5a32cccd8e280d89",
+    "artifacts/policies/feedback_dqn/seed2_loss.json": "60ad4ca1fd02b853215b274997eb375e2b025263b462249c59cb3380e2dcdd81",
+    "artifacts/policies/feedback_dqn/selected.json": "8c97d03192842c6de62b42960db7b48ad874a3ae63097005af2f2de9d4d6a2bb",
+    "artifacts/policies/feedback_dqn/timing.json": "b45af1edf112e82c6afa4379a6bdee7867aea71ad2fa2ed554ed2780aeda3b1e",
+    "artifacts/policies/linucb/bandit_training.json": "af429f8dfd9cefde71b7ed090e8e217c2b91d427ee6b4a44d7da5fe83bb0df9b",
+    "artifacts/policies/linucb/bandit_weights.json": "f26e0ecc83c85f2c24b6bb9e20f293696349044b0c7d11638e53ce026b2f22a5",
+    "artifacts/policies/text_dqn/config.json": "4c26f9a03faf1bcbe8fb2f308b1d2dae8c87040b25ce8cccb6073ee7a991fcd1",
+    "artifacts/policies/text_dqn/predictor.joblib": "ff13e0cea56b94a041f0bafd2302db59c99d3b47449483a1343540ace4f1515c",
+    "artifacts/policies/text_dqn/seed0.pt": "2347b650e1e9df630a02ed5cfcbf122962130f8a9263cebb372170f970c10e77",
+    "artifacts/policies/text_dqn/seed0_history.json": "a4e1d488fdcbdf28029c9b43486812bbe61209cec0594b5dc67831f4ba40fcfb",
+    "artifacts/policies/text_dqn/seed0_loss.json": "7a52062da7b348173e29642cb20106ba6ece8c977e3f8074d9d04881fa5d63e5",
+    "artifacts/policies/text_dqn/seed1.pt": "7dd370908d609cd7818894626d0e0bc58dddc2b2f5fa35baae9e06bd123336bf",
+    "artifacts/policies/text_dqn/seed1_history.json": "11e87736ce668c70a286d9ec54be8594edd19b8230adcc7ffd96e644aefd9a55",
+    "artifacts/policies/text_dqn/seed1_loss.json": "ab1e16e364e3093c919059bec5e315acb64e4bdb58be35f72a3c7db7859eb721",
+    "artifacts/policies/text_dqn/seed2.pt": "464738adfc01ba13ae55cc6c09d964f95a725134453773057f01535bc681df1f",
+    "artifacts/policies/text_dqn/seed2_history.json": "5a50ab59992834ee6a787c8679734a458f80eab40dcfd26d5ad117d1ec02a928",
+    "artifacts/policies/text_dqn/seed2_loss.json": "7b24976d56c434ee40fd63eaa0f2fdff873a24236683d792f35be31c93e44263",
+    "artifacts/policies/text_dqn/selected.json": "ceadf37ba30f9d634e9e03d9a172a100a45b7529dd49fb47800622b1d107513f",
+    "artifacts/policies/text_dqn/timing.json": "e73e38cb5e11ec048dbb7b1be556672a7dcb0ab788aed67552ccb35323887bfa"
+  },
+  "reference_tokens": 211.26,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "source_freeze_sha256": "349532495ad35868c7b296a9e99cc24756dc310e4df124c6ad3b436d8146b0bf",
+  "static_mixture_weights": [
+    0.0,
+    0.0,
+    0.75,
+    0.0,
+    0.25,
+    0.0
+  ],
+  "test_export_sha256": "dce326c9af3cd66464af1b04cd903f11ea96fde0531c6e4dc01a422bf93e25db",
+  "text_penalty": 0.1,
+  "train_means": [
+    0.5433333333333333,
+    0.6641666666666667,
+    0.61,
+    0.51,
+    0.5741666666666667,
+    0.5608333333333333
+  ]
+}

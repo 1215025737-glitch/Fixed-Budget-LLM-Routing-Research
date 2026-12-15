@@ -1,0 +1,130 @@
+[
+  {
+    "method": "dqn_reserve_guided",
+    "groups": 3,
+    "score": 0.6493333333333333,
+    "sample_std_across_seeds": 0.0017559422921421036,
+    "mean_cost": 299.48333333333335,
+    "coverage": 1.0
+  },
+  {
+    "method": "length_reserve_rule",
+    "groups": 1,
+    "score": 0.648,
+    "sample_std_across_seeds": null,
+    "mean_cost": 299.65,
+    "coverage": 1.0
+  },
+  {
+    "method": "text_reserve_rule",
+    "groups": 1,
+    "score": 0.62,
+    "sample_std_across_seeds": null,
+    "mean_cost": 300.0,
+    "coverage": 1.0
+  },
+  {
+    "method": "dqn_reserve_tuned",
+    "groups": 3,
+    "score": 0.6155,
+    "sample_std_across_seeds": 0.023436083290515983,
+    "mean_cost": 292.56666666666666,
+    "coverage": 1.0
+  },
+  {
+    "method": "static_mixture",
+    "groups": 3,
+    "score": 0.5858333333333333,
+    "sample_std_across_seeds": 0.007371114795832,
+    "mean_cost": 297.95,
+    "coverage": 1.0
+  },
+  {
+    "method": "dqn_v1",
+    "groups": 3,
+    "score": 0.5761666666666667,
+    "sample_std_across_seeds": 0.014364307617610175,
+    "mean_cost": 286.26666666666665,
+    "coverage": 0.9475
+  },
+  {
+    "method": "fixed_3",
+    "groups": 1,
+    "score": 0.5655,
+    "sample_std_across_seeds": null,
+    "mean_cost": 300.0,
+    "coverage": 0.75
+  },
+  {
+    "method": "fixed_4",
+    "groups": 1,
+    "score": 0.4365,
+    "sample_std_across_seeds": null,
+    "mean_cost": 300.0,
+    "coverage": 0.75
+  },
+  {
+    "method": "fixed_2",
+    "groups": 1,
+    "score": 0.4075,
+    "sample_std_across_seeds": null,
+    "mean_cost": 300.0,
+    "coverage": 1.0
+  },
+  {
+    "method": "fixed_5",
+    "groups": 1,
+    "score": 0.3475,
+    "sample_std_across_seeds": null,
+    "mean_cost": 300.0,
+    "coverage": 0.6
+  },
+  {
+    "method": "reserve_random",
+    "groups": 3,
+    "score": 0.3383333333333333,
+    "sample_std_across_seeds": 0.004310839052125828,
+    "mean_cost": 300.0,
+    "coverage": 1.0
+  },
+  {
+    "method": "fixed_1",
+    "groups": 1,
+    "score": 0.313,
+    "sample_std_across_seeds": null,
+    "mean_cost": 150.0,
+    "coverage": 1.0
+  },
+  {
+    "method": "reserve_mean_greedy",
+    "groups": 1,
+    "score": 0.275,
+    "sample_std_across_seeds": null,
+    "mean_cost": 300.0,
+    "coverage": 1.0
+  },
+  {
+    "method": "fixed_0",
+    "groups": 1,
+    "score": 0.2455,
+    "sample_std_across_seeds": null,
+    "mean_cost": 100.0,
+    "coverage": 1.0
+  },
+  {
+    "method": "uniform_affordable",
+    "groups": 3,
+    "score": 0.19749999999999998,
+    "sample_std_across_seeds": 0.00563471383479232,
+    "mean_cost": 299.7916666666667,
+    "coverage": 0.37866666666666665
+  },
+  {
+    "method": "fixed_6",
+    "groups": 1,
+    "score": 0.0495,
+    "sample_std_across_seeds": null,
+    "mean_cost": 300.0,
+    "coverage": 0.06
+  }
+]

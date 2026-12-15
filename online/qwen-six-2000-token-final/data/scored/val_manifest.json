@@ -1,0 +1,306 @@
+{
+  "rows": 300,
+  "sha256": "31d67535429a29b3c73bb22adbad6246752beb606d916438454c09c73fc788a9",
+  "public_sha256": "c3acef814820a752ac18484a72fe073b7338bcf4173eb50d60a712ba144667bf",
+  "original_scored_sha256": "ebf46c843405bda81ead39b7a2ca3a03b6f138db33d38667c48f62e551d01b9a",
+  "replaced_attempts": 29,
+  "retry_correct": 21,
+  "variant_counts": {
+    "json_schema": 22,
+    "explicit_choice": 4,
+    "plain_letter": 3
+  },
+  "retained_refusals": [],
+  "retry_lineage": [
+    {
+      "id": 9147,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "A",
+      "correct": 0,
+      "total_tokens": 447,
+      "original_trace_id": "3c0c57ec12a94a8abb132a9b9016248c",
+      "retry_trace_id": "6ed6a0dfbb2449c2b04b5f349a6e6e32",
+      "variant": "json_schema"
+    },
+    {
+      "id": 1529,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "F",
+      "correct": 1,
+      "total_tokens": 314,
+      "original_trace_id": "1d594c78c18344f7a91fd941ccbacd88",
+      "retry_trace_id": "482e561511a04045b05065278ac36f08",
+      "variant": "explicit_choice"
+    },
+    {
+      "id": 4620,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "C",
+      "correct": 0,
+      "total_tokens": 638,
+      "original_trace_id": "03fef0c06fbc4098a94ab60e8141d5f0",
+      "retry_trace_id": "5f016b4b7ea540679768800eb121e459",
+      "variant": "explicit_choice"
+    },
+    {
+      "id": 5879,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "J",
+      "correct": 0,
+      "total_tokens": 165,
+      "original_trace_id": "bcefe6c90729438abe9268243a87e275",
+      "retry_trace_id": "7ab7351eea284ee49f2f288dc44f7902",
+      "variant": "json_schema"
+    },
+    {
+      "id": 7495,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "F",
+      "correct": 1,
+      "total_tokens": 152,
+      "original_trace_id": "f2b14eaae96d4e7c97645d525753dc99",
+      "retry_trace_id": "c6e65cc6c235493ba072bd2fbb6cc46d",
+      "variant": "explicit_choice"
+    },
+    {
+      "id": 5917,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "C",
+      "correct": 1,
+      "total_tokens": 185,
+      "original_trace_id": "db18ddbec569475c913dd09ace696601",
+      "retry_trace_id": "9188bfa5bf624532a59f21339da40d45",
+      "variant": "json_schema"
+    },
+    {
+      "id": 372,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "A",
+      "correct": 0,
+      "total_tokens": 197,
+      "original_trace_id": "2591cd1a29bc4fb9b61adf104a06dfdb",
+      "retry_trace_id": "a19de99275104000b6396825827323e2",
+      "variant": "json_schema"
+    },
+    {
+      "id": 5014,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "D",
+      "correct": 1,
+      "total_tokens": 244,
+      "original_trace_id": "6ce7591fc23c43929d194471cd7633e1",
+      "retry_trace_id": "7083595021914fd39c399e2db04549e7",
+      "variant": "json_schema"
+    },
+    {
+      "id": 10580,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "D",
+      "correct": 1,
+      "total_tokens": 242,
+      "original_trace_id": "8f1c0831abc147a6b3494eb49c67433b",
+      "retry_trace_id": "34031ed9950f4ae391cee29372327f61",
+      "variant": "json_schema"
+    },
+    {
+      "id": 5089,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "I",
+      "correct": 1,
+      "total_tokens": 168,
+      "original_trace_id": "c68574a839ac45a6aac774104bf164b3",
+      "retry_trace_id": "ac277f5d61cd42ee874dc98c2e76762e",
+      "variant": "json_schema"
+    },
+    {
+      "id": 10994,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "E",
+      "correct": 1,
+      "total_tokens": 232,
+      "original_trace_id": "5ca07173e7ca4904b04bca9621b85f7e",
+      "retry_trace_id": "217050a7fe704f4abace69bfe4695a21",
+      "variant": "json_schema"
+    },
+    {
+      "id": 11711,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "C",
+      "correct": 1,
+      "total_tokens": 350,
+      "original_trace_id": "8859c2a821724021bd7e24ae095fa66e",
+      "retry_trace_id": "af76115f2c8e48f6b5b71603e0102ebe",
+      "variant": "plain_letter"
+    },
+    {
+      "id": 4204,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "A",
+      "correct": 0,
+      "total_tokens": 223,
+      "original_trace_id": "9ec6d6a258304d25bfb78a70ad65b236",
+      "retry_trace_id": "e0ff1bd58f1a44bc972311232076cdca",
+      "variant": "json_schema"
+    },
+    {
+      "id": 7156,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "C",
+      "correct": 1,
+      "total_tokens": 189,
+      "original_trace_id": "b490e23e98ff44309e390aea21b241da",
+      "retry_trace_id": "853e319f665349829d387327f2fde1c1",
+      "variant": "json_schema"
+    },
+    {
+      "id": 6101,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "G",
+      "correct": 1,
+      "total_tokens": 110,
+      "original_trace_id": "4959a2ee748e4ada96d4225ed29802f8",
+      "retry_trace_id": "2d09b501b731488a80e83715de4d6d7c",
+      "variant": "plain_letter"
+    },
+    {
+      "id": 5588,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "B",
+      "correct": 1,
+      "total_tokens": 177,
+      "original_trace_id": "f4084387e2e741428e09fe07c7a68b86",
+      "retry_trace_id": "ed7be78ed5eb45869800f0df86184da2",
+      "variant": "json_schema"
+    },
+    {
+      "id": 426,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "I",
+      "correct": 1,
+      "total_tokens": 155,
+      "original_trace_id": "0dbba5604124469b9711d64e974eb32a",
+      "retry_trace_id": "52015e4c054243e6928c475f2fe91eff",
+      "variant": "json_schema"
+    },
+    {
+      "id": 7954,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "A",
+      "correct": 1,
+      "total_tokens": 176,
+      "original_trace_id": "52e199ed20d542e39c14495ce1f0cd92",
+      "retry_trace_id": "4b1e4392119943ae9d1076be1b85f0c7",
+      "variant": "json_schema"
+    },
+    {
+      "id": 7181,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "D",
+      "correct": 1,
+      "total_tokens": 181,
+      "original_trace_id": "bad1cdebfb0e4923a44bb87d651d19a9",
+      "retry_trace_id": "8df956a5120e4f61835443143b7dc8ff",
+      "variant": "json_schema"
+    },
+    {
+      "id": 553,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "H",
+      "correct": 1,
+      "total_tokens": 176,
+      "original_trace_id": "ea39dd66ebdf4d1db83c3d00e7a72ea8",
+      "retry_trace_id": "32bc1718d65b4757b6600ebd9059b896",
+      "variant": "json_schema"
+    },
+    {
+      "id": 9174,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "A",
+      "correct": 0,
+      "total_tokens": 265,
+      "original_trace_id": "a377b721180241cabb89b9d1d3905eb3",
+      "retry_trace_id": "48d28706e1804630a2c7ee102ce03f7e",
+      "variant": "json_schema"
+    },
+    {
+      "id": 6401,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "D",
+      "correct": 1,
+      "total_tokens": 109,
+      "original_trace_id": "da417976d50c46248d458fe1075f914e",
+      "retry_trace_id": "1110367a5033476cb3eab62c3f24266f",
+      "variant": "plain_letter"
+    },
+    {
+      "id": 1236,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "C",
+      "correct": 1,
+      "total_tokens": 320,
+      "original_trace_id": "29e63cace9294f63b2cfc7d384bff2ac",
+      "retry_trace_id": "fe24505394714dd185e1719db53afbbf",
+      "variant": "json_schema"
+    },
+    {
+      "id": 5105,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "G",
+      "correct": 0,
+      "total_tokens": 119,
+      "original_trace_id": "fd93380f904443a49b2c00c8115a8038",
+      "retry_trace_id": "e87b7e56771c48c39aba2776008f8e05",
+      "variant": "json_schema"
+    },
+    {
+      "id": 7382,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "D",
+      "correct": 1,
+      "total_tokens": 135,
+      "original_trace_id": "9bdf1a2096304e028ebef34610e6674f",
+      "retry_trace_id": "5f91daada7564c6cbd841c01ede1484e",
+      "variant": "explicit_choice"
+    },
+    {
+      "id": 3155,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "G",
+      "correct": 1,
+      "total_tokens": 232,
+      "original_trace_id": "b64e9d1bd33945aa98bc93dee05354ba",
+      "retry_trace_id": "7866978bfe3a404784b0681a4895e7b7",
+      "variant": "json_schema"
+    },
+    {
+      "id": 5674,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "C",
+      "correct": 0,
+      "total_tokens": 130,
+      "original_trace_id": "df33c823dc3b4ce6af809f6855a88f43",
+      "retry_trace_id": "c844b9ee1fb44c068db820b876b49a0f",
+      "variant": "json_schema"
+    },
+    {
+      "id": 10448,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "J",
+      "correct": 1,
+      "total_tokens": 414,
+      "original_trace_id": "564f7ca59abe4c23b7dd7041bb9eec4c",
+      "retry_trace_id": "c08212183f014b11aba7b455f4d7a088",
+      "variant": "json_schema"
+    },
+    {
+      "id": 8905,
+      "model": "Qwen/Qwen3.5-27B",
+      "answer": "A",
+      "correct": 1,
+      "total_tokens": 153,
+      "original_trace_id": "3f9d1f10cbbd4252992eed5342f89af7",
+      "retry_trace_id": "5b7794bbac544f93814872db4e9c0846",
+      "variant": "json_schema"
+    }
+  ]
+}

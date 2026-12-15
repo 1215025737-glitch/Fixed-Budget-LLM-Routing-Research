@@ -1,0 +1,30 @@
+{
+  "six_token": {
+    "dqn_text": {
+      "judge_minus_baseline_correct": -14.333333333333332,
+      "episode_win_draw_loss": [
+        1,
+        1,
+        8
+      ]
+    }
+  },
+  "three_cny": {
+    "text_rule_guided_dqn": {
+      "judge_minus_baseline_correct": -75.33333333333333,
+      "episode_win_draw_loss": [
+        1,
+        0,
+        9
+      ]
+    },
+    "dqn_text": {
+      "judge_minus_baseline_correct": -73.66666666666667,
+      "episode_win_draw_loss": [
+        1,
+        0,
+        9
+      ]
+    }
+  }
+}

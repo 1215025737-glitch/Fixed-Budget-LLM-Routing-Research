@@ -1,0 +1,57 @@
+{
+  "base_future_reserve": 2161,
+  "candidates_sha256": "1f382d8a2419e59cc88f51ffec80ff8e43bebb04e02f076bf2a4a702f185f95f",
+  "development_sha256": {
+    "train": "9a63a892aef491f6c574943ef435fff698c7fc078f61fdda7bd1e46b2ad0f8db",
+    "val": "498ec62098f3b20bf16ce931f81dbbc6c14955b802e9a6c345b91c10c36d0119"
+  },
+  "group": "six_token",
+  "length_penalty": 0.0,
+  "length_q_weight": 0.01,
+  "policy_sha256": {
+    "feedback_dqn/config.json": "f03342487158b5700a2ce888ffb71b6471ea8036c2da9957fdbb00b7eac1fe61",
+    "feedback_dqn/seed0.pt": "40de06354d153e5ef64e843c98f739cc310c1257e86d724b9a79063eab84b7b8",
+    "feedback_dqn/seed1.pt": "bab6b478f21b935d6a4b306b2a339dbdaa0fab77577b04b3fb10bbe0a969b613",
+    "feedback_dqn/seed2.pt": "88e0b89567ac2c40fb21fd2b743e951a63777fba88a012319bb8e742925467bb",
+    "feedback_dqn/selected.json": "7233f4f140e5b936254f6645e3f43ab4caae7403742b525690a4fea343a87bb8",
+    "length_predictor.joblib": "d41eba75bd135e9759d2db7c9468c99b18c5a0b0279ea7bac15dce6e859e1cd6",
+    "linucb/bandit_weights.json": "612e8ac23b9d381672e9cfed5ea58f4298f00154f07a248f16fa6fe68b285c79",
+    "text_dqn/config.json": "b12cdb8c5f48a5dda15682cf9126e503f5eb49b03ad7491d9d0c232c8ab59d30",
+    "text_dqn/predictor.joblib": "ef0da81aa6822144add4bbe39cf7f6646f27d44e14bb0293465a739259dec114",
+    "text_dqn/seed0.pt": "f95dbc6bad6a4e78dbf08bcee010dfb9fc83315d0358bbcdbc6f4657c038a562",
+    "text_dqn/seed1.pt": "c044a9fb41d7f86a86febfd77b98ebc8e07d979aac6769f225ff60d9acb745f9",
+    "text_dqn/seed2.pt": "9032079f7fa37f4893e947e5bb81566a001174a09931b19e67e3bda27afa4309",
+    "text_dqn/selected.json": "0ef7c1238c45dea5714cdf4602a039ca38f72708cb64669b5e246da5e33685fe",
+    "three_feature_dqn/config.json": "c69be409a9236b53572f183abd54bce996f9e27d793ca2f9ac92489ac528f3d2",
+    "three_feature_dqn/seed0.pt": "23eb760ce03950ad3ee103f3602e1736e77f364087ddc825180316acd30f2865",
+    "three_feature_dqn/seed1.pt": "04afb980de6dac68f4062d789550fadea03e1c82c9a4aa1be4f47426275c7f51",
+    "three_feature_dqn/seed2.pt": "ac6abbd33b107b0dbd9e46bc11e0e9218836b76d31e0ce5e9db06f1043955901",
+    "three_feature_dqn/selected.json": "1c3a8432da36866f3a5e88f95e58a0eec82e43338210976c4d6ef5865c4ec1dd"
+  },
+  "script_sha256": "e8bdcd8506b106c23e6ee13713cf324c8f9e5a3b5f0862a2bed4678fb4681ce0",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "static_mixture_weights": [
+    0,
+    0.75,
+    0.25,
+    0,
+    0,
+    0
+  ],
+  "test_sha256": "7065ef7469c2774645a14a94f098832b64d3cceca327c44c839f9d93acda74f1",
+  "text_penalty": 0.1,
+  "text_q_weight": 0.5,
+  "train_means": [
+    0.5495833333333333,
+    0.6645833333333333,
+    0.6245833333333334,
+    0.5091666666666667,
+    0.57625,
+    0.5779166666666666
+  ],
+  "trained_future_reserve": 229.27708333333334
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "seed": 1,
+    "episode": 25,
+    "accuracy": 0.3016666666666667,
+    "correct": 181,
+    "served": 321,
+    "cost_micro": 68224,
+    "cost_cny": 0.068224
+  },
+  {
+    "seed": 1,
+    "episode": 50,
+    "accuracy": 0.29833333333333334,
+    "correct": 179,
+    "served": 321,
+    "cost_micro": 68376,
+    "cost_cny": 0.068376
+  },
+  {
+    "seed": 1,
+    "episode": 75,
+    "accuracy": 0.295,
+    "correct": 177,
+    "served": 319,
+    "cost_micro": 68365,
+    "cost_cny": 0.068365
+  },
+  {
+    "seed": 1,
+    "episode": 100,
+    "accuracy": 0.365,
+    "correct": 219,
+    "served": 408,
+    "cost_micro": 68270,
+    "cost_cny": 0.06827
+  },
+  {
+    "seed": 1,
+    "episode": 125,
+    "accuracy": 0.30666666666666664,
+    "correct": 184,
+    "served": 328,
+    "cost_micro": 68325,
+    "cost_cny": 0.068325
+  },
+  {
+    "seed": 1,
+    "episode": 150,
+    "accuracy": 0.3,
+    "correct": 180,
+    "served": 327,
+    "cost_micro": 68352,
+    "cost_cny": 0.068352
+  },
+  {
+    "seed": 1,
+    "episode": 175,
+    "accuracy": 0.31,
+    "correct": 186,
+    "served": 343,
+    "cost_micro": 68246,
+    "cost_cny": 0.068246
+  },
+  {
+    "seed": 1,
+    "episode": 200,
+    "accuracy": 0.31666666666666665,
+    "correct": 190,
+    "served": 339,
+    "cost_micro": 68277,
+    "cost_cny": 0.068277
+  },
+  {
+    "seed": 1,
+    "episode": 225,
+    "accuracy": 0.315,
+    "correct": 189,
+    "served": 338,
+    "cost_micro": 68280,
+    "cost_cny": 0.06828
+  },
+  {
+    "seed": 1,
+    "episode": 250,
+    "accuracy": 0.305,
+    "correct": 183,
+    "served": 333,
+    "cost_micro": 68230,
+    "cost_cny": 0.06823
+  },
+  {
+    "seed": 1,
+    "episode": 275,
+    "accuracy": 0.31666666666666665,
+    "correct": 190,
+    "served": 364,
+    "cost_micro": 68203,
+    "cost_cny": 0.068203
+  },
+  {
+    "seed": 1,
+    "episode": 300,
+    "accuracy": 0.3,
+    "correct": 180,
+    "served": 321,
+    "cost_micro": 68315,
+    "cost_cny": 0.068315
+  },
+  {
+    "seed": 1,
+    "episode": 325,
+    "accuracy": 0.485,
+    "correct": 291,
+    "served": 595,
+    "cost_micro": 62871,
+    "cost_cny": 0.062871
+  },
+  {
+    "seed": 1,
+    "episode": 350,
+    "accuracy": 0.3983333333333333,
+    "correct": 239,
+    "served": 478,
+    "cost_micro": 68153,
+    "cost_cny": 0.068153
+  },
+  {
+    "seed": 1,
+    "episode": 375,
+    "accuracy": 0.38666666666666666,
+    "correct": 232,
+    "served": 454,
+    "cost_micro": 68232,
+    "cost_cny": 0.068232
+  },
+  {
+    "seed": 1,
+    "episode": 400,
+    "accuracy": 0.39166666666666666,
+    "correct": 235,
+    "served": 462,
+    "cost_micro": 68237,
+    "cost_cny": 0.068237
+  },
+  {
+    "seed": 1,
+    "episode": 425,
+    "accuracy": 0.39,
+    "correct": 234,
+    "served": 456,
+    "cost_micro": 68175,
+    "cost_cny": 0.068175
+  },
+  {
+    "seed": 1,
+    "episode": 450,
+    "accuracy": 0.435,
+    "correct": 261,
+    "served": 524,
+    "cost_micro": 67915,
+    "cost_cny": 0.067915
+  },
+  {
+    "seed": 1,
+    "episode": 475,
+    "accuracy": 0.42833333333333334,
+    "correct": 257,
+    "served": 515,
+    "cost_micro": 68024,
+    "cost_cny": 0.068024
+  },
+  {
+    "seed": 1,
+    "episode": 500,
+    "accuracy": 0.44166666666666665,
+    "correct": 265,
+    "served": 529,
+    "cost_micro": 67827,
+    "cost_cny": 0.067827
+  },
+  {
+    "seed": 1,
+    "episode": 525,
+    "accuracy": 0.47333333333333333,
+    "correct": 284,
+    "served": 586,
+    "cost_micro": 65969,
+    "cost_cny": 0.065969
+  },
+  {
+    "seed": 1,
+    "episode": 550,
+    "accuracy": 0.48,
+    "correct": 288,
+    "served": 593,
+    "cost_micro": 63788,
+    "cost_cny": 0.063788
+  },
+  {
+    "seed": 1,
+    "episode": 575,
+    "accuracy": 0.47833333333333333,
+    "correct": 287,
+    "served": 584,
+    "cost_micro": 66112,
+    "cost_cny": 0.066112
+  },
+  {
+    "seed": 1,
+    "episode": 600,
+    "accuracy": 0.45666666666666667,
+    "correct": 274,
+    "served": 561,
+    "cost_micro": 67322,
+    "cost_cny": 0.067322
+  },
+  {
+    "seed": 1,
+    "episode": 625,
+    "accuracy": 0.47,
+    "correct": 282,
+    "served": 594,
+    "cost_micro": 60829,
+    "cost_cny": 0.060829
+  },
+  {
+    "seed": 1,
+    "episode": 650,
+    "accuracy": 0.465,
+    "correct": 279,
+    "served": 575,
+    "cost_micro": 64952,
+    "cost_cny": 0.064952
+  },
+  {
+    "seed": 1,
+    "episode": 675,
+    "accuracy": 0.4816666666666667,
+    "correct": 289,
+    "served": 590,
+    "cost_micro": 65673,
+    "cost_cny": 0.065673
+  },
+  {
+    "seed": 1,
+    "episode": 700,
+    "accuracy": 0.42333333333333334,
+    "correct": 254,
+    "served": 537,
+    "cost_micro": 58077,
+    "cost_cny": 0.058077
+  },
+  {
+    "seed": 1,
+    "episode": 725,
+    "accuracy": 0.475,
+    "correct": 285,
+    "served": 597,
+    "cost_micro": 60151,
+    "cost_cny": 0.060151
+  },
+  {
+    "seed": 1,
+    "episode": 750,
+    "accuracy": 0.475,
+    "correct": 285,
+    "served": 592,
+    "cost_micro": 62649,
+    "cost_cny": 0.062649
+  },
+  {
+    "seed": 1,
+    "episode": 775,
+    "accuracy": 0.43,
+    "correct": 258,
+    "served": 564,
+    "cost_micro": 44880,
+    "cost_cny": 0.04488
+  },
+  {
+    "seed": 1,
+    "episode": 800,
+    "accuracy": 0.455,
+    "correct": 273,
+    "served": 594,
+    "cost_micro": 47899,
+    "cost_cny": 0.047899
+  },
+  {
+    "seed": 1,
+    "episode": 825,
+    "accuracy": 0.4116666666666667,
+    "correct": 247,
+    "served": 535,
+    "cost_micro": 49977,
+    "cost_cny": 0.049977
+  },
+  {
+    "seed": 1,
+    "episode": 850,
+    "accuracy": 0.465,
+    "correct": 279,
+    "served": 581,
+    "cost_micro": 57340,
+    "cost_cny": 0.05734
+  },
+  {
+    "seed": 1,
+    "episode": 875,
+    "accuracy": 0.405,
+    "correct": 243,
+    "served": 531,
+    "cost_micro": 48173,
+    "cost_cny": 0.048173
+  },
+  {
+    "seed": 1,
+    "episode": 900,
+    "accuracy": 0.41833333333333333,
+    "correct": 251,
+    "served": 551,
+    "cost_micro": 46447,
+    "cost_cny": 0.046447
+  },
+  {
+    "seed": 1,
+    "episode": 925,
+    "accuracy": 0.4166666666666667,
+    "correct": 250,
+    "served": 536,
+    "cost_micro": 50571,
+    "cost_cny": 0.050571
+  },
+  {
+    "seed": 1,
+    "episode": 950,
+    "accuracy": 0.41833333333333333,
+    "correct": 251,
+    "served": 547,
+    "cost_micro": 49964,
+    "cost_cny": 0.049964
+  },
+  {
+    "seed": 1,
+    "episode": 975,
+    "accuracy": 0.44166666666666665,
+    "correct": 265,
+    "served": 582,
+    "cost_micro": 47265,
+    "cost_cny": 0.047265
+  },
+  {
+    "seed": 1,
+    "episode": 1000,
+    "accuracy": 0.4266666666666667,
+    "correct": 256,
+    "served": 548,
+    "cost_micro": 48824,
+    "cost_cny": 0.048824
+  },
+  {
+    "seed": 1,
+    "episode": 1025,
+    "accuracy": 0.435,
+    "correct": 261,
+    "served": 577,
+    "cost_micro": 45598,
+    "cost_cny": 0.045598
+  },
+  {
+    "seed": 1,
+    "episode": 1050,
+    "accuracy": 0.425,
+    "correct": 255,
+    "served": 561,
+    "cost_micro": 43060,
+    "cost_cny": 0.04306
+  },
+  {
+    "seed": 1,
+    "episode": 1075,
+    "accuracy": 0.44,
+    "correct": 264,
+    "served": 579,
+    "cost_micro": 46494,
+    "cost_cny": 0.046494
+  },
+  {
+    "seed": 1,
+    "episode": 1100,
+    "accuracy": 0.36333333333333334,
+    "correct": 218,
+    "served": 501,
+    "cost_micro": 39387,
+    "cost_cny": 0.039387
+  },
+  {
+    "seed": 1,
+    "episode": 1125,
+    "accuracy": 0.43166666666666664,
+    "correct": 259,
+    "served": 565,
+    "cost_micro": 44052,
+    "cost_cny": 0.044052
+  },
+  {
+    "seed": 1,
+    "episode": 1150,
+    "accuracy": 0.41333333333333333,
+    "correct": 248,
+    "served": 547,
+    "cost_micro": 43303,
+    "cost_cny": 0.043303
+  },
+  {
+    "seed": 1,
+    "episode": 1175,
+    "accuracy": 0.435,
+    "correct": 261,
+    "served": 576,
+    "cost_micro": 44786,
+    "cost_cny": 0.044786
+  },
+  {
+    "seed": 1,
+    "episode": 1200,
+    "accuracy": 0.38166666666666665,
+    "correct": 229,
+    "served": 521,
+    "cost_micro": 38484,
+    "cost_cny": 0.038484
+  }
+]

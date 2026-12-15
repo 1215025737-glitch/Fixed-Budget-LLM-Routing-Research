@@ -1,0 +1,505 @@
+{
+  "status": "SUPPLEMENTARY_EXPLORATORY_REUSED_TEST",
+  "environment": {
+    "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "python_executable": "D:\\python\\python.exe",
+    "torch": "2.11.0+cu128",
+    "device": "cpu",
+    "torch_threads": 1,
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2"
+  },
+  "selection_sha256": "7312001d2e4af1bef8c3e196b11ca325f4673b4a1681650732a1338a5198888c",
+  "test_manifest_sha256": "b53679e908958272e98f7076e6a35c46ee7b23b334b9cfe6b24267817dce62d4",
+  "method": "text_reserve_guided_DQN",
+  "result": {
+    "weight": 0.2,
+    "score": 0.6261666666666666,
+    "sample_std_across_seeds": 0.00275378527364304,
+    "mean_cost": 299.93333333333334,
+    "coverage": 1.0,
+    "seeds": [
+      {
+        "seed": 0,
+        "score": 0.623,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "score": 0.6275,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "score": 0.628,
+        "mean_cost": 299.8,
+        "coverage": 1.0
+      }
+    ],
+    "episodes": [
+      {
+        "seed": 0,
+        "episode_id": "test_00",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_01",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_02",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_03",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_04",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_05",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_06",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_07",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_08",
+        "score": 0.67,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_09",
+        "score": 0.68,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_10",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_11",
+        "score": 0.57,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_12",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_13",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_14",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_15",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_16",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_17",
+        "score": 0.58,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_18",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "test_19",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_00",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_01",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_02",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_03",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_04",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_05",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_06",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_07",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_08",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_09",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_10",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_11",
+        "score": 0.56,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_12",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_13",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_14",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_15",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_16",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_17",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_18",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "test_19",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_00",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_01",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_02",
+        "score": 0.62,
+        "cost": 299.5,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_03",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_04",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_05",
+        "score": 0.67,
+        "cost": 299.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_06",
+        "score": 0.65,
+        "cost": 299.5,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_07",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_08",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_09",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_10",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_11",
+        "score": 0.56,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_12",
+        "score": 0.6,
+        "cost": 299.5,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_13",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_14",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_15",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_16",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_17",
+        "score": 0.62,
+        "cost": 299.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_18",
+        "score": 0.64,
+        "cost": 299.5,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "test_19",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      }
+    ]
+  },
+  "comparisons_with_B_recorded_results": [
+    {
+      "method": "dqn_reserve_guided",
+      "groups": 3,
+      "score": 0.6493333333333333,
+      "sample_std_across_seeds": 0.0017559422921421036,
+      "mean_cost": 299.48333333333335,
+      "coverage": 1.0,
+      "new_method_score_minus_this": -0.02316666666666667
+    },
+    {
+      "method": "length_reserve_rule",
+      "groups": 1,
+      "score": 0.648,
+      "sample_std_across_seeds": null,
+      "mean_cost": 299.65,
+      "coverage": 1.0,
+      "new_method_score_minus_this": -0.02183333333333337
+    },
+    {
+      "method": "text_reserve_rule",
+      "groups": 1,
+      "score": 0.62,
+      "sample_std_across_seeds": null,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "new_method_score_minus_this": 0.006166666666666654
+    },
+    {
+      "method": "dqn_reserve_tuned",
+      "groups": 3,
+      "score": 0.6155,
+      "sample_std_across_seeds": 0.023436083290515983,
+      "mean_cost": 292.56666666666666,
+      "coverage": 1.0,
+      "new_method_score_minus_this": 0.010666666666666602
+    }
+  ],
+  "step_rows": 6000
+}

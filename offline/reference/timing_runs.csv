@@ -1,0 +1,6 @@
+﻿repeat,elapsed_ms,questions,correct,torch_threads,torch_version,python,os,cpu,logical_cpu
+1,507.8833,2000,1316,1,2.15.0+cpu,3.13.5,Windows,"AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",8
+2,500.3444,2000,1316,1,2.15.0+cpu,3.13.5,Windows,"AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",8
+3,543.7495,2000,1316,1,2.15.0+cpu,3.13.5,Windows,"AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",8
+4,515.5889,2000,1316,1,2.15.0+cpu,3.13.5,Windows,"AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",8
+5,518.5331,2000,1316,1,2.15.0+cpu,3.13.5,Windows,"AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",8

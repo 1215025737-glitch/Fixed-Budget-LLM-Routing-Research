@@ -1,0 +1,146 @@
+{
+  "budget": 300,
+  "state_dim": 3,
+  "seed": 0,
+  "episodes": 500,
+  "env_steps": 50000,
+  "gradient_steps": 49000,
+  "validation_manifest_sha256": "7a2feb98e67e5591b728707d9f64464a143eac89e4664707d5b677337f228f3b",
+  "training_prediction_source": null,
+  "test_data_read": false,
+  "best": {
+    "episode": 425,
+    "mean_correct_per_episode": 61.1,
+    "mean_reward_per_request": 0.611,
+    "mean_spent_cost": 299.725,
+    "mean_coverage": 0.894,
+    "episode_results": [
+      {
+        "episode_id": "val_00",
+        "correct": 60.0,
+        "cost": 300.0,
+        "coverage": 0.92
+      },
+      {
+        "episode_id": "val_01",
+        "correct": 66.0,
+        "cost": 300.0,
+        "coverage": 0.9
+      },
+      {
+        "episode_id": "val_02",
+        "correct": 64.0,
+        "cost": 299.5,
+        "coverage": 0.9
+      },
+      {
+        "episode_id": "val_03",
+        "correct": 61.0,
+        "cost": 299.5,
+        "coverage": 0.94
+      },
+      {
+        "episode_id": "val_04",
+        "correct": 60.0,
+        "cost": 300.0,
+        "coverage": 0.86
+      },
+      {
+        "episode_id": "val_05",
+        "correct": 64.0,
+        "cost": 299.5,
+        "coverage": 0.92
+      },
+      {
+        "episode_id": "val_06",
+        "correct": 58.0,
+        "cost": 299.5,
+        "coverage": 0.89
+      },
+      {
+        "episode_id": "val_07",
+        "correct": 63.0,
+        "cost": 299.5,
+        "coverage": 0.87
+      },
+      {
+        "episode_id": "val_08",
+        "correct": 58.0,
+        "cost": 299.5,
+        "coverage": 0.87
+      },
+      {
+        "episode_id": "val_09",
+        "correct": 67.0,
+        "cost": 300.0,
+        "coverage": 0.97
+      },
+      {
+        "episode_id": "val_10",
+        "correct": 55.0,
+        "cost": 300.0,
+        "coverage": 0.88
+      },
+      {
+        "episode_id": "val_11",
+        "correct": 56.0,
+        "cost": 299.5,
+        "coverage": 0.92
+      },
+      {
+        "episode_id": "val_12",
+        "correct": 63.0,
+        "cost": 300.0,
+        "coverage": 0.87
+      },
+      {
+        "episode_id": "val_13",
+        "correct": 59.0,
+        "cost": 300.0,
+        "coverage": 0.88
+      },
+      {
+        "episode_id": "val_14",
+        "correct": 67.0,
+        "cost": 299.5,
+        "coverage": 0.87
+      },
+      {
+        "episode_id": "val_15",
+        "correct": 60.0,
+        "cost": 299.5,
+        "coverage": 0.92
+      },
+      {
+        "episode_id": "val_16",
+        "correct": 59.0,
+        "cost": 300.0,
+        "coverage": 0.89
+      },
+      {
+        "episode_id": "val_17",
+        "correct": 67.0,
+        "cost": 300.0,
+        "coverage": 0.88
+      },
+      {
+        "episode_id": "val_18",
+        "correct": 56.0,
+        "cost": 299.5,
+        "coverage": 0.86
+      },
+      {
+        "episode_id": "val_19",
+        "correct": 59.0,
+        "cost": 299.5,
+        "coverage": 0.87
+      }
+    ]
+  },
+  "checkpoint_sha256": "ed632363b8a0042006f8cd6ee982e4865706c49b5119257704a4cb363ffd19ff",
+  "config_sha256": "bf7b3dd8076a21f93d9941fb621dfde28b6875401fafe921a32c74761cad8748",
+  "reload_verified": true,
+  "elapsed_seconds": 460.9605287000304,
+  "torch_version": "2.15.0+cpu",
+  "torch_threads": 1
+}

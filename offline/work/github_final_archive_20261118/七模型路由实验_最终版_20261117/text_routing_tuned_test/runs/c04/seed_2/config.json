@@ -1,0 +1,100 @@
+{
+  "version": "reserve-validation-tuning-v1",
+  "status": "DEVELOPMENT_PILOT_VALIDATION",
+  "task": "hellaswag",
+  "models": [
+    "mistralai/mistral-7b-chat",
+    "WizardLM/WizardLM-13B-V1.2",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat",
+    "claude-instant-v1",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview"
+  ],
+  "costs": [
+    1,
+    1.5,
+    3,
+    4,
+    4,
+    5,
+    50
+  ],
+  "budget": 300,
+  "episode_length": 100,
+  "cost_unit": "coarse_simulation_unit_not_currency",
+  "state_version": "budget_progress_charlen_pred7_v1",
+  "state_features": [
+    "remaining_budget/300",
+    "remaining_requests/100",
+    "full_question_characters/1000",
+    "predicted_score_action_0",
+    "predicted_score_action_1",
+    "predicted_score_action_2",
+    "predicted_score_action_3",
+    "predicted_score_action_4",
+    "predicted_score_action_5",
+    "predicted_score_action_6"
+  ],
+  "state_dim": 10,
+  "action_dim": 8,
+  "skip_action": 7,
+  "required_baselines": [
+    "fixed_0",
+    "fixed_1",
+    "fixed_2",
+    "fixed_3",
+    "fixed_4",
+    "fixed_5",
+    "fixed_6",
+    "uniform_affordable",
+    "reserve_random",
+    "static_mixture",
+    "reserve_mean_greedy"
+  ],
+  "primary_metric": "reward_per_arriving_request",
+  "train_seeds": [
+    0,
+    1,
+    2
+  ],
+  "baseline_seeds": [
+    0,
+    1,
+    2
+  ],
+  "validation_manifest_seed": 2026,
+  "test_manifest_seed": 2027,
+  "evaluation_episodes": 20,
+  "checkpoint_rule": "val_reward_then_lower_cost_then_earlier",
+  "scope": "validation_tuning",
+  "ownership": "A_baselines_B_env_dqn_v1",
+  "dqn": {
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "activation": "ReLU",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "gamma": 1.0,
+    "batch_size": 64,
+    "replay_capacity": 20000,
+    "warmup_env_steps": 1000,
+    "train_every_env_steps": 1,
+    "target_sync_gradient_steps": 500,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_env_steps": 10000,
+    "loss": "SmoothL1/Huber",
+    "gradient_clip_norm": 10.0,
+    "smoke_episodes": 30,
+    "formal_episodes_per_seed": 500,
+    "validate_every_episodes": 25
+  },
+  "notes": [
+    "Uses the pilot prediction delivery. Selection and evaluation use the validation split."
+  ],
+  "action_constraint": "reserve_minimum_cost_for_remaining_requests",
+  "feature_family": "length"
+}

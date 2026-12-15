@@ -1,0 +1,21 @@
+# Restored locally from the official MMLU-Pro parquet.
+/ladder-qwen25-pro-cny-final/data/test.jsonl
+/ladder-qwen25-pro-cny-final/data/train.jsonl
+/ladder-qwen25-pro-cny-final/data/val.jsonl
+/outputs/online_expanded_4000/input/additional_questions.jsonl
+/outputs/online_expanded_4000/results/six_token/test.jsonl
+/outputs/online_expanded_4000/results/six_token/train.jsonl
+/outputs/online_expanded_4000/results/six_token/val.jsonl
+/outputs/online_expanded_4000/results/three_cny/test.jsonl
+/outputs/online_expanded_4000/results/three_cny/train.jsonl
+/outputs/online_expanded_4000/results/three_cny/val.jsonl
+/qwen-six-2000-token-final/data/scored/test.jsonl
+/qwen-six-2000-token-final/data/scored/train.jsonl
+/qwen-six-2000-token-final/data/scored/val.jsonl
+/qwen-six-2000-token-final/data/test.jsonl
+/qwen-six-2000-token-final/data/train.jsonl
+/qwen-six-2000-token-final/data/val.jsonl
+
+/outputs/llm_router_benchmark/results/
+/outputs/online_expanded_4000/results/attempts.sqlite*
+/siliconflow-live/private/

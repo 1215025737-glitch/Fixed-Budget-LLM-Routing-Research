@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "original_16_files_byte_identical": {
+    "methods.csv": true,
+    "episodes.csv": true,
+    "steps.jsonl": true,
+    "predictions.json": true,
+    "run.json": true
+  },
+  "text_supplement": {
+    "validation_candidates": true,
+    "validation_baseline": true,
+    "validation_winner": true,
+    "test_result": true,
+    "test_comparisons": true,
+    "test_actions_bytes": true
+  },
+  "new_environment": {
+    "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+    "python_executable": "D:\\python\\python.exe",
+    "torch": "2.11.0+cu128",
+    "device": "cpu",
+    "torch_threads": 1,
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2"
+  },
+  "scope": "Fixed existing checkpoints; evaluation replay, no retraining."
+}

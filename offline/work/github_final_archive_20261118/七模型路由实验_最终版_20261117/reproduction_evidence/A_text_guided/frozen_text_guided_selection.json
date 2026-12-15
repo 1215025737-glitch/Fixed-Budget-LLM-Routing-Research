@@ -1,0 +1,3203 @@
+{
+  "scope": "supplementary_text_budget_rule_plus_existing_c00_DQN",
+  "timestamp": "2026-11-18T02:04:09.575667+00:00",
+  "environment": {
+    "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+    "python_executable": "D:\\conda_envs\\dqn\\python.exe",
+    "torch": "2.15.0+cpu",
+    "device": "cpu",
+    "torch_threads": 1,
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2"
+  },
+  "formula": "text_prediction - cost_penalty * cost + weight * legal_minmax_Q",
+  "cost_penalty": 0.1,
+  "candidate_weights": [
+    0.01,
+    0.03,
+    0.06,
+    0.1,
+    0.2
+  ],
+  "hashes": {
+    "entrypoint": "84eac13d943b384d5ed3ddcd771399344902067845f34917089a8f3741528f42",
+    "B_manifest": "3452528595bd1fcfa9635d3cdc65ba3d0ebc7fec8b96c47dda67e9839d54411d",
+    "B_frozen_selection": "592d4b9366bb5f4d1cda3018262dd9f57cd2e46e19474be64326631705887509",
+    "checkpoints": [
+      "c7192b8d3f259a272df561b3e47b96e393101d7a9c4d96083e2a5140ce9e0832",
+      "d96bc739176397bdb128d115664b5205ad9dae1f03ff3e984be47fc471d0b674",
+      "0e18c5d452de65abab88a1f328ba0aa48e7752b00c458944178e659f930375db"
+    ],
+    "validation_inputs": {
+      "status": "DEVELOPMENT_PILOT_SMOKE",
+      "extension_proposal_sha256": "750d9f44fb26d876862043989abd309645a8c1b363718a45a95b27beff9bc539",
+      "base_config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+      "base_protocol_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+      "validation_episode_manifest_sha256": "7a2feb98e67e5591b728707d9f64464a143eac89e4664707d5b677337f228f3b",
+      "train": {
+        "rows": 6025,
+        "manifest_sha256": "f7e5adddf59731f2b42e8090cb1923e4174ba8f646ec9152d631a0282a5d86c6",
+        "prediction_sha256": "774bfc31709e9f81664ad151324ae4fe04316f616d89f26f5d0cbc6b65f63f1f",
+        "status": "PILOT_NOT_FROZEN_FOR_FINAL_TRAINING",
+        "declared_source": "out_of_fold",
+        "source_order_matches": true
+      },
+      "val": {
+        "rows": 2008,
+        "manifest_sha256": "6e74722272fdc90a100e37599617d9073250589d0911498ceafd401035e22237",
+        "prediction_sha256": "ed1fbf04bb982c40571ec5640b91bf4321539a79e0d4d2e35b91dc2e1094ad7c",
+        "status": "DEVELOPMENT_VALIDATION_NOT_FINAL_TEST",
+        "declared_source": "full_train_fit",
+        "source_order_matches": true
+      }
+    }
+  },
+  "selection_rule": "validation score, then lower cost, then smaller Q weight",
+  "validation_text_rule_baseline": {
+    "weight": 0.0,
+    "score": 0.6345,
+    "sample_std_across_seeds": 0.0,
+    "mean_cost": 300.0,
+    "coverage": 1.0,
+    "seeds": [
+      {
+        "seed": 0,
+        "score": 0.6345,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "score": 0.6345,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "score": 0.6345,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      }
+    ],
+    "episodes": [
+      {
+        "seed": 0,
+        "episode_id": "val_00",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_01",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_02",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_03",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_04",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_05",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_06",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_07",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_08",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_09",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_10",
+        "score": 0.52,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_11",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_12",
+        "score": 0.68,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_13",
+        "score": 0.67,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_14",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_15",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_16",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_17",
+        "score": 0.71,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_18",
+        "score": 0.73,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_19",
+        "score": 0.57,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_00",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_01",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_02",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_03",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_04",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_05",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_06",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_07",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_08",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_09",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_10",
+        "score": 0.52,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_11",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_12",
+        "score": 0.68,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_13",
+        "score": 0.67,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_14",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_15",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_16",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_17",
+        "score": 0.71,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_18",
+        "score": 0.73,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_19",
+        "score": 0.57,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_00",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_01",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_02",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_03",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_04",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_05",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_06",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_07",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_08",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_09",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_10",
+        "score": 0.52,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_11",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_12",
+        "score": 0.68,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_13",
+        "score": 0.67,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_14",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_15",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_16",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_17",
+        "score": 0.71,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_18",
+        "score": 0.73,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_19",
+        "score": 0.57,
+        "cost": 300.0,
+        "coverage": 1.0
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "weight": 0.2,
+      "score": 0.644,
+      "sample_std_across_seeds": 0.006726812023536869,
+      "mean_cost": 299.94166666666666,
+      "coverage": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "score": 0.6365,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "score": 0.6495,
+          "mean_cost": 299.975,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "score": 0.646,
+          "mean_cost": 299.85,
+          "coverage": 1.0
+        }
+      ],
+      "episodes": [
+        {
+          "seed": 0,
+          "episode_id": "val_00",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_02",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_03",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_04",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_05",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_06",
+          "score": 0.59,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_07",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_08",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_09",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_10",
+          "score": 0.51,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_11",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_12",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_13",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_15",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_16",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_17",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_19",
+          "score": 0.56,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_01",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_02",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_03",
+          "score": 0.67,
+          "cost": 299.5,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_04",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_05",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_06",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_07",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_09",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_10",
+          "score": 0.54,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_12",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_13",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_14",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_15",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_16",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_19",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_00",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_01",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_02",
+          "score": 0.68,
+          "cost": 299.5,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_03",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_04",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_05",
+          "score": 0.64,
+          "cost": 299.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_06",
+          "score": 0.59,
+          "cost": 298.5,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_07",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_09",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_10",
+          "score": 0.54,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_11",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_12",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_13",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_14",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_15",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_16",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_19",
+          "score": 0.58,
+          "cost": 300.0,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "weight": 0.1,
+      "score": 0.6403333333333333,
+      "sample_std_across_seeds": 0.005107184482014878,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "score": 0.6345,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "score": 0.644,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "score": 0.6425,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        }
+      ],
+      "episodes": [
+        {
+          "seed": 0,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_02",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_03",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_04",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_05",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_06",
+          "score": 0.56,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_07",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_08",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_09",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_10",
+          "score": 0.52,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_11",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_13",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_14",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_16",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_18",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_19",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_01",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_02",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_03",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_04",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_05",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_06",
+          "score": 0.59,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_09",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_10",
+          "score": 0.53,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_12",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_13",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_14",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_15",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_16",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_19",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_00",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_02",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_03",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_04",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_05",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_06",
+          "score": 0.58,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_07",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_09",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_10",
+          "score": 0.54,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_12",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_13",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_14",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_16",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_19",
+          "score": 0.58,
+          "cost": 300.0,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "weight": 0.06,
+      "score": 0.6363333333333333,
+      "sample_std_across_seeds": 0.004368447474027079,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "score": 0.6315,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "score": 0.64,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "score": 0.6375,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        }
+      ],
+      "episodes": [
+        {
+          "seed": 0,
+          "episode_id": "val_00",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_02",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_03",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_04",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_05",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_06",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_07",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_09",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_10",
+          "score": 0.54,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_11",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_13",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_16",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_19",
+          "score": 0.56,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_00",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_01",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_02",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_03",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_04",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_05",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_06",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_09",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_10",
+          "score": 0.53,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_12",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_13",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_14",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_16",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_17",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_19",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_02",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_03",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_04",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_05",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_06",
+          "score": 0.58,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_09",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_10",
+          "score": 0.53,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_12",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_13",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_16",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_17",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_18",
+          "score": 0.72,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_19",
+          "score": 0.58,
+          "cost": 300.0,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "weight": 0.01,
+      "score": 0.6358333333333334,
+      "sample_std_across_seeds": 0.001607275126832149,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "score": 0.634,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "score": 0.637,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "score": 0.6365,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        }
+      ],
+      "episodes": [
+        {
+          "seed": 0,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_02",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_03",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_04",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_05",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_06",
+          "score": 0.58,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_09",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_10",
+          "score": 0.52,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_13",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_16",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_18",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_19",
+          "score": 0.56,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_02",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_03",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_04",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_05",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_06",
+          "score": 0.59,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_09",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_10",
+          "score": 0.54,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_13",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_16",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_17",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_18",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_19",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_02",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_03",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_04",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_05",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_06",
+          "score": 0.59,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_09",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_10",
+          "score": 0.54,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_13",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_15",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_16",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_17",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_18",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_19",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "weight": 0.03,
+      "score": 0.6351666666666667,
+      "sample_std_across_seeds": 0.0018929694486000733,
+      "mean_cost": 300.0,
+      "coverage": 1.0,
+      "seeds": [
+        {
+          "seed": 0,
+          "score": 0.633,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "score": 0.6365,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "score": 0.636,
+          "mean_cost": 300.0,
+          "coverage": 1.0
+        }
+      ],
+      "episodes": [
+        {
+          "seed": 0,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_01",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_02",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_03",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_04",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_05",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_06",
+          "score": 0.58,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_07",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_09",
+          "score": 0.69,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_10",
+          "score": 0.54,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_13",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_15",
+          "score": 0.6,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_16",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_17",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_18",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 0,
+          "episode_id": "val_19",
+          "score": 0.56,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_01",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_02",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_03",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_04",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_05",
+          "score": 0.64,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_06",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_09",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_10",
+          "score": 0.53,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_11",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_13",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_14",
+          "score": 0.67,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_15",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_16",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_17",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_18",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 1,
+          "episode_id": "val_19",
+          "score": 0.56,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_00",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_01",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_02",
+          "score": 0.65,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_03",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_04",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_05",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_06",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_07",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_08",
+          "score": 0.63,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_09",
+          "score": 0.7,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_10",
+          "score": 0.53,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_11",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_12",
+          "score": 0.68,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_13",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_14",
+          "score": 0.66,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_15",
+          "score": 0.62,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_16",
+          "score": 0.61,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_17",
+          "score": 0.71,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_18",
+          "score": 0.73,
+          "cost": 300.0,
+          "coverage": 1.0
+        },
+        {
+          "seed": 2,
+          "episode_id": "val_19",
+          "score": 0.57,
+          "cost": 300.0,
+          "coverage": 1.0
+        }
+      ]
+    }
+  ],
+  "winner": {
+    "weight": 0.2,
+    "score": 0.644,
+    "sample_std_across_seeds": 0.006726812023536869,
+    "mean_cost": 299.94166666666666,
+    "coverage": 1.0,
+    "seeds": [
+      {
+        "seed": 0,
+        "score": 0.6365,
+        "mean_cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "score": 0.6495,
+        "mean_cost": 299.975,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "score": 0.646,
+        "mean_cost": 299.85,
+        "coverage": 1.0
+      }
+    ],
+    "episodes": [
+      {
+        "seed": 0,
+        "episode_id": "val_00",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_01",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_02",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_03",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_04",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_05",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_06",
+        "score": 0.59,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_07",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_08",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_09",
+        "score": 0.73,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_10",
+        "score": 0.51,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_11",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_12",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_13",
+        "score": 0.68,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_14",
+        "score": 0.66,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_15",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_16",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_17",
+        "score": 0.68,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_18",
+        "score": 0.72,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 0,
+        "episode_id": "val_19",
+        "score": 0.56,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_00",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_01",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_02",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_03",
+        "score": 0.67,
+        "cost": 299.5,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_04",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_05",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_06",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_07",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_08",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_09",
+        "score": 0.73,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_10",
+        "score": 0.54,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_11",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_12",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_13",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_14",
+        "score": 0.68,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_15",
+        "score": 0.62,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_16",
+        "score": 0.61,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_17",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_18",
+        "score": 0.72,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 1,
+        "episode_id": "val_19",
+        "score": 0.57,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_00",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_01",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_02",
+        "score": 0.68,
+        "cost": 299.5,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_03",
+        "score": 0.67,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_04",
+        "score": 0.65,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_05",
+        "score": 0.64,
+        "cost": 299.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_06",
+        "score": 0.59,
+        "cost": 298.5,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_07",
+        "score": 0.64,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_08",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_09",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_10",
+        "score": 0.54,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_11",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_12",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_13",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_14",
+        "score": 0.69,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_15",
+        "score": 0.63,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_16",
+        "score": 0.6,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_17",
+        "score": 0.7,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_18",
+        "score": 0.72,
+        "cost": 300.0,
+        "coverage": 1.0
+      },
+      {
+        "seed": 2,
+        "episode_id": "val_19",
+        "score": 0.58,
+        "cost": 300.0,
+        "coverage": 1.0
+      }
+    ]
+  }
+}

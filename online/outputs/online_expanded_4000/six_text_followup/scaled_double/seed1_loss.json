@@ -1,0 +1,4802 @@
+[
+  {
+    "episode": 1,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 32,
+    "observation_coverage": 0.0022222222222222222
+  },
+  {
+    "episode": 2,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 64,
+    "observation_coverage": 0.0044444444444444444
+  },
+  {
+    "episode": 3,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 94,
+    "observation_coverage": 0.006527777777777778
+  },
+  {
+    "episode": 4,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 126,
+    "observation_coverage": 0.00875
+  },
+  {
+    "episode": 5,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 156,
+    "observation_coverage": 0.010833333333333334
+  },
+  {
+    "episode": 6,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 187,
+    "observation_coverage": 0.012986111111111111
+  },
+  {
+    "episode": 7,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 218,
+    "observation_coverage": 0.01513888888888889
+  },
+  {
+    "episode": 8,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 251,
+    "observation_coverage": 0.017430555555555557
+  },
+  {
+    "episode": 9,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 14,
+    "distinct_observed_pairs": 279,
+    "observation_coverage": 0.019375
+  },
+  {
+    "episode": 10,
+    "mean_loss": null,
+    "updates": 0,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 312,
+    "observation_coverage": 0.021666666666666667
+  },
+  {
+    "episode": 11,
+    "mean_loss": 0.11977489471435547,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 341,
+    "observation_coverage": 0.023680555555555555
+  },
+  {
+    "episode": 12,
+    "mean_loss": 0.10369553565979003,
+    "updates": 50,
+    "episode_reward": 13,
+    "distinct_observed_pairs": 368,
+    "observation_coverage": 0.025555555555555557
+  },
+  {
+    "episode": 13,
+    "mean_loss": 0.10162373542785645,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 398,
+    "observation_coverage": 0.02763888888888889
+  },
+  {
+    "episode": 14,
+    "mean_loss": 0.1059525489807129,
+    "updates": 50,
+    "episode_reward": 14,
+    "distinct_observed_pairs": 427,
+    "observation_coverage": 0.029652777777777778
+  },
+  {
+    "episode": 15,
+    "mean_loss": 0.09866767883300781,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 460,
+    "observation_coverage": 0.03194444444444444
+  },
+  {
+    "episode": 16,
+    "mean_loss": 0.09428459167480469,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 490,
+    "observation_coverage": 0.034027777777777775
+  },
+  {
+    "episode": 17,
+    "mean_loss": 0.09019320487976074,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 525,
+    "observation_coverage": 0.036458333333333336
+  },
+  {
+    "episode": 18,
+    "mean_loss": 0.09211020469665528,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 558,
+    "observation_coverage": 0.03875
+  },
+  {
+    "episode": 19,
+    "mean_loss": 0.08800443649291992,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 586,
+    "observation_coverage": 0.04069444444444444
+  },
+  {
+    "episode": 20,
+    "mean_loss": 0.09022048950195312,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 615,
+    "observation_coverage": 0.042708333333333334
+  },
+  {
+    "episode": 21,
+    "mean_loss": 0.0911611270904541,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 643,
+    "observation_coverage": 0.04465277777777778
+  },
+  {
+    "episode": 22,
+    "mean_loss": 0.09054213523864746,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 675,
+    "observation_coverage": 0.046875
+  },
+  {
+    "episode": 23,
+    "mean_loss": 0.08644721984863281,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 706,
+    "observation_coverage": 0.04902777777777778
+  },
+  {
+    "episode": 24,
+    "mean_loss": 0.0873514461517334,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 733,
+    "observation_coverage": 0.050902777777777776
+  },
+  {
+    "episode": 25,
+    "mean_loss": 0.08889616966247559,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 764,
+    "observation_coverage": 0.05305555555555556
+  },
+  {
+    "episode": 26,
+    "mean_loss": 0.08362581253051758,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 792,
+    "observation_coverage": 0.055
+  },
+  {
+    "episode": 27,
+    "mean_loss": 0.08272604942321778,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 819,
+    "observation_coverage": 0.056875
+  },
+  {
+    "episode": 28,
+    "mean_loss": 0.08133238792419434,
+    "updates": 50,
+    "episode_reward": 13,
+    "distinct_observed_pairs": 845,
+    "observation_coverage": 0.058680555555555555
+  },
+  {
+    "episode": 29,
+    "mean_loss": 0.08410062789916992,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 877,
+    "observation_coverage": 0.06090277777777778
+  },
+  {
+    "episode": 30,
+    "mean_loss": 0.08239173889160156,
+    "updates": 50,
+    "episode_reward": 14,
+    "distinct_observed_pairs": 908,
+    "observation_coverage": 0.06305555555555556
+  },
+  {
+    "episode": 31,
+    "mean_loss": 0.09023310661315918,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 936,
+    "observation_coverage": 0.065
+  },
+  {
+    "episode": 32,
+    "mean_loss": 0.09007582664489747,
+    "updates": 50,
+    "episode_reward": 13,
+    "distinct_observed_pairs": 963,
+    "observation_coverage": 0.066875
+  },
+  {
+    "episode": 33,
+    "mean_loss": 0.09264551162719727,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 992,
+    "observation_coverage": 0.06888888888888889
+  },
+  {
+    "episode": 34,
+    "mean_loss": 0.09064617156982421,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 1020,
+    "observation_coverage": 0.07083333333333333
+  },
+  {
+    "episode": 35,
+    "mean_loss": 0.08927732467651367,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 1050,
+    "observation_coverage": 0.07291666666666667
+  },
+  {
+    "episode": 36,
+    "mean_loss": 0.09039834022521973,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 1077,
+    "observation_coverage": 0.07479166666666667
+  },
+  {
+    "episode": 37,
+    "mean_loss": 0.08619504928588867,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 1102,
+    "observation_coverage": 0.07652777777777778
+  },
+  {
+    "episode": 38,
+    "mean_loss": 0.08478880882263183,
+    "updates": 50,
+    "episode_reward": 12,
+    "distinct_observed_pairs": 1128,
+    "observation_coverage": 0.07833333333333334
+  },
+  {
+    "episode": 39,
+    "mean_loss": 0.08585092544555664,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 1160,
+    "observation_coverage": 0.08055555555555556
+  },
+  {
+    "episode": 40,
+    "mean_loss": 0.08304452896118164,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 1190,
+    "observation_coverage": 0.08263888888888889
+  },
+  {
+    "episode": 41,
+    "mean_loss": 0.08606266975402832,
+    "updates": 50,
+    "episode_reward": 14,
+    "distinct_observed_pairs": 1215,
+    "observation_coverage": 0.084375
+  },
+  {
+    "episode": 42,
+    "mean_loss": 0.08723200798034668,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 1246,
+    "observation_coverage": 0.08652777777777777
+  },
+  {
+    "episode": 43,
+    "mean_loss": 0.08303659439086913,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 1276,
+    "observation_coverage": 0.08861111111111111
+  },
+  {
+    "episode": 44,
+    "mean_loss": 0.08693437576293946,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 1307,
+    "observation_coverage": 0.0907638888888889
+  },
+  {
+    "episode": 45,
+    "mean_loss": 0.08662991523742676,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 1337,
+    "observation_coverage": 0.09284722222222222
+  },
+  {
+    "episode": 46,
+    "mean_loss": 0.08434873580932617,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 1370,
+    "observation_coverage": 0.09513888888888888
+  },
+  {
+    "episode": 47,
+    "mean_loss": 0.08439635276794434,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 1395,
+    "observation_coverage": 0.096875
+  },
+  {
+    "episode": 48,
+    "mean_loss": 0.08361164093017578,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 1425,
+    "observation_coverage": 0.09895833333333333
+  },
+  {
+    "episode": 49,
+    "mean_loss": 0.08398393630981445,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 1456,
+    "observation_coverage": 0.10111111111111111
+  },
+  {
+    "episode": 50,
+    "mean_loss": 0.08085657119750976,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 1483,
+    "observation_coverage": 0.10298611111111111
+  },
+  {
+    "episode": 51,
+    "mean_loss": 0.08879322052001953,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 1511,
+    "observation_coverage": 0.10493055555555555
+  },
+  {
+    "episode": 52,
+    "mean_loss": 0.08740032196044922,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 1540,
+    "observation_coverage": 0.10694444444444444
+  },
+  {
+    "episode": 53,
+    "mean_loss": 0.09084579467773438,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 1567,
+    "observation_coverage": 0.10881944444444444
+  },
+  {
+    "episode": 54,
+    "mean_loss": 0.08658761024475098,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 1600,
+    "observation_coverage": 0.1111111111111111
+  },
+  {
+    "episode": 55,
+    "mean_loss": 0.08709057807922363,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 1630,
+    "observation_coverage": 0.11319444444444444
+  },
+  {
+    "episode": 56,
+    "mean_loss": 0.0837020492553711,
+    "updates": 50,
+    "episode_reward": 14,
+    "distinct_observed_pairs": 1658,
+    "observation_coverage": 0.11513888888888889
+  },
+  {
+    "episode": 57,
+    "mean_loss": 0.08555840492248536,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 1687,
+    "observation_coverage": 0.11715277777777777
+  },
+  {
+    "episode": 58,
+    "mean_loss": 0.08767603874206543,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 1716,
+    "observation_coverage": 0.11916666666666667
+  },
+  {
+    "episode": 59,
+    "mean_loss": 0.08631144523620606,
+    "updates": 50,
+    "episode_reward": 12,
+    "distinct_observed_pairs": 1744,
+    "observation_coverage": 0.12111111111111111
+  },
+  {
+    "episode": 60,
+    "mean_loss": 0.08860988616943359,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 1770,
+    "observation_coverage": 0.12291666666666666
+  },
+  {
+    "episode": 61,
+    "mean_loss": 0.08230035781860351,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 1797,
+    "observation_coverage": 0.12479166666666666
+  },
+  {
+    "episode": 62,
+    "mean_loss": 0.08704853057861328,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 1824,
+    "observation_coverage": 0.12666666666666668
+  },
+  {
+    "episode": 63,
+    "mean_loss": 0.08393555641174316,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 1850,
+    "observation_coverage": 0.1284722222222222
+  },
+  {
+    "episode": 64,
+    "mean_loss": 0.08247817039489747,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 1875,
+    "observation_coverage": 0.13020833333333334
+  },
+  {
+    "episode": 65,
+    "mean_loss": 0.0819156837463379,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 1903,
+    "observation_coverage": 0.13215277777777779
+  },
+  {
+    "episode": 66,
+    "mean_loss": 0.08504941940307617,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 1930,
+    "observation_coverage": 0.13402777777777777
+  },
+  {
+    "episode": 67,
+    "mean_loss": 0.0887057876586914,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 1960,
+    "observation_coverage": 0.1361111111111111
+  },
+  {
+    "episode": 68,
+    "mean_loss": 0.08193588256835938,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 1986,
+    "observation_coverage": 0.13791666666666666
+  },
+  {
+    "episode": 69,
+    "mean_loss": 0.08560778617858887,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 2019,
+    "observation_coverage": 0.14020833333333332
+  },
+  {
+    "episode": 70,
+    "mean_loss": 0.08606446266174317,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2048,
+    "observation_coverage": 0.14222222222222222
+  },
+  {
+    "episode": 71,
+    "mean_loss": 0.0830008602142334,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 2073,
+    "observation_coverage": 0.14395833333333333
+  },
+  {
+    "episode": 72,
+    "mean_loss": 0.08336637496948242,
+    "updates": 50,
+    "episode_reward": 14,
+    "distinct_observed_pairs": 2098,
+    "observation_coverage": 0.14569444444444443
+  },
+  {
+    "episode": 73,
+    "mean_loss": 0.0829421615600586,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2125,
+    "observation_coverage": 0.14756944444444445
+  },
+  {
+    "episode": 74,
+    "mean_loss": 0.08591858863830566,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 2147,
+    "observation_coverage": 0.14909722222222221
+  },
+  {
+    "episode": 75,
+    "mean_loss": 0.08082683563232422,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 2174,
+    "observation_coverage": 0.15097222222222223
+  },
+  {
+    "episode": 76,
+    "mean_loss": 0.09309638023376465,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2199,
+    "observation_coverage": 0.15270833333333333
+  },
+  {
+    "episode": 77,
+    "mean_loss": 0.08763224601745606,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 2223,
+    "observation_coverage": 0.154375
+  },
+  {
+    "episode": 78,
+    "mean_loss": 0.08618840217590332,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2250,
+    "observation_coverage": 0.15625
+  },
+  {
+    "episode": 79,
+    "mean_loss": 0.08997806549072265,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 2274,
+    "observation_coverage": 0.15791666666666668
+  },
+  {
+    "episode": 80,
+    "mean_loss": 0.08382338523864746,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 2300,
+    "observation_coverage": 0.1597222222222222
+  },
+  {
+    "episode": 81,
+    "mean_loss": 0.08312435150146484,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 2324,
+    "observation_coverage": 0.1613888888888889
+  },
+  {
+    "episode": 82,
+    "mean_loss": 0.08484288215637208,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 2350,
+    "observation_coverage": 0.16319444444444445
+  },
+  {
+    "episode": 83,
+    "mean_loss": 0.08360846519470215,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 2372,
+    "observation_coverage": 0.16472222222222221
+  },
+  {
+    "episode": 84,
+    "mean_loss": 0.0842528247833252,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2398,
+    "observation_coverage": 0.16652777777777777
+  },
+  {
+    "episode": 85,
+    "mean_loss": 0.08277634620666503,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 2425,
+    "observation_coverage": 0.1684027777777778
+  },
+  {
+    "episode": 86,
+    "mean_loss": 0.08152486801147461,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 2452,
+    "observation_coverage": 0.17027777777777778
+  },
+  {
+    "episode": 87,
+    "mean_loss": 0.08340932846069336,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2479,
+    "observation_coverage": 0.17215277777777777
+  },
+  {
+    "episode": 88,
+    "mean_loss": 0.08596748352050781,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 2508,
+    "observation_coverage": 0.17416666666666666
+  },
+  {
+    "episode": 89,
+    "mean_loss": 0.08580596923828125,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2534,
+    "observation_coverage": 0.17597222222222222
+  },
+  {
+    "episode": 90,
+    "mean_loss": 0.08446171760559082,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 2557,
+    "observation_coverage": 0.17756944444444445
+  },
+  {
+    "episode": 91,
+    "mean_loss": 0.0862813377380371,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 2582,
+    "observation_coverage": 0.17930555555555555
+  },
+  {
+    "episode": 92,
+    "mean_loss": 0.08512823104858398,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 2605,
+    "observation_coverage": 0.18090277777777777
+  },
+  {
+    "episode": 93,
+    "mean_loss": 0.0838401222229004,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 2626,
+    "observation_coverage": 0.1823611111111111
+  },
+  {
+    "episode": 94,
+    "mean_loss": 0.08648866653442383,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2648,
+    "observation_coverage": 0.18388888888888888
+  },
+  {
+    "episode": 95,
+    "mean_loss": 0.08221050262451172,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 2676,
+    "observation_coverage": 0.18583333333333332
+  },
+  {
+    "episode": 96,
+    "mean_loss": 0.08458702087402344,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 2701,
+    "observation_coverage": 0.18756944444444446
+  },
+  {
+    "episode": 97,
+    "mean_loss": 0.08742657661437989,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 2729,
+    "observation_coverage": 0.1895138888888889
+  },
+  {
+    "episode": 98,
+    "mean_loss": 0.08500802993774415,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 2755,
+    "observation_coverage": 0.19131944444444443
+  },
+  {
+    "episode": 99,
+    "mean_loss": 0.08745720863342285,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 2778,
+    "observation_coverage": 0.19291666666666665
+  },
+  {
+    "episode": 100,
+    "mean_loss": 0.0828470802307129,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 2804,
+    "observation_coverage": 0.1947222222222222
+  },
+  {
+    "episode": 101,
+    "mean_loss": 0.08542954444885253,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 2827,
+    "observation_coverage": 0.19631944444444444
+  },
+  {
+    "episode": 102,
+    "mean_loss": 0.08533452033996582,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 2850,
+    "observation_coverage": 0.19791666666666666
+  },
+  {
+    "episode": 103,
+    "mean_loss": 0.08409836769104004,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 2877,
+    "observation_coverage": 0.19979166666666667
+  },
+  {
+    "episode": 104,
+    "mean_loss": 0.08269861221313476,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 2895,
+    "observation_coverage": 0.20104166666666667
+  },
+  {
+    "episode": 105,
+    "mean_loss": 0.08891600608825684,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 2922,
+    "observation_coverage": 0.20291666666666666
+  },
+  {
+    "episode": 106,
+    "mean_loss": 0.08702345848083497,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 2947,
+    "observation_coverage": 0.20465277777777777
+  },
+  {
+    "episode": 107,
+    "mean_loss": 0.08170264244079589,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 2971,
+    "observation_coverage": 0.20631944444444444
+  },
+  {
+    "episode": 108,
+    "mean_loss": 0.08392679214477539,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 2995,
+    "observation_coverage": 0.20798611111111112
+  },
+  {
+    "episode": 109,
+    "mean_loss": 0.08555391311645508,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 3020,
+    "observation_coverage": 0.20972222222222223
+  },
+  {
+    "episode": 110,
+    "mean_loss": 0.08391159057617187,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 3041,
+    "observation_coverage": 0.21118055555555557
+  },
+  {
+    "episode": 111,
+    "mean_loss": 0.0846048641204834,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3065,
+    "observation_coverage": 0.21284722222222222
+  },
+  {
+    "episode": 112,
+    "mean_loss": 0.08228549957275391,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 3089,
+    "observation_coverage": 0.2145138888888889
+  },
+  {
+    "episode": 113,
+    "mean_loss": 0.08496089935302735,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 3109,
+    "observation_coverage": 0.21590277777777778
+  },
+  {
+    "episode": 114,
+    "mean_loss": 0.08053279876708984,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 3132,
+    "observation_coverage": 0.2175
+  },
+  {
+    "episode": 115,
+    "mean_loss": 0.08642626762390136,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 3157,
+    "observation_coverage": 0.2192361111111111
+  },
+  {
+    "episode": 116,
+    "mean_loss": 0.0821060848236084,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 3187,
+    "observation_coverage": 0.22131944444444446
+  },
+  {
+    "episode": 117,
+    "mean_loss": 0.08844715118408203,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3212,
+    "observation_coverage": 0.22305555555555556
+  },
+  {
+    "episode": 118,
+    "mean_loss": 0.08820517539978028,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 3239,
+    "observation_coverage": 0.22493055555555555
+  },
+  {
+    "episode": 119,
+    "mean_loss": 0.0893958854675293,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 3264,
+    "observation_coverage": 0.22666666666666666
+  },
+  {
+    "episode": 120,
+    "mean_loss": 0.08614507675170899,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 3282,
+    "observation_coverage": 0.22791666666666666
+  },
+  {
+    "episode": 121,
+    "mean_loss": 0.08493580818176269,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 3306,
+    "observation_coverage": 0.22958333333333333
+  },
+  {
+    "episode": 122,
+    "mean_loss": 0.08758445739746094,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 3333,
+    "observation_coverage": 0.23145833333333332
+  },
+  {
+    "episode": 123,
+    "mean_loss": 0.08410122871398926,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 3360,
+    "observation_coverage": 0.23333333333333334
+  },
+  {
+    "episode": 124,
+    "mean_loss": 0.08745138168334961,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3383,
+    "observation_coverage": 0.23493055555555556
+  },
+  {
+    "episode": 125,
+    "mean_loss": 0.08128787040710449,
+    "updates": 50,
+    "episode_reward": 15,
+    "distinct_observed_pairs": 3403,
+    "observation_coverage": 0.23631944444444444
+  },
+  {
+    "episode": 126,
+    "mean_loss": 0.0880893325805664,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3425,
+    "observation_coverage": 0.2378472222222222
+  },
+  {
+    "episode": 127,
+    "mean_loss": 0.08489784240722656,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 3444,
+    "observation_coverage": 0.23916666666666667
+  },
+  {
+    "episode": 128,
+    "mean_loss": 0.08211886405944824,
+    "updates": 50,
+    "episode_reward": 15,
+    "distinct_observed_pairs": 3464,
+    "observation_coverage": 0.24055555555555555
+  },
+  {
+    "episode": 129,
+    "mean_loss": 0.08259995460510254,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 3488,
+    "observation_coverage": 0.24222222222222223
+  },
+  {
+    "episode": 130,
+    "mean_loss": 0.0824575138092041,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 3514,
+    "observation_coverage": 0.2440277777777778
+  },
+  {
+    "episode": 131,
+    "mean_loss": 0.08171922683715821,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 3532,
+    "observation_coverage": 0.2452777777777778
+  },
+  {
+    "episode": 132,
+    "mean_loss": 0.08340916633605958,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 3553,
+    "observation_coverage": 0.2467361111111111
+  },
+  {
+    "episode": 133,
+    "mean_loss": 0.08133588790893555,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3577,
+    "observation_coverage": 0.24840277777777778
+  },
+  {
+    "episode": 134,
+    "mean_loss": 0.08542040824890136,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 3599,
+    "observation_coverage": 0.24993055555555554
+  },
+  {
+    "episode": 135,
+    "mean_loss": 0.0853010082244873,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 3621,
+    "observation_coverage": 0.25145833333333334
+  },
+  {
+    "episode": 136,
+    "mean_loss": 0.08678144454956055,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 3645,
+    "observation_coverage": 0.253125
+  },
+  {
+    "episode": 137,
+    "mean_loss": 0.08597180366516113,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 3663,
+    "observation_coverage": 0.254375
+  },
+  {
+    "episode": 138,
+    "mean_loss": 0.0880964756011963,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 3682,
+    "observation_coverage": 0.25569444444444445
+  },
+  {
+    "episode": 139,
+    "mean_loss": 0.08896711349487305,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 3705,
+    "observation_coverage": 0.25729166666666664
+  },
+  {
+    "episode": 140,
+    "mean_loss": 0.08313437461853028,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 3727,
+    "observation_coverage": 0.25881944444444444
+  },
+  {
+    "episode": 141,
+    "mean_loss": 0.08580780029296875,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 3752,
+    "observation_coverage": 0.26055555555555554
+  },
+  {
+    "episode": 142,
+    "mean_loss": 0.08436266899108887,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 3771,
+    "observation_coverage": 0.261875
+  },
+  {
+    "episode": 143,
+    "mean_loss": 0.08565489768981933,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 3791,
+    "observation_coverage": 0.2632638888888889
+  },
+  {
+    "episode": 144,
+    "mean_loss": 0.08314339637756347,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 3813,
+    "observation_coverage": 0.26479166666666665
+  },
+  {
+    "episode": 145,
+    "mean_loss": 0.08161860466003418,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 3833,
+    "observation_coverage": 0.26618055555555553
+  },
+  {
+    "episode": 146,
+    "mean_loss": 0.08575490951538085,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 3853,
+    "observation_coverage": 0.26756944444444447
+  },
+  {
+    "episode": 147,
+    "mean_loss": 0.08580223083496094,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3871,
+    "observation_coverage": 0.26881944444444444
+  },
+  {
+    "episode": 148,
+    "mean_loss": 0.08485999107360839,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3890,
+    "observation_coverage": 0.2701388888888889
+  },
+  {
+    "episode": 149,
+    "mean_loss": 0.0849483585357666,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 3909,
+    "observation_coverage": 0.27145833333333336
+  },
+  {
+    "episode": 150,
+    "mean_loss": 0.0824959373474121,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 3928,
+    "observation_coverage": 0.2727777777777778
+  },
+  {
+    "episode": 151,
+    "mean_loss": 0.08415363311767578,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 3946,
+    "observation_coverage": 0.27402777777777776
+  },
+  {
+    "episode": 152,
+    "mean_loss": 0.08295649528503418,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 3965,
+    "observation_coverage": 0.27534722222222224
+  },
+  {
+    "episode": 153,
+    "mean_loss": 0.0829733943939209,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 3981,
+    "observation_coverage": 0.2764583333333333
+  },
+  {
+    "episode": 154,
+    "mean_loss": 0.08413073539733887,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 4001,
+    "observation_coverage": 0.27784722222222225
+  },
+  {
+    "episode": 155,
+    "mean_loss": 0.08055033683776855,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 4025,
+    "observation_coverage": 0.2795138888888889
+  },
+  {
+    "episode": 156,
+    "mean_loss": 0.08644949913024902,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4043,
+    "observation_coverage": 0.28076388888888887
+  },
+  {
+    "episode": 157,
+    "mean_loss": 0.08624434471130371,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 4059,
+    "observation_coverage": 0.281875
+  },
+  {
+    "episode": 158,
+    "mean_loss": 0.08484430313110351,
+    "updates": 50,
+    "episode_reward": 31,
+    "distinct_observed_pairs": 4078,
+    "observation_coverage": 0.28319444444444447
+  },
+  {
+    "episode": 159,
+    "mean_loss": 0.08767407417297363,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 4094,
+    "observation_coverage": 0.28430555555555553
+  },
+  {
+    "episode": 160,
+    "mean_loss": 0.08800839424133301,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 4112,
+    "observation_coverage": 0.28555555555555556
+  },
+  {
+    "episode": 161,
+    "mean_loss": 0.08886991500854492,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 4131,
+    "observation_coverage": 0.286875
+  },
+  {
+    "episode": 162,
+    "mean_loss": 0.08058116912841796,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 4152,
+    "observation_coverage": 0.28833333333333333
+  },
+  {
+    "episode": 163,
+    "mean_loss": 0.0836789608001709,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4167,
+    "observation_coverage": 0.289375
+  },
+  {
+    "episode": 164,
+    "mean_loss": 0.08745328903198242,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4180,
+    "observation_coverage": 0.2902777777777778
+  },
+  {
+    "episode": 165,
+    "mean_loss": 0.08736073493957519,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4195,
+    "observation_coverage": 0.29131944444444446
+  },
+  {
+    "episode": 166,
+    "mean_loss": 0.0825722312927246,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4213,
+    "observation_coverage": 0.29256944444444444
+  },
+  {
+    "episode": 167,
+    "mean_loss": 0.0864920425415039,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 4233,
+    "observation_coverage": 0.2939583333333333
+  },
+  {
+    "episode": 168,
+    "mean_loss": 0.08474185943603516,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 4248,
+    "observation_coverage": 0.295
+  },
+  {
+    "episode": 169,
+    "mean_loss": 0.08533496856689453,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 4264,
+    "observation_coverage": 0.2961111111111111
+  },
+  {
+    "episode": 170,
+    "mean_loss": 0.08705488204956055,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4277,
+    "observation_coverage": 0.2970138888888889
+  },
+  {
+    "episode": 171,
+    "mean_loss": 0.0847791576385498,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4290,
+    "observation_coverage": 0.29791666666666666
+  },
+  {
+    "episode": 172,
+    "mean_loss": 0.08748807907104492,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 4301,
+    "observation_coverage": 0.29868055555555556
+  },
+  {
+    "episode": 173,
+    "mean_loss": 0.0852897548675537,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4316,
+    "observation_coverage": 0.2997222222222222
+  },
+  {
+    "episode": 174,
+    "mean_loss": 0.0846738052368164,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 4335,
+    "observation_coverage": 0.30104166666666665
+  },
+  {
+    "episode": 175,
+    "mean_loss": 0.08908048629760743,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 4347,
+    "observation_coverage": 0.301875
+  },
+  {
+    "episode": 176,
+    "mean_loss": 0.08471963882446289,
+    "updates": 50,
+    "episode_reward": 30,
+    "distinct_observed_pairs": 4364,
+    "observation_coverage": 0.3030555555555556
+  },
+  {
+    "episode": 177,
+    "mean_loss": 0.08219440460205078,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 4375,
+    "observation_coverage": 0.3038194444444444
+  },
+  {
+    "episode": 178,
+    "mean_loss": 0.08563353538513184,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 4389,
+    "observation_coverage": 0.3047916666666667
+  },
+  {
+    "episode": 179,
+    "mean_loss": 0.08110953330993652,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 4408,
+    "observation_coverage": 0.3061111111111111
+  },
+  {
+    "episode": 180,
+    "mean_loss": 0.08294343948364258,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 4427,
+    "observation_coverage": 0.30743055555555554
+  },
+  {
+    "episode": 181,
+    "mean_loss": 0.0867116928100586,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4440,
+    "observation_coverage": 0.30833333333333335
+  },
+  {
+    "episode": 182,
+    "mean_loss": 0.08707655906677246,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4450,
+    "observation_coverage": 0.3090277777777778
+  },
+  {
+    "episode": 183,
+    "mean_loss": 0.08794857978820801,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4465,
+    "observation_coverage": 0.31006944444444445
+  },
+  {
+    "episode": 184,
+    "mean_loss": 0.08736644744873047,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4474,
+    "observation_coverage": 0.31069444444444444
+  },
+  {
+    "episode": 185,
+    "mean_loss": 0.08757439613342285,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 4492,
+    "observation_coverage": 0.31194444444444447
+  },
+  {
+    "episode": 186,
+    "mean_loss": 0.08456253051757813,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4505,
+    "observation_coverage": 0.3128472222222222
+  },
+  {
+    "episode": 187,
+    "mean_loss": 0.08160823822021485,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4514,
+    "observation_coverage": 0.3134722222222222
+  },
+  {
+    "episode": 188,
+    "mean_loss": 0.08521995544433594,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 4528,
+    "observation_coverage": 0.31444444444444447
+  },
+  {
+    "episode": 189,
+    "mean_loss": 0.082575101852417,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 4542,
+    "observation_coverage": 0.3154166666666667
+  },
+  {
+    "episode": 190,
+    "mean_loss": 0.08821700096130371,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4554,
+    "observation_coverage": 0.31625
+  },
+  {
+    "episode": 191,
+    "mean_loss": 0.08578462600708008,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 4567,
+    "observation_coverage": 0.3171527777777778
+  },
+  {
+    "episode": 192,
+    "mean_loss": 0.08627219200134277,
+    "updates": 50,
+    "episode_reward": 15,
+    "distinct_observed_pairs": 4580,
+    "observation_coverage": 0.31805555555555554
+  },
+  {
+    "episode": 193,
+    "mean_loss": 0.0832439136505127,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4597,
+    "observation_coverage": 0.3192361111111111
+  },
+  {
+    "episode": 194,
+    "mean_loss": 0.08461443901062012,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4613,
+    "observation_coverage": 0.3203472222222222
+  },
+  {
+    "episode": 195,
+    "mean_loss": 0.08391357421875,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 4626,
+    "observation_coverage": 0.32125
+  },
+  {
+    "episode": 196,
+    "mean_loss": 0.084591064453125,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 4638,
+    "observation_coverage": 0.32208333333333333
+  },
+  {
+    "episode": 197,
+    "mean_loss": 0.08760181427001953,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 4646,
+    "observation_coverage": 0.32263888888888886
+  },
+  {
+    "episode": 198,
+    "mean_loss": 0.08174750328063965,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4655,
+    "observation_coverage": 0.3232638888888889
+  },
+  {
+    "episode": 199,
+    "mean_loss": 0.08508856773376465,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 4667,
+    "observation_coverage": 0.3240972222222222
+  },
+  {
+    "episode": 200,
+    "mean_loss": 0.08878554344177246,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 4674,
+    "observation_coverage": 0.32458333333333333
+  },
+  {
+    "episode": 201,
+    "mean_loss": 0.08445332527160644,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4686,
+    "observation_coverage": 0.3254166666666667
+  },
+  {
+    "episode": 202,
+    "mean_loss": 0.08026938438415528,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4695,
+    "observation_coverage": 0.3260416666666667
+  },
+  {
+    "episode": 203,
+    "mean_loss": 0.08403698921203613,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 4702,
+    "observation_coverage": 0.32652777777777775
+  },
+  {
+    "episode": 204,
+    "mean_loss": 0.08471918106079102,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4714,
+    "observation_coverage": 0.3273611111111111
+  },
+  {
+    "episode": 205,
+    "mean_loss": 0.08045625686645508,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 4719,
+    "observation_coverage": 0.3277083333333333
+  },
+  {
+    "episode": 206,
+    "mean_loss": 0.08238075256347656,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 4730,
+    "observation_coverage": 0.3284722222222222
+  },
+  {
+    "episode": 207,
+    "mean_loss": 0.0874220848083496,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4742,
+    "observation_coverage": 0.3293055555555556
+  },
+  {
+    "episode": 208,
+    "mean_loss": 0.08336597442626953,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4753,
+    "observation_coverage": 0.33006944444444447
+  },
+  {
+    "episode": 209,
+    "mean_loss": 0.09015037536621094,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4761,
+    "observation_coverage": 0.330625
+  },
+  {
+    "episode": 210,
+    "mean_loss": 0.0839671516418457,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 4765,
+    "observation_coverage": 0.33090277777777777
+  },
+  {
+    "episode": 211,
+    "mean_loss": 0.0897970199584961,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4770,
+    "observation_coverage": 0.33125
+  },
+  {
+    "episode": 212,
+    "mean_loss": 0.08426764488220215,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4783,
+    "observation_coverage": 0.3321527777777778
+  },
+  {
+    "episode": 213,
+    "mean_loss": 0.08694721221923828,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 4791,
+    "observation_coverage": 0.33270833333333333
+  },
+  {
+    "episode": 214,
+    "mean_loss": 0.08620980262756348,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4802,
+    "observation_coverage": 0.3334722222222222
+  },
+  {
+    "episode": 215,
+    "mean_loss": 0.08622183799743652,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4810,
+    "observation_coverage": 0.33402777777777776
+  },
+  {
+    "episode": 216,
+    "mean_loss": 0.08404565811157226,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 4820,
+    "observation_coverage": 0.3347222222222222
+  },
+  {
+    "episode": 217,
+    "mean_loss": 0.08796213150024414,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 4832,
+    "observation_coverage": 0.33555555555555555
+  },
+  {
+    "episode": 218,
+    "mean_loss": 0.08733537673950195,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4840,
+    "observation_coverage": 0.33611111111111114
+  },
+  {
+    "episode": 219,
+    "mean_loss": 0.08534868240356445,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4850,
+    "observation_coverage": 0.3368055555555556
+  },
+  {
+    "episode": 220,
+    "mean_loss": 0.08843008041381836,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4862,
+    "observation_coverage": 0.3376388888888889
+  },
+  {
+    "episode": 221,
+    "mean_loss": 0.08182782173156739,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 4871,
+    "observation_coverage": 0.33826388888888886
+  },
+  {
+    "episode": 222,
+    "mean_loss": 0.0831831455230713,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4884,
+    "observation_coverage": 0.33916666666666667
+  },
+  {
+    "episode": 223,
+    "mean_loss": 0.07981910705566406,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4889,
+    "observation_coverage": 0.3395138888888889
+  },
+  {
+    "episode": 224,
+    "mean_loss": 0.08098518371582031,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 4900,
+    "observation_coverage": 0.3402777777777778
+  },
+  {
+    "episode": 225,
+    "mean_loss": 0.08380829811096191,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4908,
+    "observation_coverage": 0.3408333333333333
+  },
+  {
+    "episode": 226,
+    "mean_loss": 0.0810721206665039,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4918,
+    "observation_coverage": 0.34152777777777776
+  },
+  {
+    "episode": 227,
+    "mean_loss": 0.08504107475280762,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4924,
+    "observation_coverage": 0.34194444444444444
+  },
+  {
+    "episode": 228,
+    "mean_loss": 0.08665088653564453,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 4933,
+    "observation_coverage": 0.3425694444444444
+  },
+  {
+    "episode": 229,
+    "mean_loss": 0.08249063491821289,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 4941,
+    "observation_coverage": 0.343125
+  },
+  {
+    "episode": 230,
+    "mean_loss": 0.08559810638427734,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 4946,
+    "observation_coverage": 0.34347222222222223
+  },
+  {
+    "episode": 231,
+    "mean_loss": 0.08538044929504394,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 4952,
+    "observation_coverage": 0.3438888888888889
+  },
+  {
+    "episode": 232,
+    "mean_loss": 0.08711568832397461,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 4959,
+    "observation_coverage": 0.344375
+  },
+  {
+    "episode": 233,
+    "mean_loss": 0.08187727928161621,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4965,
+    "observation_coverage": 0.34479166666666666
+  },
+  {
+    "episode": 234,
+    "mean_loss": 0.08420427322387695,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4971,
+    "observation_coverage": 0.34520833333333334
+  },
+  {
+    "episode": 235,
+    "mean_loss": 0.08868636131286621,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 4980,
+    "observation_coverage": 0.3458333333333333
+  },
+  {
+    "episode": 236,
+    "mean_loss": 0.08260465621948242,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 4988,
+    "observation_coverage": 0.3463888888888889
+  },
+  {
+    "episode": 237,
+    "mean_loss": 0.08288822174072266,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 4997,
+    "observation_coverage": 0.3470138888888889
+  },
+  {
+    "episode": 238,
+    "mean_loss": 0.08365689277648926,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5009,
+    "observation_coverage": 0.3478472222222222
+  },
+  {
+    "episode": 239,
+    "mean_loss": 0.08230410575866699,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5015,
+    "observation_coverage": 0.3482638888888889
+  },
+  {
+    "episode": 240,
+    "mean_loss": 0.08725951194763183,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5030,
+    "observation_coverage": 0.34930555555555554
+  },
+  {
+    "episode": 241,
+    "mean_loss": 0.07810482025146484,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5039,
+    "observation_coverage": 0.3499305555555556
+  },
+  {
+    "episode": 242,
+    "mean_loss": 0.08597995758056641,
+    "updates": 50,
+    "episode_reward": 16,
+    "distinct_observed_pairs": 5048,
+    "observation_coverage": 0.35055555555555556
+  },
+  {
+    "episode": 243,
+    "mean_loss": 0.08307574272155761,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 5058,
+    "observation_coverage": 0.35125
+  },
+  {
+    "episode": 244,
+    "mean_loss": 0.08127634048461914,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 5070,
+    "observation_coverage": 0.35208333333333336
+  },
+  {
+    "episode": 245,
+    "mean_loss": 0.08478987693786622,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5080,
+    "observation_coverage": 0.3527777777777778
+  },
+  {
+    "episode": 246,
+    "mean_loss": 0.08112034797668458,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 5087,
+    "observation_coverage": 0.3532638888888889
+  },
+  {
+    "episode": 247,
+    "mean_loss": 0.0832357406616211,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 5096,
+    "observation_coverage": 0.35388888888888886
+  },
+  {
+    "episode": 248,
+    "mean_loss": 0.08138763427734375,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5102,
+    "observation_coverage": 0.35430555555555554
+  },
+  {
+    "episode": 249,
+    "mean_loss": 0.08008557319641113,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5109,
+    "observation_coverage": 0.35479166666666667
+  },
+  {
+    "episode": 250,
+    "mean_loss": 0.08463900566101074,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5117,
+    "observation_coverage": 0.3553472222222222
+  },
+  {
+    "episode": 251,
+    "mean_loss": 0.08349294662475586,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5129,
+    "observation_coverage": 0.35618055555555556
+  },
+  {
+    "episode": 252,
+    "mean_loss": 0.08568811416625977,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5139,
+    "observation_coverage": 0.356875
+  },
+  {
+    "episode": 253,
+    "mean_loss": 0.08756857872009277,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5144,
+    "observation_coverage": 0.3572222222222222
+  },
+  {
+    "episode": 254,
+    "mean_loss": 0.0815032196044922,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5155,
+    "observation_coverage": 0.3579861111111111
+  },
+  {
+    "episode": 255,
+    "mean_loss": 0.08157170295715332,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5161,
+    "observation_coverage": 0.3584027777777778
+  },
+  {
+    "episode": 256,
+    "mean_loss": 0.089745454788208,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5170,
+    "observation_coverage": 0.3590277777777778
+  },
+  {
+    "episode": 257,
+    "mean_loss": 0.08340514183044434,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5175,
+    "observation_coverage": 0.359375
+  },
+  {
+    "episode": 258,
+    "mean_loss": 0.08742725372314453,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5181,
+    "observation_coverage": 0.3597916666666667
+  },
+  {
+    "episode": 259,
+    "mean_loss": 0.0816816234588623,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5186,
+    "observation_coverage": 0.3601388888888889
+  },
+  {
+    "episode": 260,
+    "mean_loss": 0.08689664840698243,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5193,
+    "observation_coverage": 0.360625
+  },
+  {
+    "episode": 261,
+    "mean_loss": 0.09004581451416016,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5198,
+    "observation_coverage": 0.36097222222222225
+  },
+  {
+    "episode": 262,
+    "mean_loss": 0.084427490234375,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5208,
+    "observation_coverage": 0.3616666666666667
+  },
+  {
+    "episode": 263,
+    "mean_loss": 0.08464447021484375,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5218,
+    "observation_coverage": 0.36236111111111113
+  },
+  {
+    "episode": 264,
+    "mean_loss": 0.08754157066345215,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5229,
+    "observation_coverage": 0.363125
+  },
+  {
+    "episode": 265,
+    "mean_loss": 0.08248686790466309,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 5241,
+    "observation_coverage": 0.36395833333333333
+  },
+  {
+    "episode": 266,
+    "mean_loss": 0.08507366180419922,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5246,
+    "observation_coverage": 0.36430555555555555
+  },
+  {
+    "episode": 267,
+    "mean_loss": 0.08389275550842284,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5252,
+    "observation_coverage": 0.3647222222222222
+  },
+  {
+    "episode": 268,
+    "mean_loss": 0.08091769218444825,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5261,
+    "observation_coverage": 0.3653472222222222
+  },
+  {
+    "episode": 269,
+    "mean_loss": 0.08778929710388184,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5268,
+    "observation_coverage": 0.36583333333333334
+  },
+  {
+    "episode": 270,
+    "mean_loss": 0.07971664428710938,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5276,
+    "observation_coverage": 0.3663888888888889
+  },
+  {
+    "episode": 271,
+    "mean_loss": 0.08755739212036133,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5283,
+    "observation_coverage": 0.366875
+  },
+  {
+    "episode": 272,
+    "mean_loss": 0.08396934509277344,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5288,
+    "observation_coverage": 0.3672222222222222
+  },
+  {
+    "episode": 273,
+    "mean_loss": 0.0869935417175293,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5298,
+    "observation_coverage": 0.36791666666666667
+  },
+  {
+    "episode": 274,
+    "mean_loss": 0.0831845760345459,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5305,
+    "observation_coverage": 0.3684027777777778
+  },
+  {
+    "episode": 275,
+    "mean_loss": 0.08645288467407226,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5314,
+    "observation_coverage": 0.3690277777777778
+  },
+  {
+    "episode": 276,
+    "mean_loss": 0.08191950798034668,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5324,
+    "observation_coverage": 0.36972222222222223
+  },
+  {
+    "episode": 277,
+    "mean_loss": 0.08319745063781739,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5327,
+    "observation_coverage": 0.36993055555555554
+  },
+  {
+    "episode": 278,
+    "mean_loss": 0.08230576515197754,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5332,
+    "observation_coverage": 0.37027777777777776
+  },
+  {
+    "episode": 279,
+    "mean_loss": 0.08538390159606933,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5334,
+    "observation_coverage": 0.37041666666666667
+  },
+  {
+    "episode": 280,
+    "mean_loss": 0.08223440170288086,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5344,
+    "observation_coverage": 0.3711111111111111
+  },
+  {
+    "episode": 281,
+    "mean_loss": 0.08224723815917968,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5352,
+    "observation_coverage": 0.37166666666666665
+  },
+  {
+    "episode": 282,
+    "mean_loss": 0.08494274139404297,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5357,
+    "observation_coverage": 0.37201388888888887
+  },
+  {
+    "episode": 283,
+    "mean_loss": 0.0815046215057373,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5361,
+    "observation_coverage": 0.3722916666666667
+  },
+  {
+    "episode": 284,
+    "mean_loss": 0.07982857704162598,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 5368,
+    "observation_coverage": 0.37277777777777776
+  },
+  {
+    "episode": 285,
+    "mean_loss": 0.0802808666229248,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5371,
+    "observation_coverage": 0.37298611111111113
+  },
+  {
+    "episode": 286,
+    "mean_loss": 0.08037704467773438,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5379,
+    "observation_coverage": 0.37354166666666666
+  },
+  {
+    "episode": 287,
+    "mean_loss": 0.08269739151000977,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5382,
+    "observation_coverage": 0.37375
+  },
+  {
+    "episode": 288,
+    "mean_loss": 0.08387819290161133,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5389,
+    "observation_coverage": 0.3742361111111111
+  },
+  {
+    "episode": 289,
+    "mean_loss": 0.08151789665222169,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5393,
+    "observation_coverage": 0.37451388888888887
+  },
+  {
+    "episode": 290,
+    "mean_loss": 0.08554601669311523,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 5395,
+    "observation_coverage": 0.3746527777777778
+  },
+  {
+    "episode": 291,
+    "mean_loss": 0.08661541938781739,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5403,
+    "observation_coverage": 0.3752083333333333
+  },
+  {
+    "episode": 292,
+    "mean_loss": 0.09048776626586914,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 5409,
+    "observation_coverage": 0.375625
+  },
+  {
+    "episode": 293,
+    "mean_loss": 0.08787149429321289,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5420,
+    "observation_coverage": 0.3763888888888889
+  },
+  {
+    "episode": 294,
+    "mean_loss": 0.0871187686920166,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5426,
+    "observation_coverage": 0.37680555555555556
+  },
+  {
+    "episode": 295,
+    "mean_loss": 0.08757915496826171,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5432,
+    "observation_coverage": 0.37722222222222224
+  },
+  {
+    "episode": 296,
+    "mean_loss": 0.08208572387695312,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5435,
+    "observation_coverage": 0.37743055555555555
+  },
+  {
+    "episode": 297,
+    "mean_loss": 0.08082228660583496,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5444,
+    "observation_coverage": 0.37805555555555553
+  },
+  {
+    "episode": 298,
+    "mean_loss": 0.08364176750183105,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5455,
+    "observation_coverage": 0.37881944444444443
+  },
+  {
+    "episode": 299,
+    "mean_loss": 0.079738187789917,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5467,
+    "observation_coverage": 0.3796527777777778
+  },
+  {
+    "episode": 300,
+    "mean_loss": 0.08773509979248047,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5472,
+    "observation_coverage": 0.38
+  },
+  {
+    "episode": 301,
+    "mean_loss": 0.08369522094726563,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5478,
+    "observation_coverage": 0.3804166666666667
+  },
+  {
+    "episode": 302,
+    "mean_loss": 0.0838762092590332,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5484,
+    "observation_coverage": 0.38083333333333336
+  },
+  {
+    "episode": 303,
+    "mean_loss": 0.08325815200805664,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 5490,
+    "observation_coverage": 0.38125
+  },
+  {
+    "episode": 304,
+    "mean_loss": 0.08783344268798828,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5493,
+    "observation_coverage": 0.38145833333333334
+  },
+  {
+    "episode": 305,
+    "mean_loss": 0.08254193305969239,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5498,
+    "observation_coverage": 0.38180555555555556
+  },
+  {
+    "episode": 306,
+    "mean_loss": 0.0857497787475586,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5505,
+    "observation_coverage": 0.38229166666666664
+  },
+  {
+    "episode": 307,
+    "mean_loss": 0.08517646789550781,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5509,
+    "observation_coverage": 0.38256944444444446
+  },
+  {
+    "episode": 308,
+    "mean_loss": 0.08472658157348632,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 5512,
+    "observation_coverage": 0.3827777777777778
+  },
+  {
+    "episode": 309,
+    "mean_loss": 0.08556226730346679,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5524,
+    "observation_coverage": 0.3836111111111111
+  },
+  {
+    "episode": 310,
+    "mean_loss": 0.08682748794555664,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5532,
+    "observation_coverage": 0.38416666666666666
+  },
+  {
+    "episode": 311,
+    "mean_loss": 0.08858343124389649,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 5540,
+    "observation_coverage": 0.38472222222222224
+  },
+  {
+    "episode": 312,
+    "mean_loss": 0.08680159568786622,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5549,
+    "observation_coverage": 0.38534722222222223
+  },
+  {
+    "episode": 313,
+    "mean_loss": 0.08291129112243652,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 5553,
+    "observation_coverage": 0.385625
+  },
+  {
+    "episode": 314,
+    "mean_loss": 0.0898151969909668,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5561,
+    "observation_coverage": 0.3861805555555556
+  },
+  {
+    "episode": 315,
+    "mean_loss": 0.08454248428344727,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 5567,
+    "observation_coverage": 0.3865972222222222
+  },
+  {
+    "episode": 316,
+    "mean_loss": 0.0842030906677246,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5573,
+    "observation_coverage": 0.3870138888888889
+  },
+  {
+    "episode": 317,
+    "mean_loss": 0.08161956787109376,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5582,
+    "observation_coverage": 0.38763888888888887
+  },
+  {
+    "episode": 318,
+    "mean_loss": 0.08205031394958497,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5591,
+    "observation_coverage": 0.3882638888888889
+  },
+  {
+    "episode": 319,
+    "mean_loss": 0.08059674263000488,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5597,
+    "observation_coverage": 0.38868055555555553
+  },
+  {
+    "episode": 320,
+    "mean_loss": 0.08418672561645507,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5600,
+    "observation_coverage": 0.3888888888888889
+  },
+  {
+    "episode": 321,
+    "mean_loss": 0.08553598403930664,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5609,
+    "observation_coverage": 0.3895138888888889
+  },
+  {
+    "episode": 322,
+    "mean_loss": 0.08602057456970215,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5613,
+    "observation_coverage": 0.38979166666666665
+  },
+  {
+    "episode": 323,
+    "mean_loss": 0.08400869369506836,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 5618,
+    "observation_coverage": 0.39013888888888887
+  },
+  {
+    "episode": 324,
+    "mean_loss": 0.08689574241638183,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5621,
+    "observation_coverage": 0.39034722222222223
+  },
+  {
+    "episode": 325,
+    "mean_loss": 0.08768383979797363,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5627,
+    "observation_coverage": 0.3907638888888889
+  },
+  {
+    "episode": 326,
+    "mean_loss": 0.0927525806427002,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5636,
+    "observation_coverage": 0.3913888888888889
+  },
+  {
+    "episode": 327,
+    "mean_loss": 0.09154325485229492,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5642,
+    "observation_coverage": 0.3918055555555556
+  },
+  {
+    "episode": 328,
+    "mean_loss": 0.08987861633300781,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5655,
+    "observation_coverage": 0.3927083333333333
+  },
+  {
+    "episode": 329,
+    "mean_loss": 0.08799171447753906,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5659,
+    "observation_coverage": 0.3929861111111111
+  },
+  {
+    "episode": 330,
+    "mean_loss": 0.0896762752532959,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 5663,
+    "observation_coverage": 0.3932638888888889
+  },
+  {
+    "episode": 331,
+    "mean_loss": 0.08682171821594238,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5670,
+    "observation_coverage": 0.39375
+  },
+  {
+    "episode": 332,
+    "mean_loss": 0.08288006782531739,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5682,
+    "observation_coverage": 0.39458333333333334
+  },
+  {
+    "episode": 333,
+    "mean_loss": 0.08389732360839844,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5690,
+    "observation_coverage": 0.3951388888888889
+  },
+  {
+    "episode": 334,
+    "mean_loss": 0.08180838584899902,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5694,
+    "observation_coverage": 0.3954166666666667
+  },
+  {
+    "episode": 335,
+    "mean_loss": 0.07912954807281494,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 5702,
+    "observation_coverage": 0.3959722222222222
+  },
+  {
+    "episode": 336,
+    "mean_loss": 0.08845334053039551,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5705,
+    "observation_coverage": 0.39618055555555554
+  },
+  {
+    "episode": 337,
+    "mean_loss": 0.0913157844543457,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5709,
+    "observation_coverage": 0.39645833333333336
+  },
+  {
+    "episode": 338,
+    "mean_loss": 0.08663507461547852,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 5713,
+    "observation_coverage": 0.3967361111111111
+  },
+  {
+    "episode": 339,
+    "mean_loss": 0.08871027946472168,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5726,
+    "observation_coverage": 0.3976388888888889
+  },
+  {
+    "episode": 340,
+    "mean_loss": 0.08749056816101074,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5735,
+    "observation_coverage": 0.39826388888888886
+  },
+  {
+    "episode": 341,
+    "mean_loss": 0.08363771438598633,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5747,
+    "observation_coverage": 0.3990972222222222
+  },
+  {
+    "episode": 342,
+    "mean_loss": 0.08605003356933594,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5760,
+    "observation_coverage": 0.4
+  },
+  {
+    "episode": 343,
+    "mean_loss": 0.08485224723815918,
+    "updates": 50,
+    "episode_reward": 15,
+    "distinct_observed_pairs": 5762,
+    "observation_coverage": 0.4001388888888889
+  },
+  {
+    "episode": 344,
+    "mean_loss": 0.09008414268493653,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5776,
+    "observation_coverage": 0.4011111111111111
+  },
+  {
+    "episode": 345,
+    "mean_loss": 0.08968406677246094,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5787,
+    "observation_coverage": 0.401875
+  },
+  {
+    "episode": 346,
+    "mean_loss": 0.08576885223388672,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 5793,
+    "observation_coverage": 0.40229166666666666
+  },
+  {
+    "episode": 347,
+    "mean_loss": 0.08539287567138672,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5798,
+    "observation_coverage": 0.4026388888888889
+  },
+  {
+    "episode": 348,
+    "mean_loss": 0.09053498268127441,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5805,
+    "observation_coverage": 0.403125
+  },
+  {
+    "episode": 349,
+    "mean_loss": 0.08476426124572754,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5810,
+    "observation_coverage": 0.40347222222222223
+  },
+  {
+    "episode": 350,
+    "mean_loss": 0.0839936637878418,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5818,
+    "observation_coverage": 0.40402777777777776
+  },
+  {
+    "episode": 351,
+    "mean_loss": 0.08869911193847656,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5822,
+    "observation_coverage": 0.40430555555555553
+  },
+  {
+    "episode": 352,
+    "mean_loss": 0.09263917922973633,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5828,
+    "observation_coverage": 0.4047222222222222
+  },
+  {
+    "episode": 353,
+    "mean_loss": 0.09096304893493652,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5834,
+    "observation_coverage": 0.4051388888888889
+  },
+  {
+    "episode": 354,
+    "mean_loss": 0.08660042762756348,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5837,
+    "observation_coverage": 0.40534722222222225
+  },
+  {
+    "episode": 355,
+    "mean_loss": 0.0872667121887207,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5839,
+    "observation_coverage": 0.4054861111111111
+  },
+  {
+    "episode": 356,
+    "mean_loss": 0.08501692771911622,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5840,
+    "observation_coverage": 0.40555555555555556
+  },
+  {
+    "episode": 357,
+    "mean_loss": 0.08612320899963379,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5842,
+    "observation_coverage": 0.40569444444444447
+  },
+  {
+    "episode": 358,
+    "mean_loss": 0.0847339916229248,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5846,
+    "observation_coverage": 0.40597222222222223
+  },
+  {
+    "episode": 359,
+    "mean_loss": 0.08217098236083985,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5851,
+    "observation_coverage": 0.40631944444444446
+  },
+  {
+    "episode": 360,
+    "mean_loss": 0.08274066925048829,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5859,
+    "observation_coverage": 0.406875
+  },
+  {
+    "episode": 361,
+    "mean_loss": 0.08758259773254394,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5864,
+    "observation_coverage": 0.4072222222222222
+  },
+  {
+    "episode": 362,
+    "mean_loss": 0.08609945297241212,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 5867,
+    "observation_coverage": 0.4074305555555556
+  },
+  {
+    "episode": 363,
+    "mean_loss": 0.08732897758483887,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5873,
+    "observation_coverage": 0.40784722222222225
+  },
+  {
+    "episode": 364,
+    "mean_loss": 0.08618884086608887,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5883,
+    "observation_coverage": 0.4085416666666667
+  },
+  {
+    "episode": 365,
+    "mean_loss": 0.08868646621704102,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5888,
+    "observation_coverage": 0.4088888888888889
+  },
+  {
+    "episode": 366,
+    "mean_loss": 0.08982918739318847,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5892,
+    "observation_coverage": 0.4091666666666667
+  },
+  {
+    "episode": 367,
+    "mean_loss": 0.08917645454406738,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 5895,
+    "observation_coverage": 0.409375
+  },
+  {
+    "episode": 368,
+    "mean_loss": 0.08981192588806153,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5895,
+    "observation_coverage": 0.409375
+  },
+  {
+    "episode": 369,
+    "mean_loss": 0.08881804466247559,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5897,
+    "observation_coverage": 0.4095138888888889
+  },
+  {
+    "episode": 370,
+    "mean_loss": 0.0875177001953125,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5905,
+    "observation_coverage": 0.41006944444444443
+  },
+  {
+    "episode": 371,
+    "mean_loss": 0.08748885154724122,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 5910,
+    "observation_coverage": 0.41041666666666665
+  },
+  {
+    "episode": 372,
+    "mean_loss": 0.08869585990905762,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 5912,
+    "observation_coverage": 0.41055555555555556
+  },
+  {
+    "episode": 373,
+    "mean_loss": 0.09079580307006836,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5920,
+    "observation_coverage": 0.4111111111111111
+  },
+  {
+    "episode": 374,
+    "mean_loss": 0.0905531406402588,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5926,
+    "observation_coverage": 0.41152777777777777
+  },
+  {
+    "episode": 375,
+    "mean_loss": 0.08776301383972168,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5929,
+    "observation_coverage": 0.41173611111111114
+  },
+  {
+    "episode": 376,
+    "mean_loss": 0.08439750671386718,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 5935,
+    "observation_coverage": 0.41215277777777776
+  },
+  {
+    "episode": 377,
+    "mean_loss": 0.08754069328308106,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5943,
+    "observation_coverage": 0.41270833333333334
+  },
+  {
+    "episode": 378,
+    "mean_loss": 0.08379570007324219,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5949,
+    "observation_coverage": 0.413125
+  },
+  {
+    "episode": 379,
+    "mean_loss": 0.0862601089477539,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 5952,
+    "observation_coverage": 0.41333333333333333
+  },
+  {
+    "episode": 380,
+    "mean_loss": 0.08575552940368653,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 5964,
+    "observation_coverage": 0.4141666666666667
+  },
+  {
+    "episode": 381,
+    "mean_loss": 0.09096800804138183,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 5971,
+    "observation_coverage": 0.41465277777777776
+  },
+  {
+    "episode": 382,
+    "mean_loss": 0.08893133163452148,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 5975,
+    "observation_coverage": 0.4149305555555556
+  },
+  {
+    "episode": 383,
+    "mean_loss": 0.08669624328613282,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 5979,
+    "observation_coverage": 0.41520833333333335
+  },
+  {
+    "episode": 384,
+    "mean_loss": 0.0856557273864746,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5980,
+    "observation_coverage": 0.4152777777777778
+  },
+  {
+    "episode": 385,
+    "mean_loss": 0.08438118934631347,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 5985,
+    "observation_coverage": 0.415625
+  },
+  {
+    "episode": 386,
+    "mean_loss": 0.08491779327392578,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 5992,
+    "observation_coverage": 0.4161111111111111
+  },
+  {
+    "episode": 387,
+    "mean_loss": 0.08326003074645996,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 5998,
+    "observation_coverage": 0.4165277777777778
+  },
+  {
+    "episode": 388,
+    "mean_loss": 0.08636704444885254,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6004,
+    "observation_coverage": 0.41694444444444445
+  },
+  {
+    "episode": 389,
+    "mean_loss": 0.08711428642272949,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6008,
+    "observation_coverage": 0.4172222222222222
+  },
+  {
+    "episode": 390,
+    "mean_loss": 0.08185981750488282,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6016,
+    "observation_coverage": 0.4177777777777778
+  },
+  {
+    "episode": 391,
+    "mean_loss": 0.0854349136352539,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6025,
+    "observation_coverage": 0.4184027777777778
+  },
+  {
+    "episode": 392,
+    "mean_loss": 0.08698286056518555,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6032,
+    "observation_coverage": 0.41888888888888887
+  },
+  {
+    "episode": 393,
+    "mean_loss": 0.08095659255981445,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 6036,
+    "observation_coverage": 0.4191666666666667
+  },
+  {
+    "episode": 394,
+    "mean_loss": 0.08875219345092773,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6041,
+    "observation_coverage": 0.4195138888888889
+  },
+  {
+    "episode": 395,
+    "mean_loss": 0.08754923820495605,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6049,
+    "observation_coverage": 0.42006944444444444
+  },
+  {
+    "episode": 396,
+    "mean_loss": 0.08901756286621093,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6059,
+    "observation_coverage": 0.4207638888888889
+  },
+  {
+    "episode": 397,
+    "mean_loss": 0.08783838272094727,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6063,
+    "observation_coverage": 0.42104166666666665
+  },
+  {
+    "episode": 398,
+    "mean_loss": 0.08830612182617187,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6067,
+    "observation_coverage": 0.42131944444444447
+  },
+  {
+    "episode": 399,
+    "mean_loss": 0.09053657531738281,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6072,
+    "observation_coverage": 0.4216666666666667
+  },
+  {
+    "episode": 400,
+    "mean_loss": 0.09053766250610351,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6074,
+    "observation_coverage": 0.42180555555555554
+  },
+  {
+    "episode": 401,
+    "mean_loss": 0.0853373146057129,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6079,
+    "observation_coverage": 0.42215277777777777
+  },
+  {
+    "episode": 402,
+    "mean_loss": 0.08558917045593262,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 6081,
+    "observation_coverage": 0.4222916666666667
+  },
+  {
+    "episode": 403,
+    "mean_loss": 0.08816021919250489,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6087,
+    "observation_coverage": 0.42270833333333335
+  },
+  {
+    "episode": 404,
+    "mean_loss": 0.08654879570007325,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6089,
+    "observation_coverage": 0.4228472222222222
+  },
+  {
+    "episode": 405,
+    "mean_loss": 0.08578860282897949,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 6092,
+    "observation_coverage": 0.4230555555555556
+  },
+  {
+    "episode": 406,
+    "mean_loss": 0.08884119033813477,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6096,
+    "observation_coverage": 0.42333333333333334
+  },
+  {
+    "episode": 407,
+    "mean_loss": 0.08423861503601074,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6106,
+    "observation_coverage": 0.4240277777777778
+  },
+  {
+    "episode": 408,
+    "mean_loss": 0.09096048355102539,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6110,
+    "observation_coverage": 0.42430555555555555
+  },
+  {
+    "episode": 409,
+    "mean_loss": 0.08402189254760742,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6114,
+    "observation_coverage": 0.4245833333333333
+  },
+  {
+    "episode": 410,
+    "mean_loss": 0.08317758560180664,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6124,
+    "observation_coverage": 0.42527777777777775
+  },
+  {
+    "episode": 411,
+    "mean_loss": 0.08772937774658203,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6128,
+    "observation_coverage": 0.4255555555555556
+  },
+  {
+    "episode": 412,
+    "mean_loss": 0.08749554634094238,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6135,
+    "observation_coverage": 0.42604166666666665
+  },
+  {
+    "episode": 413,
+    "mean_loss": 0.08551627159118652,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6137,
+    "observation_coverage": 0.42618055555555556
+  },
+  {
+    "episode": 414,
+    "mean_loss": 0.08364240646362305,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6140,
+    "observation_coverage": 0.4263888888888889
+  },
+  {
+    "episode": 415,
+    "mean_loss": 0.08517937660217285,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6146,
+    "observation_coverage": 0.42680555555555555
+  },
+  {
+    "episode": 416,
+    "mean_loss": 0.08396550178527833,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6148,
+    "observation_coverage": 0.42694444444444446
+  },
+  {
+    "episode": 417,
+    "mean_loss": 0.09109511375427246,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6152,
+    "observation_coverage": 0.4272222222222222
+  },
+  {
+    "episode": 418,
+    "mean_loss": 0.08729583740234376,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6165,
+    "observation_coverage": 0.428125
+  },
+  {
+    "episode": 419,
+    "mean_loss": 0.08804491996765136,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6169,
+    "observation_coverage": 0.4284027777777778
+  },
+  {
+    "episode": 420,
+    "mean_loss": 0.0856786060333252,
+    "updates": 50,
+    "episode_reward": 30,
+    "distinct_observed_pairs": 6172,
+    "observation_coverage": 0.4286111111111111
+  },
+  {
+    "episode": 421,
+    "mean_loss": 0.08948067665100097,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6178,
+    "observation_coverage": 0.4290277777777778
+  },
+  {
+    "episode": 422,
+    "mean_loss": 0.08272459983825683,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6183,
+    "observation_coverage": 0.429375
+  },
+  {
+    "episode": 423,
+    "mean_loss": 0.08399857521057129,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6188,
+    "observation_coverage": 0.4297222222222222
+  },
+  {
+    "episode": 424,
+    "mean_loss": 0.0831350040435791,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6196,
+    "observation_coverage": 0.43027777777777776
+  },
+  {
+    "episode": 425,
+    "mean_loss": 0.08876600265502929,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6206,
+    "observation_coverage": 0.4309722222222222
+  },
+  {
+    "episode": 426,
+    "mean_loss": 0.08797486305236817,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6216,
+    "observation_coverage": 0.43166666666666664
+  },
+  {
+    "episode": 427,
+    "mean_loss": 0.08521162033081055,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6220,
+    "observation_coverage": 0.43194444444444446
+  },
+  {
+    "episode": 428,
+    "mean_loss": 0.08925465583801269,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6229,
+    "observation_coverage": 0.43256944444444445
+  },
+  {
+    "episode": 429,
+    "mean_loss": 0.08904698371887207,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6237,
+    "observation_coverage": 0.433125
+  },
+  {
+    "episode": 430,
+    "mean_loss": 0.08095398902893067,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6239,
+    "observation_coverage": 0.4332638888888889
+  },
+  {
+    "episode": 431,
+    "mean_loss": 0.09103933334350586,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6246,
+    "observation_coverage": 0.43375
+  },
+  {
+    "episode": 432,
+    "mean_loss": 0.08732474327087403,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6250,
+    "observation_coverage": 0.4340277777777778
+  },
+  {
+    "episode": 433,
+    "mean_loss": 0.0878836441040039,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6251,
+    "observation_coverage": 0.43409722222222225
+  },
+  {
+    "episode": 434,
+    "mean_loss": 0.09042664527893067,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6259,
+    "observation_coverage": 0.4346527777777778
+  },
+  {
+    "episode": 435,
+    "mean_loss": 0.08765714645385742,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6263,
+    "observation_coverage": 0.43493055555555554
+  },
+  {
+    "episode": 436,
+    "mean_loss": 0.08957538604736329,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6270,
+    "observation_coverage": 0.4354166666666667
+  },
+  {
+    "episode": 437,
+    "mean_loss": 0.08530743598937988,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 6275,
+    "observation_coverage": 0.4357638888888889
+  },
+  {
+    "episode": 438,
+    "mean_loss": 0.0920438289642334,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6280,
+    "observation_coverage": 0.4361111111111111
+  },
+  {
+    "episode": 439,
+    "mean_loss": 0.0912045955657959,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6288,
+    "observation_coverage": 0.43666666666666665
+  },
+  {
+    "episode": 440,
+    "mean_loss": 0.09269083976745605,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6290,
+    "observation_coverage": 0.43680555555555556
+  },
+  {
+    "episode": 441,
+    "mean_loss": 0.081430082321167,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6293,
+    "observation_coverage": 0.43701388888888887
+  },
+  {
+    "episode": 442,
+    "mean_loss": 0.08330721855163574,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6302,
+    "observation_coverage": 0.4376388888888889
+  },
+  {
+    "episode": 443,
+    "mean_loss": 0.08619309425354003,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6310,
+    "observation_coverage": 0.43819444444444444
+  },
+  {
+    "episode": 444,
+    "mean_loss": 0.08167983055114746,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6315,
+    "observation_coverage": 0.43854166666666666
+  },
+  {
+    "episode": 445,
+    "mean_loss": 0.08459053993225098,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6319,
+    "observation_coverage": 0.43881944444444443
+  },
+  {
+    "episode": 446,
+    "mean_loss": 0.08376569747924804,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6326,
+    "observation_coverage": 0.43930555555555556
+  },
+  {
+    "episode": 447,
+    "mean_loss": 0.0862924861907959,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6333,
+    "observation_coverage": 0.4397916666666667
+  },
+  {
+    "episode": 448,
+    "mean_loss": 0.08657830238342284,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6339,
+    "observation_coverage": 0.4402083333333333
+  },
+  {
+    "episode": 449,
+    "mean_loss": 0.08206929206848144,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6347,
+    "observation_coverage": 0.4407638888888889
+  },
+  {
+    "episode": 450,
+    "mean_loss": 0.08923786163330077,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6349,
+    "observation_coverage": 0.44090277777777775
+  },
+  {
+    "episode": 451,
+    "mean_loss": 0.08302601814270019,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6354,
+    "observation_coverage": 0.44125
+  },
+  {
+    "episode": 452,
+    "mean_loss": 0.08989570617675781,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6354,
+    "observation_coverage": 0.44125
+  },
+  {
+    "episode": 453,
+    "mean_loss": 0.08526021957397462,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6358,
+    "observation_coverage": 0.4415277777777778
+  },
+  {
+    "episode": 454,
+    "mean_loss": 0.08025815963745117,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6362,
+    "observation_coverage": 0.44180555555555556
+  },
+  {
+    "episode": 455,
+    "mean_loss": 0.08863625526428223,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 6368,
+    "observation_coverage": 0.44222222222222224
+  },
+  {
+    "episode": 456,
+    "mean_loss": 0.08618733406066895,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6370,
+    "observation_coverage": 0.4423611111111111
+  },
+  {
+    "episode": 457,
+    "mean_loss": 0.0840088176727295,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6376,
+    "observation_coverage": 0.44277777777777777
+  },
+  {
+    "episode": 458,
+    "mean_loss": 0.08406842231750489,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6382,
+    "observation_coverage": 0.44319444444444445
+  },
+  {
+    "episode": 459,
+    "mean_loss": 0.08545799255371093,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6385,
+    "observation_coverage": 0.44340277777777776
+  },
+  {
+    "episode": 460,
+    "mean_loss": 0.08616155624389649,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6387,
+    "observation_coverage": 0.44354166666666667
+  },
+  {
+    "episode": 461,
+    "mean_loss": 0.0890528392791748,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6389,
+    "observation_coverage": 0.4436805555555556
+  },
+  {
+    "episode": 462,
+    "mean_loss": 0.09565564155578614,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6395,
+    "observation_coverage": 0.4440972222222222
+  },
+  {
+    "episode": 463,
+    "mean_loss": 0.09007869720458984,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6401,
+    "observation_coverage": 0.4445138888888889
+  },
+  {
+    "episode": 464,
+    "mean_loss": 0.08967984199523926,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6405,
+    "observation_coverage": 0.44479166666666664
+  },
+  {
+    "episode": 465,
+    "mean_loss": 0.08963019371032716,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6409,
+    "observation_coverage": 0.44506944444444446
+  },
+  {
+    "episode": 466,
+    "mean_loss": 0.08841705322265625,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6418,
+    "observation_coverage": 0.44569444444444445
+  },
+  {
+    "episode": 467,
+    "mean_loss": 0.09392573356628418,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6421,
+    "observation_coverage": 0.44590277777777776
+  },
+  {
+    "episode": 468,
+    "mean_loss": 0.09120819091796875,
+    "updates": 50,
+    "episode_reward": 30,
+    "distinct_observed_pairs": 6432,
+    "observation_coverage": 0.44666666666666666
+  },
+  {
+    "episode": 469,
+    "mean_loss": 0.08416022300720215,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6435,
+    "observation_coverage": 0.446875
+  },
+  {
+    "episode": 470,
+    "mean_loss": 0.08817212104797363,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6436,
+    "observation_coverage": 0.4469444444444444
+  },
+  {
+    "episode": 471,
+    "mean_loss": 0.08356251716613769,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6437,
+    "observation_coverage": 0.4470138888888889
+  },
+  {
+    "episode": 472,
+    "mean_loss": 0.08355926513671875,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6442,
+    "observation_coverage": 0.4473611111111111
+  },
+  {
+    "episode": 473,
+    "mean_loss": 0.08911378860473633,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6451,
+    "observation_coverage": 0.4479861111111111
+  },
+  {
+    "episode": 474,
+    "mean_loss": 0.0869886589050293,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6456,
+    "observation_coverage": 0.4483333333333333
+  },
+  {
+    "episode": 475,
+    "mean_loss": 0.08900782585144043,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6459,
+    "observation_coverage": 0.44854166666666667
+  },
+  {
+    "episode": 476,
+    "mean_loss": 0.08758359909057617,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6466,
+    "observation_coverage": 0.4490277777777778
+  },
+  {
+    "episode": 477,
+    "mean_loss": 0.08837934494018555,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6468,
+    "observation_coverage": 0.44916666666666666
+  },
+  {
+    "episode": 478,
+    "mean_loss": 0.08471794128417968,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6471,
+    "observation_coverage": 0.449375
+  },
+  {
+    "episode": 479,
+    "mean_loss": 0.08324409484863281,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6476,
+    "observation_coverage": 0.44972222222222225
+  },
+  {
+    "episode": 480,
+    "mean_loss": 0.08993544578552246,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6487,
+    "observation_coverage": 0.4504861111111111
+  },
+  {
+    "episode": 481,
+    "mean_loss": 0.08402088165283203,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6491,
+    "observation_coverage": 0.4507638888888889
+  },
+  {
+    "episode": 482,
+    "mean_loss": 0.08479397773742675,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6492,
+    "observation_coverage": 0.4508333333333333
+  },
+  {
+    "episode": 483,
+    "mean_loss": 0.08898741722106934,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6496,
+    "observation_coverage": 0.45111111111111113
+  },
+  {
+    "episode": 484,
+    "mean_loss": 0.08401597023010254,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6501,
+    "observation_coverage": 0.45145833333333335
+  },
+  {
+    "episode": 485,
+    "mean_loss": 0.08817089080810547,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6508,
+    "observation_coverage": 0.4519444444444444
+  },
+  {
+    "episode": 486,
+    "mean_loss": 0.09111037254333496,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6515,
+    "observation_coverage": 0.45243055555555556
+  },
+  {
+    "episode": 487,
+    "mean_loss": 0.08447251319885254,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6521,
+    "observation_coverage": 0.45284722222222223
+  },
+  {
+    "episode": 488,
+    "mean_loss": 0.08784961700439453,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6526,
+    "observation_coverage": 0.45319444444444446
+  },
+  {
+    "episode": 489,
+    "mean_loss": 0.08982752799987793,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6532,
+    "observation_coverage": 0.45361111111111113
+  },
+  {
+    "episode": 490,
+    "mean_loss": 0.08907573699951171,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6535,
+    "observation_coverage": 0.45381944444444444
+  },
+  {
+    "episode": 491,
+    "mean_loss": 0.08548663139343261,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 6537,
+    "observation_coverage": 0.45395833333333335
+  },
+  {
+    "episode": 492,
+    "mean_loss": 0.08690959930419923,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6540,
+    "observation_coverage": 0.45416666666666666
+  },
+  {
+    "episode": 493,
+    "mean_loss": 0.08756551742553711,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6545,
+    "observation_coverage": 0.4545138888888889
+  },
+  {
+    "episode": 494,
+    "mean_loss": 0.08149537086486816,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6550,
+    "observation_coverage": 0.4548611111111111
+  },
+  {
+    "episode": 495,
+    "mean_loss": 0.08679412841796875,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6553,
+    "observation_coverage": 0.45506944444444447
+  },
+  {
+    "episode": 496,
+    "mean_loss": 0.08543407440185546,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6556,
+    "observation_coverage": 0.4552777777777778
+  },
+  {
+    "episode": 497,
+    "mean_loss": 0.08586018562316894,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6566,
+    "observation_coverage": 0.4559722222222222
+  },
+  {
+    "episode": 498,
+    "mean_loss": 0.08184977531433106,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6571,
+    "observation_coverage": 0.45631944444444444
+  },
+  {
+    "episode": 499,
+    "mean_loss": 0.08650091171264648,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6574,
+    "observation_coverage": 0.45652777777777775
+  },
+  {
+    "episode": 500,
+    "mean_loss": 0.08375465393066406,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6579,
+    "observation_coverage": 0.456875
+  },
+  {
+    "episode": 501,
+    "mean_loss": 0.08384233474731445,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6581,
+    "observation_coverage": 0.4570138888888889
+  },
+  {
+    "episode": 502,
+    "mean_loss": 0.08495426177978516,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6589,
+    "observation_coverage": 0.4575694444444444
+  },
+  {
+    "episode": 503,
+    "mean_loss": 0.08373987197875976,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6593,
+    "observation_coverage": 0.45784722222222224
+  },
+  {
+    "episode": 504,
+    "mean_loss": 0.08580487251281738,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6594,
+    "observation_coverage": 0.4579166666666667
+  },
+  {
+    "episode": 505,
+    "mean_loss": 0.08649446487426758,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6595,
+    "observation_coverage": 0.4579861111111111
+  },
+  {
+    "episode": 506,
+    "mean_loss": 0.0880086898803711,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6595,
+    "observation_coverage": 0.4579861111111111
+  },
+  {
+    "episode": 507,
+    "mean_loss": 0.08594618797302246,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6598,
+    "observation_coverage": 0.45819444444444446
+  },
+  {
+    "episode": 508,
+    "mean_loss": 0.0873033618927002,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6609,
+    "observation_coverage": 0.45895833333333336
+  },
+  {
+    "episode": 509,
+    "mean_loss": 0.08929153442382813,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6614,
+    "observation_coverage": 0.4593055555555556
+  },
+  {
+    "episode": 510,
+    "mean_loss": 0.08853301048278808,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6620,
+    "observation_coverage": 0.4597222222222222
+  },
+  {
+    "episode": 511,
+    "mean_loss": 0.08667566299438477,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6621,
+    "observation_coverage": 0.45979166666666665
+  },
+  {
+    "episode": 512,
+    "mean_loss": 0.0861972427368164,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6626,
+    "observation_coverage": 0.4601388888888889
+  },
+  {
+    "episode": 513,
+    "mean_loss": 0.08712517738342285,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6640,
+    "observation_coverage": 0.46111111111111114
+  },
+  {
+    "episode": 514,
+    "mean_loss": 0.08532320976257324,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6645,
+    "observation_coverage": 0.46145833333333336
+  },
+  {
+    "episode": 515,
+    "mean_loss": 0.089104642868042,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6647,
+    "observation_coverage": 0.4615972222222222
+  },
+  {
+    "episode": 516,
+    "mean_loss": 0.08627533912658691,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6649,
+    "observation_coverage": 0.4617361111111111
+  },
+  {
+    "episode": 517,
+    "mean_loss": 0.08797895431518554,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6653,
+    "observation_coverage": 0.4620138888888889
+  },
+  {
+    "episode": 518,
+    "mean_loss": 0.0893820858001709,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6654,
+    "observation_coverage": 0.46208333333333335
+  },
+  {
+    "episode": 519,
+    "mean_loss": 0.08980341911315919,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6656,
+    "observation_coverage": 0.4622222222222222
+  },
+  {
+    "episode": 520,
+    "mean_loss": 0.08475002288818359,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6662,
+    "observation_coverage": 0.4626388888888889
+  },
+  {
+    "episode": 521,
+    "mean_loss": 0.08768641471862793,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6663,
+    "observation_coverage": 0.46270833333333333
+  },
+  {
+    "episode": 522,
+    "mean_loss": 0.08585759162902833,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6668,
+    "observation_coverage": 0.46305555555555555
+  },
+  {
+    "episode": 523,
+    "mean_loss": 0.08928129196166992,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6671,
+    "observation_coverage": 0.46326388888888886
+  },
+  {
+    "episode": 524,
+    "mean_loss": 0.08589791297912598,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6673,
+    "observation_coverage": 0.4634027777777778
+  },
+  {
+    "episode": 525,
+    "mean_loss": 0.0864500331878662,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6677,
+    "observation_coverage": 0.46368055555555554
+  },
+  {
+    "episode": 526,
+    "mean_loss": 0.08535569190979003,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6688,
+    "observation_coverage": 0.46444444444444444
+  },
+  {
+    "episode": 527,
+    "mean_loss": 0.08733749389648438,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6696,
+    "observation_coverage": 0.465
+  },
+  {
+    "episode": 528,
+    "mean_loss": 0.08513580322265625,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6699,
+    "observation_coverage": 0.46520833333333333
+  },
+  {
+    "episode": 529,
+    "mean_loss": 0.08459787368774414,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6704,
+    "observation_coverage": 0.46555555555555556
+  },
+  {
+    "episode": 530,
+    "mean_loss": 0.0870434856414795,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6712,
+    "observation_coverage": 0.4661111111111111
+  },
+  {
+    "episode": 531,
+    "mean_loss": 0.0859104061126709,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6717,
+    "observation_coverage": 0.4664583333333333
+  },
+  {
+    "episode": 532,
+    "mean_loss": 0.08654547691345214,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 6719,
+    "observation_coverage": 0.4665972222222222
+  },
+  {
+    "episode": 533,
+    "mean_loss": 0.08779989242553711,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6727,
+    "observation_coverage": 0.46715277777777775
+  },
+  {
+    "episode": 534,
+    "mean_loss": 0.09037174224853516,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6735,
+    "observation_coverage": 0.46770833333333334
+  },
+  {
+    "episode": 535,
+    "mean_loss": 0.08817770957946777,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6747,
+    "observation_coverage": 0.4685416666666667
+  },
+  {
+    "episode": 536,
+    "mean_loss": 0.08513299942016601,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6751,
+    "observation_coverage": 0.46881944444444446
+  },
+  {
+    "episode": 537,
+    "mean_loss": 0.08898438453674316,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6754,
+    "observation_coverage": 0.46902777777777777
+  },
+  {
+    "episode": 538,
+    "mean_loss": 0.08592427253723145,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6758,
+    "observation_coverage": 0.46930555555555553
+  },
+  {
+    "episode": 539,
+    "mean_loss": 0.08434054374694824,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6761,
+    "observation_coverage": 0.4695138888888889
+  },
+  {
+    "episode": 540,
+    "mean_loss": 0.08809242248535157,
+    "updates": 50,
+    "episode_reward": 31,
+    "distinct_observed_pairs": 6764,
+    "observation_coverage": 0.4697222222222222
+  },
+  {
+    "episode": 541,
+    "mean_loss": 0.08561563491821289,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6766,
+    "observation_coverage": 0.4698611111111111
+  },
+  {
+    "episode": 542,
+    "mean_loss": 0.08586078643798828,
+    "updates": 50,
+    "episode_reward": 29,
+    "distinct_observed_pairs": 6772,
+    "observation_coverage": 0.4702777777777778
+  },
+  {
+    "episode": 543,
+    "mean_loss": 0.08717963218688965,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6777,
+    "observation_coverage": 0.470625
+  },
+  {
+    "episode": 544,
+    "mean_loss": 0.08675333976745606,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6781,
+    "observation_coverage": 0.4709027777777778
+  },
+  {
+    "episode": 545,
+    "mean_loss": 0.08861109733581543,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6783,
+    "observation_coverage": 0.4710416666666667
+  },
+  {
+    "episode": 546,
+    "mean_loss": 0.08809856414794921,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6789,
+    "observation_coverage": 0.4714583333333333
+  },
+  {
+    "episode": 547,
+    "mean_loss": 0.08701999664306641,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6793,
+    "observation_coverage": 0.47173611111111113
+  },
+  {
+    "episode": 548,
+    "mean_loss": 0.0870949935913086,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6803,
+    "observation_coverage": 0.4724305555555556
+  },
+  {
+    "episode": 549,
+    "mean_loss": 0.08588654518127442,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6805,
+    "observation_coverage": 0.47256944444444443
+  },
+  {
+    "episode": 550,
+    "mean_loss": 0.08763392448425293,
+    "updates": 50,
+    "episode_reward": 18,
+    "distinct_observed_pairs": 6814,
+    "observation_coverage": 0.4731944444444444
+  },
+  {
+    "episode": 551,
+    "mean_loss": 0.08327902793884277,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6819,
+    "observation_coverage": 0.4735416666666667
+  },
+  {
+    "episode": 552,
+    "mean_loss": 0.08705476760864257,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6824,
+    "observation_coverage": 0.4738888888888889
+  },
+  {
+    "episode": 553,
+    "mean_loss": 0.08624838829040528,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6826,
+    "observation_coverage": 0.47402777777777777
+  },
+  {
+    "episode": 554,
+    "mean_loss": 0.08490169525146485,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6827,
+    "observation_coverage": 0.4740972222222222
+  },
+  {
+    "episode": 555,
+    "mean_loss": 0.08505403518676757,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6829,
+    "observation_coverage": 0.47423611111111114
+  },
+  {
+    "episode": 556,
+    "mean_loss": 0.08568359375,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6831,
+    "observation_coverage": 0.474375
+  },
+  {
+    "episode": 557,
+    "mean_loss": 0.08479688644409179,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 6834,
+    "observation_coverage": 0.47458333333333336
+  },
+  {
+    "episode": 558,
+    "mean_loss": 0.08270833015441895,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6836,
+    "observation_coverage": 0.4747222222222222
+  },
+  {
+    "episode": 559,
+    "mean_loss": 0.08295277595520019,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6847,
+    "observation_coverage": 0.4754861111111111
+  },
+  {
+    "episode": 560,
+    "mean_loss": 0.0855890941619873,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6854,
+    "observation_coverage": 0.47597222222222224
+  },
+  {
+    "episode": 561,
+    "mean_loss": 0.08876934051513671,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6858,
+    "observation_coverage": 0.47625
+  },
+  {
+    "episode": 562,
+    "mean_loss": 0.08781232833862304,
+    "updates": 50,
+    "episode_reward": 32,
+    "distinct_observed_pairs": 6861,
+    "observation_coverage": 0.4764583333333333
+  },
+  {
+    "episode": 563,
+    "mean_loss": 0.08831705093383789,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6862,
+    "observation_coverage": 0.4765277777777778
+  },
+  {
+    "episode": 564,
+    "mean_loss": 0.08912143707275391,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6866,
+    "observation_coverage": 0.47680555555555554
+  },
+  {
+    "episode": 565,
+    "mean_loss": 0.0906834888458252,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6874,
+    "observation_coverage": 0.4773611111111111
+  },
+  {
+    "episode": 566,
+    "mean_loss": 0.08342276573181152,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6876,
+    "observation_coverage": 0.4775
+  },
+  {
+    "episode": 567,
+    "mean_loss": 0.08291608810424805,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6885,
+    "observation_coverage": 0.478125
+  },
+  {
+    "episode": 568,
+    "mean_loss": 0.07925633907318115,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6890,
+    "observation_coverage": 0.47847222222222224
+  },
+  {
+    "episode": 569,
+    "mean_loss": 0.08524677276611328,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6893,
+    "observation_coverage": 0.47868055555555555
+  },
+  {
+    "episode": 570,
+    "mean_loss": 0.08446006774902344,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6896,
+    "observation_coverage": 0.47888888888888886
+  },
+  {
+    "episode": 571,
+    "mean_loss": 0.08240520477294921,
+    "updates": 50,
+    "episode_reward": 17,
+    "distinct_observed_pairs": 6898,
+    "observation_coverage": 0.4790277777777778
+  },
+  {
+    "episode": 572,
+    "mean_loss": 0.08483429908752442,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6904,
+    "observation_coverage": 0.47944444444444445
+  },
+  {
+    "episode": 573,
+    "mean_loss": 0.08294487953186035,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6911,
+    "observation_coverage": 0.4799305555555556
+  },
+  {
+    "episode": 574,
+    "mean_loss": 0.08136051177978515,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6913,
+    "observation_coverage": 0.48006944444444444
+  },
+  {
+    "episode": 575,
+    "mean_loss": 0.0883383560180664,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6914,
+    "observation_coverage": 0.4801388888888889
+  },
+  {
+    "episode": 576,
+    "mean_loss": 0.08426108360290527,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 6917,
+    "observation_coverage": 0.4803472222222222
+  },
+  {
+    "episode": 577,
+    "mean_loss": 0.08659496307373046,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6920,
+    "observation_coverage": 0.48055555555555557
+  },
+  {
+    "episode": 578,
+    "mean_loss": 0.08438230514526367,
+    "updates": 50,
+    "episode_reward": 27,
+    "distinct_observed_pairs": 6925,
+    "observation_coverage": 0.4809027777777778
+  },
+  {
+    "episode": 579,
+    "mean_loss": 0.08376507759094239,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6927,
+    "observation_coverage": 0.48104166666666665
+  },
+  {
+    "episode": 580,
+    "mean_loss": 0.08399375915527343,
+    "updates": 50,
+    "episode_reward": 21,
+    "distinct_observed_pairs": 6931,
+    "observation_coverage": 0.48131944444444447
+  },
+  {
+    "episode": 581,
+    "mean_loss": 0.0856867790222168,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6943,
+    "observation_coverage": 0.48215277777777776
+  },
+  {
+    "episode": 582,
+    "mean_loss": 0.08047706604003907,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 6946,
+    "observation_coverage": 0.48236111111111113
+  },
+  {
+    "episode": 583,
+    "mean_loss": 0.08422296524047851,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6949,
+    "observation_coverage": 0.48256944444444444
+  },
+  {
+    "episode": 584,
+    "mean_loss": 0.0863110065460205,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6953,
+    "observation_coverage": 0.4828472222222222
+  },
+  {
+    "episode": 585,
+    "mean_loss": 0.0860988426208496,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6959,
+    "observation_coverage": 0.4832638888888889
+  },
+  {
+    "episode": 586,
+    "mean_loss": 0.08594237327575684,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 6967,
+    "observation_coverage": 0.48381944444444447
+  },
+  {
+    "episode": 587,
+    "mean_loss": 0.089443359375,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6971,
+    "observation_coverage": 0.48409722222222223
+  },
+  {
+    "episode": 588,
+    "mean_loss": 0.08948400497436523,
+    "updates": 50,
+    "episode_reward": 24,
+    "distinct_observed_pairs": 6978,
+    "observation_coverage": 0.4845833333333333
+  },
+  {
+    "episode": 589,
+    "mean_loss": 0.08495565414428712,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 6988,
+    "observation_coverage": 0.48527777777777775
+  },
+  {
+    "episode": 590,
+    "mean_loss": 0.08713706016540528,
+    "updates": 50,
+    "episode_reward": 25,
+    "distinct_observed_pairs": 6994,
+    "observation_coverage": 0.48569444444444443
+  },
+  {
+    "episode": 591,
+    "mean_loss": 0.08643547058105469,
+    "updates": 50,
+    "episode_reward": 28,
+    "distinct_observed_pairs": 6994,
+    "observation_coverage": 0.48569444444444443
+  },
+  {
+    "episode": 592,
+    "mean_loss": 0.08801198959350585,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 7000,
+    "observation_coverage": 0.4861111111111111
+  },
+  {
+    "episode": 593,
+    "mean_loss": 0.0833224105834961,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 7004,
+    "observation_coverage": 0.48638888888888887
+  },
+  {
+    "episode": 594,
+    "mean_loss": 0.08880767822265626,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 7016,
+    "observation_coverage": 0.4872222222222222
+  },
+  {
+    "episode": 595,
+    "mean_loss": 0.08347899436950684,
+    "updates": 50,
+    "episode_reward": 26,
+    "distinct_observed_pairs": 7022,
+    "observation_coverage": 0.4876388888888889
+  },
+  {
+    "episode": 596,
+    "mean_loss": 0.07977820873260498,
+    "updates": 50,
+    "episode_reward": 20,
+    "distinct_observed_pairs": 7027,
+    "observation_coverage": 0.4879861111111111
+  },
+  {
+    "episode": 597,
+    "mean_loss": 0.08236294746398926,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 7037,
+    "observation_coverage": 0.48868055555555556
+  },
+  {
+    "episode": 598,
+    "mean_loss": 0.08779990196228027,
+    "updates": 50,
+    "episode_reward": 22,
+    "distinct_observed_pairs": 7042,
+    "observation_coverage": 0.4890277777777778
+  },
+  {
+    "episode": 599,
+    "mean_loss": 0.07935298919677734,
+    "updates": 50,
+    "episode_reward": 19,
+    "distinct_observed_pairs": 7044,
+    "observation_coverage": 0.4891666666666667
+  },
+  {
+    "episode": 600,
+    "mean_loss": 0.08314325332641602,
+    "updates": 50,
+    "episode_reward": 23,
+    "distinct_observed_pairs": 7046,
+    "observation_coverage": 0.48930555555555555
+  }
+]

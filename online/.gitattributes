@@ -1,0 +1,2 @@
+# Online files are verified byte for byte. Preserve archived line endings.
+* -text !eol

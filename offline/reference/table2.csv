@@ -1,0 +1,8 @@
+﻿model,cost,max_answers,accuracy_pct
+mistralai/mistral-7b-chat,1,100,24.55
+WizardLM/WizardLM-13B-V1.2,1.5,100,31.3
+mistralai/mixtral-8x7b-chat,3,100,40.75
+zero-one-ai/Yi-34B-Chat,4,75,56.55
+claude-instant-v1,4,75,43.65
+gpt-3.5-turbo-1106,5,60,34.75
+gpt-4-1106-preview,50,6,4.95

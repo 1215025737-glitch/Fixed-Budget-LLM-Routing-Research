@@ -1,0 +1,7545 @@
+[
+  {
+    "id": 6539,
+    "episode": 0,
+    "position": 0,
+    "request_id": "three_cny/test/0/0/ad6661eda7099eb0dd60f448ac1a61b618db36f2e6f2eb37816056b937cd7e7a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 293,
+    "balance_before": 5853,
+    "remaining_micro": 5560,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4927,
+    "episode": 0,
+    "position": 1,
+    "request_id": "three_cny/test/0/1/09d3c97dc0a34547bdb66563f09e5bcd34950f90561b783d6ef02159092d6344",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 82,
+    "balance_before": 5560,
+    "remaining_micro": 5478,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7960,
+    "episode": 0,
+    "position": 2,
+    "request_id": "three_cny/test/0/2/5ab526b5fc196821520fbad352f9832ab200e92fa2878f9365c2d815b83ba76c",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 179,
+    "balance_before": 5478,
+    "remaining_micro": 5299,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4937,
+    "episode": 0,
+    "position": 3,
+    "request_id": "three_cny/test/0/3/219af261f2d544670e1a2455febc148d0656ca171e889426ea0839afcef50250",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 87,
+    "balance_before": 5299,
+    "remaining_micro": 5212,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3415,
+    "episode": 0,
+    "position": 4,
+    "request_id": "three_cny/test/0/4/f944a68f11a19be30b1b62f8af5999d095727705a5a6a2f8fc4268cac5db55d2",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 193,
+    "balance_before": 5212,
+    "remaining_micro": 5019,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 711,
+    "episode": 0,
+    "position": 5,
+    "request_id": "three_cny/test/0/5/e78f204a8f50feedaa73c4e2c089238c5e1b7671038f1dbe0e29c9bedb03de7e",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 441,
+    "balance_before": 5019,
+    "remaining_micro": 4578,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4162,
+    "episode": 0,
+    "position": 6,
+    "request_id": "three_cny/test/0/6/14e03e7a8366d32aaa1f5661a152e9ddc2b2a310c8d712dac55c1f56efb28720",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 236,
+    "balance_before": 4578,
+    "remaining_micro": 4342,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5033,
+    "episode": 0,
+    "position": 7,
+    "request_id": "three_cny/test/0/7/f5a783ba5387668882d7fddb829a7b9fb72e880e2ca8a7e7ca215be1269fbcfa",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 285,
+    "balance_before": 4342,
+    "remaining_micro": 4057,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4256,
+    "episode": 0,
+    "position": 8,
+    "request_id": "three_cny/test/0/8/20575091bb79900abf03154795f1af4ed61a72ee9b9431437987d169d0cb17af",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 329,
+    "balance_before": 4057,
+    "remaining_micro": 3728,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7627,
+    "episode": 0,
+    "position": 9,
+    "request_id": "three_cny/test/0/9/f5d594fc49c300a289f7be68e1674602817694b40f37912190f22fdfa4b8faee",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 260,
+    "balance_before": 3728,
+    "remaining_micro": 3468,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9508,
+    "episode": 0,
+    "position": 10,
+    "request_id": "three_cny/test/0/10/3031b41276afefbeac3b6a8d213bccf55c30a72757637e8d3070a32af8fb0ba4",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 290,
+    "balance_before": 3468,
+    "remaining_micro": 3178,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6581,
+    "episode": 0,
+    "position": 11,
+    "request_id": "three_cny/test/0/11/dad587652a903ed06927036b0c9a9190a1724cb967605b92e07b8cd8c70fe98e",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 167,
+    "balance_before": 3178,
+    "remaining_micro": 3011,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7362,
+    "episode": 0,
+    "position": 12,
+    "request_id": "three_cny/test/0/12/3aa2ec0c491c6381ae1f153471072a302b26a0daa888f1aa26b8bd241b4c929f",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 231,
+    "balance_before": 3011,
+    "remaining_micro": 2780,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7654,
+    "episode": 0,
+    "position": 13,
+    "request_id": "three_cny/test/0/13/57f0a8a296ba3f7111942edf58052fbb06a462f2d839288fcd31ea3990f7d53e",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 305,
+    "balance_before": 2780,
+    "remaining_micro": 2475,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4604,
+    "episode": 0,
+    "position": 14,
+    "request_id": "three_cny/test/0/14/09e78fdd9549fea5feda2ee7a199b13ba07753f5754951040ff746c4fa2a1d06",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 161,
+    "balance_before": 2475,
+    "remaining_micro": 2314,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7702,
+    "episode": 0,
+    "position": 15,
+    "request_id": "three_cny/test/0/15/13c1e14787b94444d3fdaab883744d97f1e953569fc9467bf05f13967d9e1bc2",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 100,
+    "balance_before": 2314,
+    "remaining_micro": 2214,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8207,
+    "episode": 0,
+    "position": 16,
+    "request_id": "three_cny/test/0/16/4da1abeda9a0f7cf3eeb86b32ef002005f299de61ce7cee541c18082a89f41ce",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 188,
+    "balance_before": 2214,
+    "remaining_micro": 2026,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8092,
+    "episode": 0,
+    "position": 17,
+    "request_id": "three_cny/test/0/17/6b2ad3a838cb3fff3f8e5834d587637aa2cedd67e09ce9a4eaf259834f651374",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 260,
+    "balance_before": 2026,
+    "remaining_micro": 1766,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10807,
+    "episode": 0,
+    "position": 18,
+    "request_id": "three_cny/test/0/18/27ab56c8e8babe52d01e7e503c2203f4693bf87a2e8825f5675398dbdaf1ef6c",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 181,
+    "balance_before": 1766,
+    "remaining_micro": 1585,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10094,
+    "episode": 0,
+    "position": 19,
+    "request_id": "three_cny/test/0/19/c9d5756ef888308434c81d00c31a6bfa2df9b36483fcc8504fc4bad987529b2e",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 530,
+    "balance_before": 1585,
+    "remaining_micro": 1055,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 10988,
+    "episode": 0,
+    "position": 20,
+    "request_id": "three_cny/test/0/20/04a17d067af7cdf869d23ca4f5cddada94f208a6b046e45da0dd04e7c686dcc5",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 131,
+    "balance_before": 1055,
+    "remaining_micro": 924,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 3201,
+    "episode": 0,
+    "position": 21,
+    "request_id": "three_cny/test/0/21/b18f188c650944df43279089854b28c99d977e4313a4a8086ad596e5eedea108",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 82,
+    "balance_before": 924,
+    "remaining_micro": 842,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11208,
+    "episode": 0,
+    "position": 22,
+    "request_id": "three_cny/test/0/22/700829659774b7b7197db9ca282f16e21fb2ff5fddd1c294547b198a2e18f1d5",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 75,
+    "balance_before": 842,
+    "remaining_micro": 767,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4921,
+    "episode": 0,
+    "position": 23,
+    "request_id": "three_cny/test/0/23/8ae3ad722a99976dc68f49d2a525d4061d613238a63a1f2a886b3539733450c3",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 110,
+    "balance_before": 767,
+    "remaining_micro": 657,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 2532,
+    "episode": 0,
+    "position": 24,
+    "request_id": "three_cny/test/0/24/0e68c3c1ae1e2710c1f96f6340898966453f173d435a81bf5ffb026fc2f74030",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 93,
+    "balance_before": 657,
+    "remaining_micro": 564,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 421,
+    "episode": 0,
+    "position": 25,
+    "request_id": "three_cny/test/0/25/62d123c5505e6addceda231e5566398936a49a8c21a6d6b0914277dc04591681",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 122,
+    "balance_before": 564,
+    "remaining_micro": 442,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 1844,
+    "episode": 0,
+    "position": 26,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 442,
+    "remaining_micro": 442,
+    "affordable_actions": []
+  },
+  {
+    "id": 5651,
+    "episode": 0,
+    "position": 27,
+    "request_id": "three_cny/test/0/27/82a835ab23205ccf316741bc6902fc162cbe54755e3bc7fdb9eb290a3be1550d",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 79,
+    "balance_before": 442,
+    "remaining_micro": 363,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 6589,
+    "episode": 0,
+    "position": 28,
+    "request_id": "three_cny/test/0/28/2717e7b15c9f8f945ffa17e73106db395747c1804359daeb7ef07a8f84784c6d",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 67,
+    "balance_before": 363,
+    "remaining_micro": 296,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 3401,
+    "episode": 0,
+    "position": 29,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 296,
+    "remaining_micro": 296,
+    "affordable_actions": []
+  },
+  {
+    "id": 4848,
+    "episode": 0,
+    "position": 30,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 296,
+    "remaining_micro": 296,
+    "affordable_actions": []
+  },
+  {
+    "id": 223,
+    "episode": 0,
+    "position": 31,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 296,
+    "remaining_micro": 296,
+    "affordable_actions": []
+  },
+  {
+    "id": 5788,
+    "episode": 0,
+    "position": 32,
+    "request_id": "three_cny/test/0/32/ed48ecb8685ca8a5787e9ccf7052b52f626bf092faaea3e8ad66d7d1e3aa2cf5",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 39,
+    "balance_before": 296,
+    "remaining_micro": 257,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 2243,
+    "episode": 0,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 257,
+    "remaining_micro": 257,
+    "affordable_actions": []
+  },
+  {
+    "id": 10794,
+    "episode": 0,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 257,
+    "remaining_micro": 257,
+    "affordable_actions": []
+  },
+  {
+    "id": 6319,
+    "episode": 0,
+    "position": 35,
+    "request_id": "three_cny/test/0/35/52b850070fa98dbe75ccfb0cc2fe1716f2723cedd22b4cab8e1f6c45c13cfc72",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 50,
+    "balance_before": 257,
+    "remaining_micro": 207,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 6853,
+    "episode": 0,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 207,
+    "remaining_micro": 207,
+    "affordable_actions": []
+  },
+  {
+    "id": 4104,
+    "episode": 0,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 207,
+    "remaining_micro": 207,
+    "affordable_actions": []
+  },
+  {
+    "id": 10530,
+    "episode": 0,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 207,
+    "remaining_micro": 207,
+    "affordable_actions": []
+  },
+  {
+    "id": 5641,
+    "episode": 0,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 207,
+    "remaining_micro": 207,
+    "affordable_actions": []
+  },
+  {
+    "id": 10431,
+    "episode": 0,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 207,
+    "remaining_micro": 207,
+    "affordable_actions": []
+  },
+  {
+    "id": 2668,
+    "episode": 0,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 207,
+    "remaining_micro": 207,
+    "affordable_actions": []
+  },
+  {
+    "id": 2327,
+    "episode": 0,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 207,
+    "remaining_micro": 207,
+    "affordable_actions": []
+  },
+  {
+    "id": 11121,
+    "episode": 0,
+    "position": 43,
+    "request_id": "three_cny/test/0/43/b569afbc440abf06432f2537030fb9981c6874734ebb2399395276fa55af5405",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 54,
+    "balance_before": 207,
+    "remaining_micro": 153,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 7031,
+    "episode": 0,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 8258,
+    "episode": 0,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 4797,
+    "episode": 0,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 11270,
+    "episode": 0,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 545,
+    "episode": 0,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 3131,
+    "episode": 0,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 5096,
+    "episode": 1,
+    "position": 0,
+    "request_id": "three_cny/test/1/0/8c8b27ba06a62511db747611029103cb7355d8da9293c022618b24befc693c1a",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 92,
+    "balance_before": 5853,
+    "remaining_micro": 5761,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 605,
+    "episode": 1,
+    "position": 1,
+    "request_id": "three_cny/test/1/1/5e246bf8027c7a118d15ce409c7317e7c562c167a2af7496afc269a710a94ab0",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 270,
+    "balance_before": 5761,
+    "remaining_micro": 5491,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3406,
+    "episode": 1,
+    "position": 2,
+    "request_id": "three_cny/test/1/2/bd4f0f9348dadf3fecbec0cfa63b14d613b0a8adefbc992320c57c7aafb95db5",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 344,
+    "balance_before": 5491,
+    "remaining_micro": 5147,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11166,
+    "episode": 1,
+    "position": 3,
+    "request_id": "three_cny/test/1/3/5fa9fe1fe0655129417833a62d7cbaa45a5b951809e5b9fcad098291f1478ec5",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 154,
+    "balance_before": 5147,
+    "remaining_micro": 4993,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10617,
+    "episode": 1,
+    "position": 4,
+    "request_id": "three_cny/test/1/4/15981fc3393ff41ae76db540d766cde9b81116382757c7751e197f5ea9668947",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 236,
+    "balance_before": 4993,
+    "remaining_micro": 4757,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 276,
+    "episode": 1,
+    "position": 5,
+    "request_id": "three_cny/test/1/5/f41c3eb55132c8657a3e147a3a02110d40de654261b10fe6a3767dcf1875725e",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 221,
+    "balance_before": 4757,
+    "remaining_micro": 4536,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9513,
+    "episode": 1,
+    "position": 6,
+    "request_id": "three_cny/test/1/6/48ef73ac1f091ea72ee8a51e5bfdabaee6e31b5612f6014977716995d5c3866d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 235,
+    "balance_before": 4536,
+    "remaining_micro": 4301,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8827,
+    "episode": 1,
+    "position": 7,
+    "request_id": "three_cny/test/1/7/07a8f68cf85623c57cec7d96a508061e2dcd304e9cd75b902622d7da2711416e",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 196,
+    "balance_before": 4301,
+    "remaining_micro": 4105,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10905,
+    "episode": 1,
+    "position": 8,
+    "request_id": "three_cny/test/1/8/f9cb7b70f6e00e474e3afd2d97cae5ad41ff26d606c269f76ec708c411d3e1dd",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 80,
+    "balance_before": 4105,
+    "remaining_micro": 4025,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10275,
+    "episode": 1,
+    "position": 9,
+    "request_id": "three_cny/test/1/9/0dde82e6cc06e2f77db92e679238a082406eb2cdc4d5f6407050211ff79c2f7f",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 308,
+    "balance_before": 4025,
+    "remaining_micro": 3717,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11280,
+    "episode": 1,
+    "position": 10,
+    "request_id": "three_cny/test/1/10/f61201a0ecfa20c34d49429fe4a921971a8cc049ae03bad48b7ccb2117480fe2",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 143,
+    "balance_before": 3717,
+    "remaining_micro": 3574,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5498,
+    "episode": 1,
+    "position": 11,
+    "request_id": "three_cny/test/1/11/7c956c9925e8b60ebef4e0f36d9a88524f9020a5cffdf4567ad1c88b099051c2",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 139,
+    "balance_before": 3574,
+    "remaining_micro": 3435,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2915,
+    "episode": 1,
+    "position": 12,
+    "request_id": "three_cny/test/1/12/b833af3fe19080e734a4df405e7d68461c83b56ec8646f53d261df3cdc74a7eb",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 198,
+    "balance_before": 3435,
+    "remaining_micro": 3237,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1731,
+    "episode": 1,
+    "position": 13,
+    "request_id": "three_cny/test/1/13/ebba4143c7e49b3dd9790b9dc5ff6b49eb5325349fd1f035f42e97ea380017ef",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 430,
+    "balance_before": 3237,
+    "remaining_micro": 2807,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10760,
+    "episode": 1,
+    "position": 14,
+    "request_id": "three_cny/test/1/14/e475ab71f5aaf0d230e46f9eb0512745e3acbfdbcb301b08cda64e6002919baf",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 155,
+    "balance_before": 2807,
+    "remaining_micro": 2652,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3378,
+    "episode": 1,
+    "position": 15,
+    "request_id": "three_cny/test/1/15/b7c72105df0cb7238b9a388edbbd0cc61c854081eff25d4d03725c331ff11b9f",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 193,
+    "balance_before": 2652,
+    "remaining_micro": 2459,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8055,
+    "episode": 1,
+    "position": 16,
+    "request_id": "three_cny/test/1/16/b8bf6265a3b947cafc941a3f9ae6be68480d35d437f162e2c5a76d5c2fd5a8be",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 159,
+    "balance_before": 2459,
+    "remaining_micro": 2300,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2673,
+    "episode": 1,
+    "position": 17,
+    "request_id": "three_cny/test/1/17/89a6236ac3e4015c2cc77e22a5b7c991dbc7a2926bf3a655e4c31fc47ab60b93",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 156,
+    "balance_before": 2300,
+    "remaining_micro": 2144,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8269,
+    "episode": 1,
+    "position": 18,
+    "request_id": "three_cny/test/1/18/bae34a94425f0af9be304b951b0d1db39418304e921c5559f7eeca57aab17757",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 323,
+    "balance_before": 2144,
+    "remaining_micro": 1821,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11151,
+    "episode": 1,
+    "position": 19,
+    "request_id": "three_cny/test/1/19/995954e296d47a8b03bdf24de899cc5f9794f4a7b48196c8b9931b34392a595d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 176,
+    "balance_before": 1821,
+    "remaining_micro": 1645,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9713,
+    "episode": 1,
+    "position": 20,
+    "request_id": "three_cny/test/1/20/459ed075efb877305d924f4197d3ca3a0ef882240f67421e93c1b64a8f31b410",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 247,
+    "balance_before": 1645,
+    "remaining_micro": 1398,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5920,
+    "episode": 1,
+    "position": 21,
+    "request_id": "three_cny/test/1/21/a84ba69dd1504f6593d97669345173b68846a9fc9ec451db183514a22851f4f4",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 203,
+    "balance_before": 1398,
+    "remaining_micro": 1195,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 971,
+    "episode": 1,
+    "position": 22,
+    "request_id": "three_cny/test/1/22/e4f479b5dba13988a0a250568774d9836013a6aae64d1713080a5896e8ffde72",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 164,
+    "balance_before": 1195,
+    "remaining_micro": 1031,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 221,
+    "episode": 1,
+    "position": 23,
+    "request_id": "three_cny/test/1/23/a13bdfc51f5b904dd56e94d5d64599d7a1c935fb934d3272996f186aa70ed13a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 230,
+    "balance_before": 1031,
+    "remaining_micro": 801,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2277,
+    "episode": 1,
+    "position": 24,
+    "request_id": "three_cny/test/1/24/13babb88fc208b68ddaae0755855f2d3d55e461314c3f9163bf8c71876d0e098",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 99,
+    "balance_before": 801,
+    "remaining_micro": 702,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 2449,
+    "episode": 1,
+    "position": 25,
+    "request_id": "three_cny/test/1/25/455551bfb6e0f31064dfb7f50465d87f593233d2622a3c8038527a088e4f6cea",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 110,
+    "balance_before": 702,
+    "remaining_micro": 592,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 7600,
+    "episode": 1,
+    "position": 26,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 592,
+    "remaining_micro": 592,
+    "affordable_actions": []
+  },
+  {
+    "id": 10531,
+    "episode": 1,
+    "position": 27,
+    "request_id": "three_cny/test/1/27/cd92ba4268db4bd30bf5c11b2772527c6e561e3441c4e58cd32d33624d8b58b2",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 60,
+    "balance_before": 592,
+    "remaining_micro": 532,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5766,
+    "episode": 1,
+    "position": 28,
+    "request_id": "three_cny/test/1/28/d4ccd6955be177f887c935e675a98874ef35edcb47646f140ad4e0e9dbb9b6a7",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 80,
+    "balance_before": 532,
+    "remaining_micro": 452,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 8284,
+    "episode": 1,
+    "position": 29,
+    "request_id": "three_cny/test/1/29/71e2728847aad07c721d757e1192032e9c79e1b656bfee0cc0987d9f034d03e1",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 74,
+    "balance_before": 452,
+    "remaining_micro": 378,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 12239,
+    "episode": 1,
+    "position": 30,
+    "request_id": "three_cny/test/1/30/7bfd570fc84d3c6223303e3b4a6239ae931fd30090ab4031d99c86fa42e96f6d",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 61,
+    "balance_before": 378,
+    "remaining_micro": 317,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 7749,
+    "episode": 1,
+    "position": 31,
+    "request_id": "three_cny/test/1/31/fdd0630dc8b9efe7e2406bd57a50caa372af38d64c9a13b9365694888c4e2d34",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 84,
+    "balance_before": 317,
+    "remaining_micro": 233,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 7398,
+    "episode": 1,
+    "position": 32,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 233,
+    "remaining_micro": 233,
+    "affordable_actions": []
+  },
+  {
+    "id": 973,
+    "episode": 1,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 233,
+    "remaining_micro": 233,
+    "affordable_actions": []
+  },
+  {
+    "id": 1424,
+    "episode": 1,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 233,
+    "remaining_micro": 233,
+    "affordable_actions": []
+  },
+  {
+    "id": 9075,
+    "episode": 1,
+    "position": 35,
+    "request_id": "three_cny/test/1/35/ba35542dcf333c1be30060976336708106d734945b21d7e43da7511a4be9f20e",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 68,
+    "balance_before": 233,
+    "remaining_micro": 165,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 3124,
+    "episode": 1,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 5248,
+    "episode": 1,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 10755,
+    "episode": 1,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 7919,
+    "episode": 1,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 5012,
+    "episode": 1,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 10704,
+    "episode": 1,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 5823,
+    "episode": 1,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 7712,
+    "episode": 1,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 3636,
+    "episode": 1,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 3216,
+    "episode": 1,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 1464,
+    "episode": 1,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 3021,
+    "episode": 1,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 11120,
+    "episode": 1,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 3018,
+    "episode": 1,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 165,
+    "remaining_micro": 165,
+    "affordable_actions": []
+  },
+  {
+    "id": 2754,
+    "episode": 2,
+    "position": 0,
+    "request_id": "three_cny/test/2/0/85b5e4256ca8aebd9d85194551de0e14501e6caed2aa5e15371c09e9b0a51d9b",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 238,
+    "balance_before": 5853,
+    "remaining_micro": 5615,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6420,
+    "episode": 2,
+    "position": 1,
+    "request_id": "three_cny/test/2/1/0dcc41930adbf75ccc5d31a04f15a5dde47cc0f80848fa034e323bbd6a6280d4",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 326,
+    "balance_before": 5615,
+    "remaining_micro": 5289,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1978,
+    "episode": 2,
+    "position": 2,
+    "request_id": "three_cny/test/2/2/86f2696a2551363ad11343b7161e82e40fabc31d1fde9f512a3eb8e5ca801ad8",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 387,
+    "balance_before": 5289,
+    "remaining_micro": 4902,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1425,
+    "episode": 2,
+    "position": 3,
+    "request_id": "three_cny/test/2/3/d3ba91382df465562bf23f8b9af3dacd43d3452fcbb36cc2638604cafdd24454",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 445,
+    "balance_before": 4902,
+    "remaining_micro": 4457,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10670,
+    "episode": 2,
+    "position": 4,
+    "request_id": "three_cny/test/2/4/27821dcce4158990490cf7d92acddf074729bd49a253d02659a6c6d8389e8b60",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 726,
+    "balance_before": 4457,
+    "remaining_micro": 3731,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7361,
+    "episode": 2,
+    "position": 5,
+    "request_id": "three_cny/test/2/5/b651fc65ac37f4e111f0488afe454f9c75688dfe69bae73a66e316ce283e1b5d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 256,
+    "balance_before": 3731,
+    "remaining_micro": 3475,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11215,
+    "episode": 2,
+    "position": 6,
+    "request_id": "three_cny/test/2/6/e6ffaf68f3b39a76efa64546d70f07644994aaafd23ea84b9fdd510aff686896",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 84,
+    "balance_before": 3475,
+    "remaining_micro": 3391,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 580,
+    "episode": 2,
+    "position": 7,
+    "request_id": "three_cny/test/2/7/7ff36497e3a0045b225e2aae237035e1452929275425de2963c5000db255b761",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 218,
+    "balance_before": 3391,
+    "remaining_micro": 3173,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10425,
+    "episode": 2,
+    "position": 8,
+    "request_id": "three_cny/test/2/8/f21802c70c998b511aeaa1bfea1d6767ddeb9e8e3721a4711b6cc94d7ce9e07b",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 252,
+    "balance_before": 3173,
+    "remaining_micro": 2921,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5448,
+    "episode": 2,
+    "position": 9,
+    "request_id": "three_cny/test/2/9/ed06d3ec922d18a0c29350d1d9ba58961ad815b5ed9cab76ce1bc207317f0afe",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 93,
+    "balance_before": 2921,
+    "remaining_micro": 2828,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3087,
+    "episode": 2,
+    "position": 10,
+    "request_id": "three_cny/test/2/10/751e5515685616a73782fbf0db594f5a6bec309093a8a7f4e2ac66ee936a864c",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 241,
+    "balance_before": 2828,
+    "remaining_micro": 2587,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4738,
+    "episode": 2,
+    "position": 11,
+    "request_id": "three_cny/test/2/11/d7c58ed2e1d5fd2d19877f5201f027214a3819e0c3b6f0e20735bffc19e4afad",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 237,
+    "balance_before": 2587,
+    "remaining_micro": 2350,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 962,
+    "episode": 2,
+    "position": 12,
+    "request_id": "three_cny/test/2/12/001efe6225cdefdd9afc6a449d12cd8f5ecbc9df38e21cd6ea29456458e82476",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 269,
+    "balance_before": 2350,
+    "remaining_micro": 2081,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 4264,
+    "episode": 2,
+    "position": 13,
+    "request_id": "three_cny/test/2/13/db220def94d2dcf9cdbbc56b1b1eb623844e49bd824c8b38e4a01eba83bbfdcc",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 103,
+    "balance_before": 2081,
+    "remaining_micro": 1978,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6990,
+    "episode": 2,
+    "position": 14,
+    "request_id": "three_cny/test/2/14/bb863cd61fb6ab947cb388b28bf447873b740038963e7abee5ca5514ec2cabd4",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 189,
+    "balance_before": 1978,
+    "remaining_micro": 1789,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3278,
+    "episode": 2,
+    "position": 15,
+    "request_id": "three_cny/test/2/15/fb0ad91399d000bb53f8715f58c2d18d331eaa3bcf14bb28b3428afdf0c1dae1",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 248,
+    "balance_before": 1789,
+    "remaining_micro": 1541,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2773,
+    "episode": 2,
+    "position": 16,
+    "request_id": "three_cny/test/2/16/92f981f2395162705091132a147a341361747d5b13593f5ca0aae14a4ceff308",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 121,
+    "balance_before": 1541,
+    "remaining_micro": 1420,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2368,
+    "episode": 2,
+    "position": 17,
+    "request_id": "three_cny/test/2/17/5fa2a0de717c5f4599bf6928bbfde2519a9021b18e0963b6b43734ec535be28b",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 110,
+    "balance_before": 1420,
+    "remaining_micro": 1310,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3306,
+    "episode": 2,
+    "position": 18,
+    "request_id": "three_cny/test/2/18/cd7e053c60349821892bc449065eafb4d44b62d050bf526b2123b4c0f23405c1",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 216,
+    "balance_before": 1310,
+    "remaining_micro": 1094,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2089,
+    "episode": 2,
+    "position": 19,
+    "request_id": "three_cny/test/2/19/f63ee3b54219388025ae347cd524fda65da58865b15a6929d083bf6c5bf61f93",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 129,
+    "balance_before": 1094,
+    "remaining_micro": 965,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11857,
+    "episode": 2,
+    "position": 20,
+    "request_id": "three_cny/test/2/20/82cc99e366c75b6a6ac06923e90dd645080e921d1a455ed3a2280bc6040dcb99",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 244,
+    "balance_before": 965,
+    "remaining_micro": 721,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5065,
+    "episode": 2,
+    "position": 21,
+    "request_id": "three_cny/test/2/21/2e65140170912c291dcbe63983facaeb0c6f5ac1f22a9424114bb67d9fc8fb02",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 77,
+    "balance_before": 721,
+    "remaining_micro": 644,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 3082,
+    "episode": 2,
+    "position": 22,
+    "request_id": "three_cny/test/2/22/49fb3d5f1e0c14f56002fa75107e655e8273c8d6ecf9b32ad379dda61d3e11cc",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 110,
+    "balance_before": 644,
+    "remaining_micro": 534,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 9228,
+    "episode": 2,
+    "position": 23,
+    "request_id": "three_cny/test/2/23/897e4e98dd3d712f2c2b2972ebaceeeee600fb78605fb31085541fb2f52c255c",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 96,
+    "balance_before": 534,
+    "remaining_micro": 438,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 5919,
+    "episode": 2,
+    "position": 24,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 438,
+    "remaining_micro": 438,
+    "affordable_actions": []
+  },
+  {
+    "id": 6472,
+    "episode": 2,
+    "position": 25,
+    "request_id": "three_cny/test/2/25/7036343a4594f6818d3f738e54b537ee840f521a21b19146bc789a13b325b9d5",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 56,
+    "balance_before": 438,
+    "remaining_micro": 382,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 5378,
+    "episode": 2,
+    "position": 26,
+    "request_id": "three_cny/test/2/26/c4a67267d774f5c1d7c8ae9d8686d2700f5d90d7ef47e1aacc0ecdbbf2a1dd67",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 52,
+    "balance_before": 382,
+    "remaining_micro": 330,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 11258,
+    "episode": 2,
+    "position": 27,
+    "request_id": "three_cny/test/2/27/7c0a00a1a77475f843bed3de0ab064926f1eeccbdc659219d717940e5503410b",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 58,
+    "balance_before": 330,
+    "remaining_micro": 272,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 10836,
+    "episode": 2,
+    "position": 28,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 272,
+    "remaining_micro": 272,
+    "affordable_actions": []
+  },
+  {
+    "id": 7308,
+    "episode": 2,
+    "position": 29,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 272,
+    "remaining_micro": 272,
+    "affordable_actions": []
+  },
+  {
+    "id": 8541,
+    "episode": 2,
+    "position": 30,
+    "request_id": "three_cny/test/2/30/40c035763d2180d405214cbe86998425c1ad51164d5ceefd22416ba29dd56cdc",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 47,
+    "balance_before": 272,
+    "remaining_micro": 225,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 1819,
+    "episode": 2,
+    "position": 31,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 4737,
+    "episode": 2,
+    "position": 32,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 10706,
+    "episode": 2,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 10631,
+    "episode": 2,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 11607,
+    "episode": 2,
+    "position": 35,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 5045,
+    "episode": 2,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 6136,
+    "episode": 2,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 4456,
+    "episode": 2,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 1085,
+    "episode": 2,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 4958,
+    "episode": 2,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 11200,
+    "episode": 2,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 4800,
+    "episode": 2,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 12185,
+    "episode": 2,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 943,
+    "episode": 2,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 11555,
+    "episode": 2,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 7014,
+    "episode": 2,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 7097,
+    "episode": 2,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 10681,
+    "episode": 2,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 225,
+    "remaining_micro": 225,
+    "affordable_actions": []
+  },
+  {
+    "id": 9309,
+    "episode": 2,
+    "position": 49,
+    "request_id": "three_cny/test/2/49/16cb72787cd8de59a113bb8187c56e2e41ac318c94c2034108e8aaabd21c66b8",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 63,
+    "balance_before": 225,
+    "remaining_micro": 162,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 7796,
+    "episode": 3,
+    "position": 0,
+    "request_id": "three_cny/test/3/0/b245133e50e992c586364b3a340473226996bcbfd90dbb0011a6ce4454a366c6",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 305,
+    "balance_before": 5853,
+    "remaining_micro": 5548,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4526,
+    "episode": 3,
+    "position": 1,
+    "request_id": "three_cny/test/3/1/12b165119546ac1408116c18fa76d9390fa8fa280c529138ffe98c00b9f6f207",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 421,
+    "balance_before": 5548,
+    "remaining_micro": 5127,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4841,
+    "episode": 3,
+    "position": 2,
+    "request_id": "three_cny/test/3/2/f14e35da2772c22a0c3f01d5ca8d4b05fc758756be57ff74f00101f8c6d62c2a",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 108,
+    "balance_before": 5127,
+    "remaining_micro": 5019,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5694,
+    "episode": 3,
+    "position": 3,
+    "request_id": "three_cny/test/3/3/81b43aea807e33c92c639cf37d11f94889c85e59675e08149e176e37bc7e9163",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 119,
+    "balance_before": 5019,
+    "remaining_micro": 4900,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2255,
+    "episode": 3,
+    "position": 4,
+    "request_id": "three_cny/test/3/4/7c31e827f00565f79b5894e6bf76fe1e82d29b574736c1ac2150214561204443",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 169,
+    "balance_before": 4900,
+    "remaining_micro": 4731,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10729,
+    "episode": 3,
+    "position": 5,
+    "request_id": "three_cny/test/3/5/7e2c371bf94b77d58473a538c8b616d4467d9ce184c8aba764a106b44a81d511",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 179,
+    "balance_before": 4731,
+    "remaining_micro": 4552,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4932,
+    "episode": 3,
+    "position": 6,
+    "request_id": "three_cny/test/3/6/8e33879466f65c9b9a242f6ac125bd08d5b38d37a544abdddd3dc89e1bc91ea1",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 157,
+    "balance_before": 4552,
+    "remaining_micro": 4395,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4754,
+    "episode": 3,
+    "position": 7,
+    "request_id": "three_cny/test/3/7/c53b7e75aa9a56600e226eab88cc809aea285858613ff2020851d5aa226722dc",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 218,
+    "balance_before": 4395,
+    "remaining_micro": 4177,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 94,
+    "episode": 3,
+    "position": 8,
+    "request_id": "three_cny/test/3/8/b4a88f1c8b10eb20b04d85058589bf9438b85b1d0f1d194ac37b0f5b3108f5d1",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 295,
+    "balance_before": 4177,
+    "remaining_micro": 3882,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4484,
+    "episode": 3,
+    "position": 9,
+    "request_id": "three_cny/test/3/9/06ac68f719ee6b78fd4d250276b8b7dee9bf1c37865e910e4aa0a73dc9bed6cb",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 336,
+    "balance_before": 3882,
+    "remaining_micro": 3546,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1441,
+    "episode": 3,
+    "position": 10,
+    "request_id": "three_cny/test/3/10/5ae3d540c932ebc96005594e7d18b70ddc9d99a9c4c1034860485d215e522e53",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 545,
+    "balance_before": 3546,
+    "remaining_micro": 3001,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1800,
+    "episode": 3,
+    "position": 11,
+    "request_id": "three_cny/test/3/11/235b51ef037800bedb6bb466033a2db392900ec35140267e83c4e1b092d57bcb",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 510,
+    "balance_before": 3001,
+    "remaining_micro": 2491,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10594,
+    "episode": 3,
+    "position": 12,
+    "request_id": "three_cny/test/3/12/136ed9e2276677b66f4443053f5c556458dec1023c1880893a51951ef18108f6",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 250,
+    "balance_before": 2491,
+    "remaining_micro": 2241,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10726,
+    "episode": 3,
+    "position": 13,
+    "request_id": "three_cny/test/3/13/4a9b77f743621ad46a78ae451dd5891845cbcfbf4649ac8d471245b355026977",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 115,
+    "balance_before": 2241,
+    "remaining_micro": 2126,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5708,
+    "episode": 3,
+    "position": 14,
+    "request_id": "three_cny/test/3/14/92e0be6470231a565572b4b85d6888ba19a5c13fe83c06475b2e12f0c9bee0ca",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 166,
+    "balance_before": 2126,
+    "remaining_micro": 1960,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6211,
+    "episode": 3,
+    "position": 15,
+    "request_id": "three_cny/test/3/15/79a7215b7e2a4f2e5eabd30b0f542a2a06a1062cb4bab2ebd689dadc962f4256",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 184,
+    "balance_before": 1960,
+    "remaining_micro": 1776,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5946,
+    "episode": 3,
+    "position": 16,
+    "request_id": "three_cny/test/3/16/4cd05007d370405dcc573d705cf9b3e68e78a632b2a286ebf33fbe713c9c0ef3",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 161,
+    "balance_before": 1776,
+    "remaining_micro": 1615,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2706,
+    "episode": 3,
+    "position": 17,
+    "request_id": "three_cny/test/3/17/417dbad559765ef93cdd8e1cc97bb929c5fcc3179074f80b4a4f790d5cf8d7ef",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 245,
+    "balance_before": 1615,
+    "remaining_micro": 1370,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4963,
+    "episode": 3,
+    "position": 18,
+    "request_id": "three_cny/test/3/18/910aa6529fcd01aa66305a99d0bb666c22767ba854dc909d8856fad66f30961b",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 78,
+    "balance_before": 1370,
+    "remaining_micro": 1292,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11465,
+    "episode": 3,
+    "position": 19,
+    "request_id": "three_cny/test/3/19/3faf3546d99f8aa4bdeb7ac8a5bb2a03a8505b2afb9b08d6a17b17765e1d0c82",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 372,
+    "balance_before": 1292,
+    "remaining_micro": 920,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3540,
+    "episode": 3,
+    "position": 20,
+    "request_id": "three_cny/test/3/20/366514aebe7f8393afc1674461de35169d7fa220c580d4d6956f8988c40cde94",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 83,
+    "balance_before": 920,
+    "remaining_micro": 837,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3468,
+    "episode": 3,
+    "position": 21,
+    "request_id": "three_cny/test/3/21/56f7164844ad3330a971323addf5e84333b68a05d438956b80ce323b8a5eb61f",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 331,
+    "balance_before": 837,
+    "remaining_micro": 506,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 4849,
+    "episode": 3,
+    "position": 22,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 506,
+    "remaining_micro": 506,
+    "affordable_actions": []
+  },
+  {
+    "id": 673,
+    "episode": 3,
+    "position": 23,
+    "request_id": "three_cny/test/3/23/09fbdfbe68e1c9ce33b04544fc87840e857dc0d657386cfe7e08f8aba3468da3",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 129,
+    "balance_before": 506,
+    "remaining_micro": 377,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 9190,
+    "episode": 3,
+    "position": 24,
+    "request_id": "three_cny/test/3/24/69d1c1e2d109227b78100f96c5ba777a98eea6d2f93000031c789f6df2bd959d",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 60,
+    "balance_before": 377,
+    "remaining_micro": 317,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 6164,
+    "episode": 3,
+    "position": 25,
+    "request_id": "three_cny/test/3/25/45bf24c9f6e648510d36920c5b91bdb8c195b02515d760426acdd48aa1f20052",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 45,
+    "balance_before": 317,
+    "remaining_micro": 272,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 4879,
+    "episode": 3,
+    "position": 26,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 272,
+    "remaining_micro": 272,
+    "affordable_actions": []
+  },
+  {
+    "id": 7640,
+    "episode": 3,
+    "position": 27,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 272,
+    "remaining_micro": 272,
+    "affordable_actions": []
+  },
+  {
+    "id": 2009,
+    "episode": 3,
+    "position": 28,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 272,
+    "remaining_micro": 272,
+    "affordable_actions": []
+  },
+  {
+    "id": 9395,
+    "episode": 3,
+    "position": 29,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 272,
+    "remaining_micro": 272,
+    "affordable_actions": []
+  },
+  {
+    "id": 1148,
+    "episode": 3,
+    "position": 30,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 272,
+    "remaining_micro": 272,
+    "affordable_actions": []
+  },
+  {
+    "id": 829,
+    "episode": 3,
+    "position": 31,
+    "request_id": "three_cny/test/3/31/eb6c76e649de92b9c83d5926af5a551ca455cca530f4f738a5594826578560f7",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 41,
+    "balance_before": 272,
+    "remaining_micro": 231,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 3242,
+    "episode": 3,
+    "position": 32,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 231,
+    "remaining_micro": 231,
+    "affordable_actions": []
+  },
+  {
+    "id": 3997,
+    "episode": 3,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 231,
+    "remaining_micro": 231,
+    "affordable_actions": []
+  },
+  {
+    "id": 1825,
+    "episode": 3,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 231,
+    "remaining_micro": 231,
+    "affordable_actions": []
+  },
+  {
+    "id": 11676,
+    "episode": 3,
+    "position": 35,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 231,
+    "remaining_micro": 231,
+    "affordable_actions": []
+  },
+  {
+    "id": 3020,
+    "episode": 3,
+    "position": 36,
+    "request_id": "three_cny/test/3/36/a3fd175e320304485fef128a68cd5a9e33fed3fe1171899d231cf93e6cfcfb8b",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 59,
+    "balance_before": 231,
+    "remaining_micro": 172,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 10506,
+    "episode": 3,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 5152,
+    "episode": 3,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 6293,
+    "episode": 3,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 11983,
+    "episode": 3,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 6457,
+    "episode": 3,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 11917,
+    "episode": 3,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 7263,
+    "episode": 3,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 1891,
+    "episode": 3,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 2757,
+    "episode": 3,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 10139,
+    "episode": 3,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 10487,
+    "episode": 3,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 847,
+    "episode": 3,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 5678,
+    "episode": 3,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 172,
+    "remaining_micro": 172,
+    "affordable_actions": []
+  },
+  {
+    "id": 5985,
+    "episode": 4,
+    "position": 0,
+    "request_id": "three_cny/test/4/0/faff46089bb2ac0070290a2b3316b105a7a8897e72b08d2a7f31c8e3e68c31fc",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 122,
+    "balance_before": 5853,
+    "remaining_micro": 5731,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1059,
+    "episode": 4,
+    "position": 1,
+    "request_id": "three_cny/test/4/1/24bb3c09d900cfa9d298088ac44cc377d4a4cc9c5961480bd9cde309935488ff",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 148,
+    "balance_before": 5731,
+    "remaining_micro": 5583,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5004,
+    "episode": 4,
+    "position": 2,
+    "request_id": "three_cny/test/4/2/5ba8da02e8faec6c086096bed32dbc4e1700805b4ba29ae107996484eb442012",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 211,
+    "balance_before": 5583,
+    "remaining_micro": 5372,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10137,
+    "episode": 4,
+    "position": 3,
+    "request_id": "three_cny/test/4/3/7d15ca99f65aa187186fcc05210afdc5eb133a789304032d35001294b6338934",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 265,
+    "balance_before": 5372,
+    "remaining_micro": 5107,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5043,
+    "episode": 4,
+    "position": 4,
+    "request_id": "three_cny/test/4/4/b5cd7a3df67c5876ffca6d7859066e2b8373b38d12bf5e0210eeaef25f3a9799",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 166,
+    "balance_before": 5107,
+    "remaining_micro": 4941,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6023,
+    "episode": 4,
+    "position": 5,
+    "request_id": "three_cny/test/4/5/4dd28b767bb7941163bce7bab54f21f6e0b320e9e2289de1f5308b24b77ac6ea",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 230,
+    "balance_before": 4941,
+    "remaining_micro": 4711,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5935,
+    "episode": 4,
+    "position": 6,
+    "request_id": "three_cny/test/4/6/2e5baf624c8ba40560f38c4aba6944e004291e1b2ee2d68245ae0e8f66d198ba",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 154,
+    "balance_before": 4711,
+    "remaining_micro": 4557,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7769,
+    "episode": 4,
+    "position": 7,
+    "request_id": "three_cny/test/4/7/4d5291c720b255d292f09d9df87cd4e6bbf4d3dc1ac97e7fa02f3e52dd9b8fe1",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 222,
+    "balance_before": 4557,
+    "remaining_micro": 4335,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1011,
+    "episode": 4,
+    "position": 8,
+    "request_id": "three_cny/test/4/8/87091e167269599a05afdc8f74cd5aa20e6435e5e7fd82af20f2752f6294b6e6",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 449,
+    "balance_before": 4335,
+    "remaining_micro": 3886,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6057,
+    "episode": 4,
+    "position": 9,
+    "request_id": "three_cny/test/4/9/28a3bdead74db394912c363017f8b803ca7a1703c11fbab8d0d495307696b2dc",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 172,
+    "balance_before": 3886,
+    "remaining_micro": 3714,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9305,
+    "episode": 4,
+    "position": 10,
+    "request_id": "three_cny/test/4/10/3385e5849ae725ad6f7366bb5c318b50d49fb417ecd675f9346dba0ffc31e715",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 52,
+    "balance_before": 3714,
+    "remaining_micro": 3662,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10881,
+    "episode": 4,
+    "position": 11,
+    "request_id": "three_cny/test/4/11/9d9eed847bd67849dd0dc0c734b481c700cf439ef6725db33be870cdcc1df41f",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 201,
+    "balance_before": 3662,
+    "remaining_micro": 3461,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10268,
+    "episode": 4,
+    "position": 12,
+    "request_id": "three_cny/test/4/12/f31d63d1fb6e05f97188761acb656f1c2446aaa0a0bcb61bc95a529f270be66a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 254,
+    "balance_before": 3461,
+    "remaining_micro": 3207,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5056,
+    "episode": 4,
+    "position": 13,
+    "request_id": "three_cny/test/4/13/836f7ab890b606e01f1cf626350f693d3c71e9e90d7ecf577b0a38b9425f3dc8",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 467,
+    "balance_before": 3207,
+    "remaining_micro": 2740,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4845,
+    "episode": 4,
+    "position": 14,
+    "request_id": "three_cny/test/4/14/f942bdbe44308f9ec97785a77f0a440ca6e00157ca33bd650abd0aec7342d4d5",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 93,
+    "balance_before": 2740,
+    "remaining_micro": 2647,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1154,
+    "episode": 4,
+    "position": 15,
+    "request_id": "three_cny/test/4/15/ab4a0ac67243dad90399176e5d13a91dd945f5cd637569595dd9b2e236f2f1c2",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 262,
+    "balance_before": 2647,
+    "remaining_micro": 2385,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 3207,
+    "episode": 4,
+    "position": 16,
+    "request_id": "three_cny/test/4/16/36055487b8e03aafbd101bc69297911beb266a09178ed21417cefbf33fb3365b",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 278,
+    "balance_before": 2385,
+    "remaining_micro": 2107,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 931,
+    "episode": 4,
+    "position": 17,
+    "request_id": "three_cny/test/4/17/325bab1fc5a9a409b2442cafdc6ff963c9c29aa617b4ffa4ba6a3732ec0ebaca",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 419,
+    "balance_before": 2107,
+    "remaining_micro": 1688,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11536,
+    "episode": 4,
+    "position": 18,
+    "request_id": "three_cny/test/4/18/24cd55bcac74038ca3eee3809b1c71d1cb11c14b8f3465c078d51bebc856658a",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 376,
+    "balance_before": 1688,
+    "remaining_micro": 1312,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 3202,
+    "episode": 4,
+    "position": 19,
+    "request_id": "three_cny/test/4/19/58a23f1173ce997812c957c59870c2af7b8d9ea06402ade96037dfdcdeeb66b2",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 145,
+    "balance_before": 1312,
+    "remaining_micro": 1167,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11992,
+    "episode": 4,
+    "position": 20,
+    "request_id": "three_cny/test/4/20/fb7cc055b8cd39a1e0fa09c3d579f6e0a7db6ad387382dc4bbcc392790c56b53",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 249,
+    "balance_before": 1167,
+    "remaining_micro": 918,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8808,
+    "episode": 4,
+    "position": 21,
+    "request_id": "three_cny/test/4/21/1d1cee5929e42953094abfc91a99a451435c69efac0ab55962e0f1d62848d978",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 195,
+    "balance_before": 918,
+    "remaining_micro": 723,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5932,
+    "episode": 4,
+    "position": 22,
+    "request_id": "three_cny/test/4/22/5c571d17c859d560e1c5ffec40122eb8459109457ad44de57add9192dcd69417",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 126,
+    "balance_before": 723,
+    "remaining_micro": 597,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 10047,
+    "episode": 4,
+    "position": 23,
+    "request_id": "three_cny/test/4/23/45d035cffadf39807f4a2b037e01c30304d3ae2b91c953b5fd12b143e68492b2",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 72,
+    "balance_before": 597,
+    "remaining_micro": 525,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 10777,
+    "episode": 4,
+    "position": 24,
+    "request_id": "three_cny/test/4/24/a3d5bc5f802e134b66c0887f1807d076d5fb154a3493b6edde00c014ea6ea7bb",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 99,
+    "balance_before": 525,
+    "remaining_micro": 426,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 4655,
+    "episode": 4,
+    "position": 25,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 426,
+    "remaining_micro": 426,
+    "affordable_actions": []
+  },
+  {
+    "id": 1791,
+    "episode": 4,
+    "position": 26,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 426,
+    "remaining_micro": 426,
+    "affordable_actions": []
+  },
+  {
+    "id": 11600,
+    "episode": 4,
+    "position": 27,
+    "request_id": "three_cny/test/4/27/026283f2c7b3f63c68c0f77d7df404d61e4492013c05e319cfa96cdce095fd49",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 68,
+    "balance_before": 426,
+    "remaining_micro": 358,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 10570,
+    "episode": 4,
+    "position": 28,
+    "request_id": "three_cny/test/4/28/20967df531186d014f06e10ffef03c4f86398d3428f9e5f069c591fbce339f8f",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 96,
+    "balance_before": 358,
+    "remaining_micro": 262,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 5755,
+    "episode": 4,
+    "position": 29,
+    "request_id": "three_cny/test/4/29/c513ed21f0477a8ba42bf3fd9a76bfb04897a49e13a52d37e547b36c956cd9a0",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 67,
+    "balance_before": 262,
+    "remaining_micro": 195,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 8962,
+    "episode": 4,
+    "position": 30,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 4947,
+    "episode": 4,
+    "position": 31,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 6090,
+    "episode": 4,
+    "position": 32,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 10045,
+    "episode": 4,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 1009,
+    "episode": 4,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 11068,
+    "episode": 4,
+    "position": 35,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 1034,
+    "episode": 4,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 6597,
+    "episode": 4,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 5586,
+    "episode": 4,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 12042,
+    "episode": 4,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 6133,
+    "episode": 4,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 11956,
+    "episode": 4,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 10925,
+    "episode": 4,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 5443,
+    "episode": 4,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 2999,
+    "episode": 4,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 4639,
+    "episode": 4,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 4724,
+    "episode": 4,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 195,
+    "remaining_micro": 195,
+    "affordable_actions": []
+  },
+  {
+    "id": 8611,
+    "episode": 4,
+    "position": 47,
+    "request_id": "three_cny/test/4/47/3e245f798943ca09f7bf8084dff1f781c442b770fe917b96128ac41c89e10cc9",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 66,
+    "balance_before": 195,
+    "remaining_micro": 129,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 4142,
+    "episode": 4,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 129,
+    "remaining_micro": 129,
+    "affordable_actions": []
+  },
+  {
+    "id": 535,
+    "episode": 4,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 129,
+    "remaining_micro": 129,
+    "affordable_actions": []
+  },
+  {
+    "id": 4875,
+    "episode": 5,
+    "position": 0,
+    "request_id": "three_cny/test/5/0/93133d66df65888bd099a57d3fb099dc73cb93fb8b0ee30e9ac347d434de95f6",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 182,
+    "balance_before": 5853,
+    "remaining_micro": 5671,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3275,
+    "episode": 5,
+    "position": 1,
+    "request_id": "three_cny/test/5/1/85ec4bcdc49ee99b50f059b27c8fbd4d8a43a54faf000f19fff36b3c4e258e00",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 81,
+    "balance_before": 5671,
+    "remaining_micro": 5590,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6733,
+    "episode": 5,
+    "position": 2,
+    "request_id": "three_cny/test/5/2/34da41b8711bed3d1c33f0717d1106dcd61a4b06c0dd43400a92a4e77ee098ed",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 153,
+    "balance_before": 5590,
+    "remaining_micro": 5437,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4169,
+    "episode": 5,
+    "position": 3,
+    "request_id": "three_cny/test/5/3/8bbd62c434ca5ce8f252b3b8be5cc0128f4ac3043d8e51f2891d229ae3c87f1d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 380,
+    "balance_before": 5437,
+    "remaining_micro": 5057,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10514,
+    "episode": 5,
+    "position": 4,
+    "request_id": "three_cny/test/5/4/23b950ab5e4a7d6fb5f6c194e9d710c6fb3e523a18b1d534cf7d7476d742611f",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 75,
+    "balance_before": 5057,
+    "remaining_micro": 4982,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10410,
+    "episode": 5,
+    "position": 5,
+    "request_id": "three_cny/test/5/5/f77724271e9f3e652258bca32065ebc072deb440bcd7729e0056b395c2ea2633",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 263,
+    "balance_before": 4982,
+    "remaining_micro": 4719,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2278,
+    "episode": 5,
+    "position": 6,
+    "request_id": "three_cny/test/5/6/51f92628947e7184efe6c0b94125c917f4620a46c8303d2ec939e6be7f212938",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 127,
+    "balance_before": 4719,
+    "remaining_micro": 4592,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6048,
+    "episode": 5,
+    "position": 7,
+    "request_id": "three_cny/test/5/7/16f287f1f0816a98c23177a49eda9c0be26bfc7f65275580f6aa0684da8e9275",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 216,
+    "balance_before": 4592,
+    "remaining_micro": 4376,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11855,
+    "episode": 5,
+    "position": 8,
+    "request_id": "three_cny/test/5/8/50717d99a71bf7aa9da3835edaa4076a65d0eea8965f558512f0938d88bb93f1",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 350,
+    "balance_before": 4376,
+    "remaining_micro": 4026,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4409,
+    "episode": 5,
+    "position": 9,
+    "request_id": "three_cny/test/5/9/99ac9b62b40408aaffcfd1700138e3f301ac068cca34331f325a9a994ca846a6",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 368,
+    "balance_before": 4026,
+    "remaining_micro": 3658,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 705,
+    "episode": 5,
+    "position": 10,
+    "request_id": "three_cny/test/5/10/cb70d51a2989ecd4267aeebbcad0b6a6a221e2f0a987cafdf2b2a07ad3752fc6",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 234,
+    "balance_before": 3658,
+    "remaining_micro": 3424,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4138,
+    "episode": 5,
+    "position": 11,
+    "request_id": "three_cny/test/5/11/8f584924af5201a5e25495f65a172fef3bc34c7210b793339e0a31b2971edd4b",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 347,
+    "balance_before": 3424,
+    "remaining_micro": 3077,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7468,
+    "episode": 5,
+    "position": 12,
+    "request_id": "three_cny/test/5/12/49b7cc67fb783a6673d008abde70f810ad784b50a315fe0a9697d61133547c42",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 144,
+    "balance_before": 3077,
+    "remaining_micro": 2933,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3585,
+    "episode": 5,
+    "position": 13,
+    "request_id": "three_cny/test/5/13/4584fcfd81d5c5f18f07132d86bef339db834e185b6a5682d5651599681d25f6",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 421,
+    "balance_before": 2933,
+    "remaining_micro": 2512,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7344,
+    "episode": 5,
+    "position": 14,
+    "request_id": "three_cny/test/5/14/3354222f8f3d170381cd373fc5d8e2c95204c54d4ad245fcb783a69f2d2c6d0a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 196,
+    "balance_before": 2512,
+    "remaining_micro": 2316,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6766,
+    "episode": 5,
+    "position": 15,
+    "request_id": "three_cny/test/5/15/fdbbe4a74799683059066b5623e9b7c56cabe5fe63f13db3bc6ebde1f1acedda",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 130,
+    "balance_before": 2316,
+    "remaining_micro": 2186,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9650,
+    "episode": 5,
+    "position": 16,
+    "request_id": "three_cny/test/5/16/cd8c84a53a756dbd50156844b52526048f6ee1de9d7d6391974a2358e94b8d53",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 254,
+    "balance_before": 2186,
+    "remaining_micro": 1932,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5465,
+    "episode": 5,
+    "position": 17,
+    "request_id": "three_cny/test/5/17/a50dda1213bcf1c2cca4f2fffd00b60a468189b71ab16e64eb56458a57328c4d",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 114,
+    "balance_before": 1932,
+    "remaining_micro": 1818,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10523,
+    "episode": 5,
+    "position": 18,
+    "request_id": "three_cny/test/5/18/b34cfa9bd6b663f542d8ee6f8a5388f94cd0132ce5cfd83f14c099b2a54d3e88",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 230,
+    "balance_before": 1818,
+    "remaining_micro": 1588,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6019,
+    "episode": 5,
+    "position": 19,
+    "request_id": "three_cny/test/5/19/8546cd35c313347f9057c5d4c30c344eb8fd70811f5769d54a88781e21a80d0f",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 155,
+    "balance_before": 1588,
+    "remaining_micro": 1433,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11236,
+    "episode": 5,
+    "position": 20,
+    "request_id": "three_cny/test/5/20/a2baf7e68611110d5ed44e65861669a6a18e51cccb46f311f7859f39dbb5063d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 256,
+    "balance_before": 1433,
+    "remaining_micro": 1177,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4428,
+    "episode": 5,
+    "position": 21,
+    "request_id": "three_cny/test/5/21/49fcf281c0e3a8f8e00be0860dd333d4ddcb10f9821ba8db49ee279e94fcc999",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 37,
+    "balance_before": 1177,
+    "remaining_micro": 1140,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4860,
+    "episode": 5,
+    "position": 22,
+    "request_id": "three_cny/test/5/22/2ce396db04836b585964d6494015ba53a762c1c67e6406cb47a0206e87944270",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 158,
+    "balance_before": 1140,
+    "remaining_micro": 982,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 3212,
+    "episode": 5,
+    "position": 23,
+    "request_id": "three_cny/test/5/23/d2e0c1889f8bc4a0db534ae56038eb7911fd78751517a2bc40bf5b0d675a8603",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 150,
+    "balance_before": 982,
+    "remaining_micro": 832,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 10463,
+    "episode": 5,
+    "position": 24,
+    "request_id": "three_cny/test/5/24/f368f53bbf1d3c03c2fd217ef1bf73c4f3dac35b146a10321967a53e83dc9801",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 163,
+    "balance_before": 832,
+    "remaining_micro": 669,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11260,
+    "episode": 5,
+    "position": 25,
+    "request_id": "three_cny/test/5/25/9cfdaf65efd59e3d1e6fa0839a5dc02e6bcca1eed471a245f75f12e9a7d1679b",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 103,
+    "balance_before": 669,
+    "remaining_micro": 566,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 491,
+    "episode": 5,
+    "position": 26,
+    "request_id": "three_cny/test/5/26/9945ec8b335ce546318504acfff7cb4c5f0b4a558abceb95482d41ba36c450c1",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 159,
+    "balance_before": 566,
+    "remaining_micro": 407,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 10938,
+    "episode": 5,
+    "position": 27,
+    "request_id": "three_cny/test/5/27/ef9e778b1d2b1551ca66062ee14deb01c9033124bb53c7aa03891b35363926a4",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 47,
+    "balance_before": 407,
+    "remaining_micro": 360,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 7784,
+    "episode": 5,
+    "position": 28,
+    "request_id": "three_cny/test/5/28/2019ce29a813040a3f735ec90da05be8c2c0fef0b1312a82cc811dffc1da2432",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 103,
+    "balance_before": 360,
+    "remaining_micro": 257,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 9036,
+    "episode": 5,
+    "position": 29,
+    "request_id": "three_cny/test/5/29/74f57d53eb1eccd87dc15d833af4a5cf3d1cc04fd3b9cd92f01cc3eb2cfe8001",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 69,
+    "balance_before": 257,
+    "remaining_micro": 188,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 7404,
+    "episode": 5,
+    "position": 30,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 11041,
+    "episode": 5,
+    "position": 31,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 10898,
+    "episode": 5,
+    "position": 32,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 6398,
+    "episode": 5,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 2939,
+    "episode": 5,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 4969,
+    "episode": 5,
+    "position": 35,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 4323,
+    "episode": 5,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 9731,
+    "episode": 5,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 8101,
+    "episode": 5,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 10662,
+    "episode": 5,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 296,
+    "episode": 5,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 7963,
+    "episode": 5,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 5116,
+    "episode": 5,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 6587,
+    "episode": 5,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 2320,
+    "episode": 5,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 4286,
+    "episode": 5,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 6153,
+    "episode": 5,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 7547,
+    "episode": 5,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 7081,
+    "episode": 5,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 7333,
+    "episode": 5,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 188,
+    "remaining_micro": 188,
+    "affordable_actions": []
+  },
+  {
+    "id": 11069,
+    "episode": 6,
+    "position": 0,
+    "request_id": "three_cny/test/6/0/da04a6bbbc1b3d448eb6fe2fe73cf7b709e223b3c38ee7366d639ab00b83029c",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 224,
+    "balance_before": 5853,
+    "remaining_micro": 5629,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6707,
+    "episode": 6,
+    "position": 1,
+    "request_id": "three_cny/test/6/1/ad1e9ca1307dfc54726fb2fd204450594045f1c4a88fa229dce9d99a0d57af41",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 251,
+    "balance_before": 5629,
+    "remaining_micro": 5378,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6599,
+    "episode": 6,
+    "position": 2,
+    "request_id": "three_cny/test/6/2/0cab04ae17622744c318fef0955de6414d9ed9e51a38dbd87952cdfffbc38df7",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 176,
+    "balance_before": 5378,
+    "remaining_micro": 5202,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8969,
+    "episode": 6,
+    "position": 3,
+    "request_id": "three_cny/test/6/3/ad31aa0399457dc23bdbc47b2bbaa45eacb902216039314b34941957a37f95ab",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 288,
+    "balance_before": 5202,
+    "remaining_micro": 4914,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10922,
+    "episode": 6,
+    "position": 4,
+    "request_id": "three_cny/test/6/4/291c50e9f7f3e703ab321dff1b82a47e22293a325aabaa44bbaffdcf9b581f83",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 186,
+    "balance_before": 4914,
+    "remaining_micro": 4728,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4040,
+    "episode": 6,
+    "position": 5,
+    "request_id": "three_cny/test/6/5/4b812da6b0b8de9edb3df2d701d18a0d4105e307b0fa2ad4a7927568c945fcee",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 440,
+    "balance_before": 4728,
+    "remaining_micro": 4288,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1655,
+    "episode": 6,
+    "position": 6,
+    "request_id": "three_cny/test/6/6/3669432c81c7171a4042932f9800c0f2ac3b142469da29d3829b97381194cf1a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 445,
+    "balance_before": 4288,
+    "remaining_micro": 3843,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9521,
+    "episode": 6,
+    "position": 7,
+    "request_id": "three_cny/test/6/7/e046b02abd138a0db05090b57bf11115741ae22bcc4903cd13cfacf8b8d2bde0",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 245,
+    "balance_before": 3843,
+    "remaining_micro": 3598,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3058,
+    "episode": 6,
+    "position": 8,
+    "request_id": "three_cny/test/6/8/5193b6339b23269a403b055b6d48b621cf16e90330a591c0de0b6f7530d36b9d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 279,
+    "balance_before": 3598,
+    "remaining_micro": 3319,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 794,
+    "episode": 6,
+    "position": 9,
+    "request_id": "three_cny/test/6/9/1c964efd250a6b4424de09b7ee748ee0f4980a6c90bca3694e4392590cd82e82",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 259,
+    "balance_before": 3319,
+    "remaining_micro": 3060,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8709,
+    "episode": 6,
+    "position": 10,
+    "request_id": "three_cny/test/6/10/136b4504408ff14f060fc1d74c76b71a198b1d188f511a4ab77998d19b35db3d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 208,
+    "balance_before": 3060,
+    "remaining_micro": 2852,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1702,
+    "episode": 6,
+    "position": 11,
+    "request_id": "three_cny/test/6/11/3c8b5b479af836615c65091279c98b3876e43e408addda7f35ffd8cc9b8ae70a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 477,
+    "balance_before": 2852,
+    "remaining_micro": 2375,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7663,
+    "episode": 6,
+    "position": 12,
+    "request_id": "three_cny/test/6/12/2d605663995ddd08063c58e776fd6270b59ae2090eed4318b4d1bd838638a150",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 497,
+    "balance_before": 2375,
+    "remaining_micro": 1878,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8370,
+    "episode": 6,
+    "position": 13,
+    "request_id": "three_cny/test/6/13/fdaa711a16f2a81125e55b7725a510bd64ba21912916fc0bce531f0445b74c31",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 196,
+    "balance_before": 1878,
+    "remaining_micro": 1682,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3590,
+    "episode": 6,
+    "position": 14,
+    "request_id": "three_cny/test/6/14/07d27306a100516b0b0cdc78badf157f5477e83ac969b5bc8bcfd996d9db21c2",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 245,
+    "balance_before": 1682,
+    "remaining_micro": 1437,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 480,
+    "episode": 6,
+    "position": 15,
+    "request_id": "three_cny/test/6/15/abef27b5b96f692e41f2aae63761e7811b5c4e5ca682d4838fbd50d28aec180e",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 196,
+    "balance_before": 1437,
+    "remaining_micro": 1241,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10833,
+    "episode": 6,
+    "position": 16,
+    "request_id": "three_cny/test/6/16/c62622c4fa00f867553b7c509ef1355d8e646fb776c259fe57efd5484323c034",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 182,
+    "balance_before": 1241,
+    "remaining_micro": 1059,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7791,
+    "episode": 6,
+    "position": 17,
+    "request_id": "three_cny/test/6/17/56982340f28fb9b78a39cf99e5b3b3a914a8deed2e05668514c9a8c6820db8b5",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 207,
+    "balance_before": 1059,
+    "remaining_micro": 852,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10684,
+    "episode": 6,
+    "position": 18,
+    "request_id": "three_cny/test/6/18/5fa9d0dde6eb1d8f358b89839360d3af5973c0d7adf77188bd2f5fbca7f1910f",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 170,
+    "balance_before": 852,
+    "remaining_micro": 682,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 6650,
+    "episode": 6,
+    "position": 19,
+    "request_id": "three_cny/test/6/19/dcc33677ff74453a1a76b175d3a550390f9c3fbe122cf50a3c45680c3cb96c43",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 77,
+    "balance_before": 682,
+    "remaining_micro": 605,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 7224,
+    "episode": 6,
+    "position": 20,
+    "request_id": "three_cny/test/6/20/55435d70d6ed3e0e14ab2c704d313e1b55a9ff03c50413a2baecdae6b53763dc",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 75,
+    "balance_before": 605,
+    "remaining_micro": 530,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11043,
+    "episode": 6,
+    "position": 21,
+    "request_id": "three_cny/test/6/21/3e915b6fdbe39c11e17412c87d11c80ef8146ebcd1fe866b563ee7a6ed17688e",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 55,
+    "balance_before": 530,
+    "remaining_micro": 475,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 594,
+    "episode": 6,
+    "position": 22,
+    "request_id": "three_cny/test/6/22/7d48482671d182e625387b0e58dabd159ff7e7d7b2eb76ce714d8f064bf11077",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 103,
+    "balance_before": 475,
+    "remaining_micro": 372,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 3331,
+    "episode": 6,
+    "position": 23,
+    "request_id": "three_cny/test/6/23/e2def1f4840906260cf78ab6891ac9f9d8dd888e9a853501409ed34da7cea8da",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 68,
+    "balance_before": 372,
+    "remaining_micro": 304,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 4778,
+    "episode": 6,
+    "position": 24,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 304,
+    "remaining_micro": 304,
+    "affordable_actions": []
+  },
+  {
+    "id": 2925,
+    "episode": 6,
+    "position": 25,
+    "request_id": "three_cny/test/6/25/d3842df71f953f8b2067469fa2994fe951fe9dd944c2dd14fab728b2dd54ea9e",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 51,
+    "balance_before": 304,
+    "remaining_micro": 253,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 1780,
+    "episode": 6,
+    "position": 26,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 253,
+    "remaining_micro": 253,
+    "affordable_actions": []
+  },
+  {
+    "id": 767,
+    "episode": 6,
+    "position": 27,
+    "request_id": "three_cny/test/6/27/aaa500c177a11ac0b7f1444ec7d1d2c26dbe4e0015273223bdc5a669140d6128",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 41,
+    "balance_before": 253,
+    "remaining_micro": 212,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 289,
+    "episode": 6,
+    "position": 28,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 212,
+    "remaining_micro": 212,
+    "affordable_actions": []
+  },
+  {
+    "id": 3653,
+    "episode": 6,
+    "position": 29,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 212,
+    "remaining_micro": 212,
+    "affordable_actions": []
+  },
+  {
+    "id": 2084,
+    "episode": 6,
+    "position": 30,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 212,
+    "remaining_micro": 212,
+    "affordable_actions": []
+  },
+  {
+    "id": 9071,
+    "episode": 6,
+    "position": 31,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 212,
+    "remaining_micro": 212,
+    "affordable_actions": []
+  },
+  {
+    "id": 5393,
+    "episode": 6,
+    "position": 32,
+    "request_id": "three_cny/test/6/32/f8c21bca3072b3f4f7176b3d9c3d617c1a7c127a80625e37700a09f970a189ba",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 42,
+    "balance_before": 212,
+    "remaining_micro": 170,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 11128,
+    "episode": 6,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 10611,
+    "episode": 6,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 4922,
+    "episode": 6,
+    "position": 35,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 12190,
+    "episode": 6,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 11217,
+    "episode": 6,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 8911,
+    "episode": 6,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 6898,
+    "episode": 6,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 7679,
+    "episode": 6,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 7244,
+    "episode": 6,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 10046,
+    "episode": 6,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 1732,
+    "episode": 6,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 4936,
+    "episode": 6,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 8772,
+    "episode": 6,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 4957,
+    "episode": 6,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 1835,
+    "episode": 6,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 2707,
+    "episode": 6,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 1756,
+    "episode": 6,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 170,
+    "remaining_micro": 170,
+    "affordable_actions": []
+  },
+  {
+    "id": 10763,
+    "episode": 7,
+    "position": 0,
+    "request_id": "three_cny/test/7/0/4b3c1f5bf937d47fa0cf3e091b47d15a0643ddbf03cce2cd8d33259fe6c88abb",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 254,
+    "balance_before": 5853,
+    "remaining_micro": 5599,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3591,
+    "episode": 7,
+    "position": 1,
+    "request_id": "three_cny/test/7/1/a59cf4cfd0b4353b2361b723b38f6de1e0b6d6f4851a96cf5c16233049b8fae4",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 376,
+    "balance_before": 5599,
+    "remaining_micro": 5223,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10700,
+    "episode": 7,
+    "position": 2,
+    "request_id": "three_cny/test/7/2/bd28761d313d0d1a8faa004324ea3057015284bf94ab5b23accedf6278bb1c28",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 250,
+    "balance_before": 5223,
+    "remaining_micro": 4973,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5601,
+    "episode": 7,
+    "position": 3,
+    "request_id": "three_cny/test/7/3/703780220ceeffee69df440380d1a43bbe9a9e34223d20f8c87c5f26f4c09e90",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 116,
+    "balance_before": 4973,
+    "remaining_micro": 4857,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6292,
+    "episode": 7,
+    "position": 4,
+    "request_id": "three_cny/test/7/4/622de95d7a7a733e36c8bb7941108d6148f3e86caf776bd93cb5e8d4dab79977",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 169,
+    "balance_before": 4857,
+    "remaining_micro": 4688,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8802,
+    "episode": 7,
+    "position": 5,
+    "request_id": "three_cny/test/7/5/4dcd40dfd59d797741ef3a6d053adf5e5b49084a9cdc141317991025ef6c93dd",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 169,
+    "balance_before": 4688,
+    "remaining_micro": 4519,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2279,
+    "episode": 7,
+    "position": 6,
+    "request_id": "three_cny/test/7/6/df06a0d2bac49897aa3cd00c550ea16cded6c1e60759eeef1027c67137a30ff9",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 110,
+    "balance_before": 4519,
+    "remaining_micro": 4409,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7282,
+    "episode": 7,
+    "position": 7,
+    "request_id": "three_cny/test/7/7/86496cc16dd25e67e4c5861cc37dbe37056ebc5db79be2a376be76bb0589d00e",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 93,
+    "balance_before": 4409,
+    "remaining_micro": 4316,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11389,
+    "episode": 7,
+    "position": 8,
+    "request_id": "three_cny/test/7/8/96a7b40e3140873b3fa4ca6c3e7b845f8b5d5d824b7edae30e561dd3ce88a770",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 876,
+    "balance_before": 4316,
+    "remaining_micro": 3440,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3282,
+    "episode": 7,
+    "position": 9,
+    "request_id": "three_cny/test/7/9/e6009d110e449e24bd08e569a57f30864b0dc43713b7b0971c3e057cf27adc3c",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 206,
+    "balance_before": 3440,
+    "remaining_micro": 3234,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10590,
+    "episode": 7,
+    "position": 10,
+    "request_id": "three_cny/test/7/10/d9b47b042d8fb3b2552f8debf46840a87e8f82a6625810bed35bca72f863321c",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 205,
+    "balance_before": 3234,
+    "remaining_micro": 3029,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2880,
+    "episode": 7,
+    "position": 11,
+    "request_id": "three_cny/test/7/11/cfec9d361eca6317ce4159c36bb6cecf72189e58869adb4317c9dba88640fa30",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 162,
+    "balance_before": 3029,
+    "remaining_micro": 2867,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1996,
+    "episode": 7,
+    "position": 12,
+    "request_id": "three_cny/test/7/12/6cb219e5e7806c83286bafe04db18818959aa3e7a914d2a7fde1f26be6abe88f",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 87,
+    "balance_before": 2867,
+    "remaining_micro": 2780,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10909,
+    "episode": 7,
+    "position": 13,
+    "request_id": "three_cny/test/7/13/478c69ee4b058a1c54382a8237e39edd996121522c4c6314514f0e14b37b4f70",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 384,
+    "balance_before": 2780,
+    "remaining_micro": 2396,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2367,
+    "episode": 7,
+    "position": 14,
+    "request_id": "three_cny/test/7/14/2b8eeafe92a619308cae85e0d7eab07ff88559b0f16289b5d86459c0df30d907",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 167,
+    "balance_before": 2396,
+    "remaining_micro": 2229,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8469,
+    "episode": 7,
+    "position": 15,
+    "request_id": "three_cny/test/7/15/d7564bc8925c603061660bba2f57de65999ae3f77eaa0c5fec9eafe0d699a57b",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 68,
+    "balance_before": 2229,
+    "remaining_micro": 2161,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 749,
+    "episode": 7,
+    "position": 16,
+    "request_id": "three_cny/test/7/16/b4839b00719a06bdef0af67b252b2a4fd0db238bd63030a57fc3aee76d8a3e31",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 221,
+    "balance_before": 2161,
+    "remaining_micro": 1940,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7341,
+    "episode": 7,
+    "position": 17,
+    "request_id": "three_cny/test/7/17/8a207abc6917564002b68ab264f5495dd50960f2d098a58d25ec09a7ac8053e0",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 269,
+    "balance_before": 1940,
+    "remaining_micro": 1671,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4579,
+    "episode": 7,
+    "position": 18,
+    "request_id": "three_cny/test/7/18/e6eb23d221d417ab2b423499e20543260c660bc1239655cbebdac6b24edad02f",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 57,
+    "balance_before": 1671,
+    "remaining_micro": 1614,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10509,
+    "episode": 7,
+    "position": 19,
+    "request_id": "three_cny/test/7/19/5e63e50e02ec2c43c62c21e41df522fc50de24f883f5d767748bd3ec3870b38d",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 47,
+    "balance_before": 1614,
+    "remaining_micro": 1567,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3234,
+    "episode": 7,
+    "position": 20,
+    "request_id": "three_cny/test/7/20/73716152fcc29a81a7ddaf88da6bc79d4dfe50a92b7d9ca615f82f2b13d91882",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 124,
+    "balance_before": 1567,
+    "remaining_micro": 1443,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7531,
+    "episode": 7,
+    "position": 21,
+    "request_id": "three_cny/test/7/21/724fd9f663495186244b3bf3aa400a321da622d66e429533273b9a5af93a713a",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 156,
+    "balance_before": 1443,
+    "remaining_micro": 1287,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 2198,
+    "episode": 7,
+    "position": 22,
+    "request_id": "three_cny/test/7/22/0d878498a02a7e9b02259a7064374c815428e83aea390dc6fc603b21a9b0c28e",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 140,
+    "balance_before": 1287,
+    "remaining_micro": 1147,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 9925,
+    "episode": 7,
+    "position": 23,
+    "request_id": "three_cny/test/7/23/aa26fab8a9c0dc1c11f230f6c8205cab47cc10a4b3a23479622a78c3a3ce40f8",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 246,
+    "balance_before": 1147,
+    "remaining_micro": 901,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2228,
+    "episode": 7,
+    "position": 24,
+    "request_id": "three_cny/test/7/24/3e0044167a570e696fb041864232253bced984ddc0d2f559f90662c04c862c78",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 194,
+    "balance_before": 901,
+    "remaining_micro": 707,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 131,
+    "episode": 7,
+    "position": 25,
+    "request_id": "three_cny/test/7/25/6bc63fb174ccd6c0b3e59090d1d182f1761acae18de831668aab4d7388ac1212",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 77,
+    "balance_before": 707,
+    "remaining_micro": 630,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 9444,
+    "episode": 7,
+    "position": 26,
+    "request_id": "three_cny/test/7/26/8dd9147ef020f9e9560828d5e9bf31e6967d258f6ce58a2e897b19fda2fd6d0b",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 161,
+    "balance_before": 630,
+    "remaining_micro": 469,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 10062,
+    "episode": 7,
+    "position": 27,
+    "request_id": "three_cny/test/7/27/e674a2668792f1b9b22d6ba8ee4fcd43303f610d1ad16a098509e91ae273535e",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 114,
+    "balance_before": 469,
+    "remaining_micro": 355,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11599,
+    "episode": 7,
+    "position": 28,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 355,
+    "remaining_micro": 355,
+    "affordable_actions": []
+  },
+  {
+    "id": 5039,
+    "episode": 7,
+    "position": 29,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 355,
+    "remaining_micro": 355,
+    "affordable_actions": []
+  },
+  {
+    "id": 534,
+    "episode": 7,
+    "position": 30,
+    "request_id": "three_cny/test/7/30/0876166b47265bdf75df1e5e043776e613920dfaa8f4079f9d73e8463cc80fd5",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 73,
+    "balance_before": 355,
+    "remaining_micro": 282,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 3332,
+    "episode": 7,
+    "position": 31,
+    "request_id": "three_cny/test/7/31/1607fbc33c62e7a1f81238941a0f2dd132a5443fc572edf76c7baf6fd0e72a8f",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 46,
+    "balance_before": 282,
+    "remaining_micro": 236,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 10572,
+    "episode": 7,
+    "position": 32,
+    "request_id": "three_cny/test/7/32/00898910434a2603be9272dc70fe93865fb8740ba0677b4f2e0402301e5b6369",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 47,
+    "balance_before": 236,
+    "remaining_micro": 189,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 5877,
+    "episode": 7,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 189,
+    "remaining_micro": 189,
+    "affordable_actions": []
+  },
+  {
+    "id": 363,
+    "episode": 7,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 189,
+    "remaining_micro": 189,
+    "affordable_actions": []
+  },
+  {
+    "id": 8887,
+    "episode": 7,
+    "position": 35,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 189,
+    "remaining_micro": 189,
+    "affordable_actions": []
+  },
+  {
+    "id": 11303,
+    "episode": 7,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 189,
+    "remaining_micro": 189,
+    "affordable_actions": []
+  },
+  {
+    "id": 8622,
+    "episode": 7,
+    "position": 37,
+    "request_id": "three_cny/test/7/37/6bafb7d39d7851838ab6ac777689ddf570aead4b0e37e621318ea2b3928ff0f4",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 59,
+    "balance_before": 189,
+    "remaining_micro": 130,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 11840,
+    "episode": 7,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 10564,
+    "episode": 7,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 4939,
+    "episode": 7,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 11895,
+    "episode": 7,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 6645,
+    "episode": 7,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 1914,
+    "episode": 7,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 1293,
+    "episode": 7,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 2686,
+    "episode": 7,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 8315,
+    "episode": 7,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 7214,
+    "episode": 7,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 7717,
+    "episode": 7,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 1579,
+    "episode": 7,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 130,
+    "remaining_micro": 130,
+    "affordable_actions": []
+  },
+  {
+    "id": 3169,
+    "episode": 8,
+    "position": 0,
+    "request_id": "three_cny/test/8/0/29b3d58a17c989e24c8dc9064f46edcdbe2f303422c0d3d5c6442dfcbc06469f",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 226,
+    "balance_before": 5853,
+    "remaining_micro": 5627,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2602,
+    "episode": 8,
+    "position": 1,
+    "request_id": "three_cny/test/8/1/c38d28fd7f664d8e0fd6b6c99b7f909d2e84c74c0129da5fe2d58b6ad42339db",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 174,
+    "balance_before": 5627,
+    "remaining_micro": 5453,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 12205,
+    "episode": 8,
+    "position": 2,
+    "request_id": "three_cny/test/8/2/9b9108218ea7f36abec5f11aca21125c527218c1428b2bb5cd2462801575cf6d",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 468,
+    "balance_before": 5453,
+    "remaining_micro": 4985,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4390,
+    "episode": 8,
+    "position": 3,
+    "request_id": "three_cny/test/8/3/117352a272adab3368aea32ca8f27bee7f3a792a8da4a652d2b447df423b2f2b",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 352,
+    "balance_before": 4985,
+    "remaining_micro": 4633,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5136,
+    "episode": 8,
+    "position": 4,
+    "request_id": "three_cny/test/8/4/0feaa3b9ab09e18f7cf1107db772bb55178d7b1133fbd25b7755d4eb4a42a312",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 115,
+    "balance_before": 4633,
+    "remaining_micro": 4518,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 8698,
+    "episode": 8,
+    "position": 5,
+    "request_id": "three_cny/test/8/5/a599422ae2c978a284ef85534c4ce3ceed01943a0723af39fe9cd6c1847d11f3",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 145,
+    "balance_before": 4518,
+    "remaining_micro": 4373,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10143,
+    "episode": 8,
+    "position": 6,
+    "request_id": "three_cny/test/8/6/4673e34650200e05ba886e3b38f9f2fd56a0fb304b2ac55a1372857919dfd2f3",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 245,
+    "balance_before": 4373,
+    "remaining_micro": 4128,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2073,
+    "episode": 8,
+    "position": 7,
+    "request_id": "three_cny/test/8/7/d89a49f00268b72d8ebf594b7430295d2b36867f9cdc8470a9f44abd9068ec51",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 246,
+    "balance_before": 4128,
+    "remaining_micro": 3882,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5790,
+    "episode": 8,
+    "position": 8,
+    "request_id": "three_cny/test/8/8/53bb9f25730d633d301287785de35f555a5d2818ff3c9b039a6c2f766abde443",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 81,
+    "balance_before": 3882,
+    "remaining_micro": 3801,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7253,
+    "episode": 8,
+    "position": 9,
+    "request_id": "three_cny/test/8/9/ac7e2abe5bac7fd3a318009b83ab9b6e9aaca64286d3ec07b5dbf918019add26",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 314,
+    "balance_before": 3801,
+    "remaining_micro": 3487,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7378,
+    "episode": 8,
+    "position": 10,
+    "request_id": "three_cny/test/8/10/ec442b3ff5928ca7db1eca1e54d8ffe6e60b87a5cd58d7916e69c8bf905324eb",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 276,
+    "balance_before": 3487,
+    "remaining_micro": 3211,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2057,
+    "episode": 8,
+    "position": 11,
+    "request_id": "three_cny/test/8/11/0a57f261cfaa1d3564a4abc91ea6512bd314809456d8d27ce91ce747cdeb2824",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 224,
+    "balance_before": 3211,
+    "remaining_micro": 2987,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 307,
+    "episode": 8,
+    "position": 12,
+    "request_id": "three_cny/test/8/12/c629f29829a916865d6dfa24743075102f38b4a7fa913b6722fbe7bbf21d2d2a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 275,
+    "balance_before": 2987,
+    "remaining_micro": 2712,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 102,
+    "episode": 8,
+    "position": 13,
+    "request_id": "three_cny/test/8/13/b2ae9f86e74af89eebcb21654d517c80b88850c92037b4b83f9d20d6b4c5e685",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 445,
+    "balance_before": 2712,
+    "remaining_micro": 2267,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10524,
+    "episode": 8,
+    "position": 14,
+    "request_id": "three_cny/test/8/14/0c8f7ce31f38647e5370108329d60a4a4b353b7d0f31ac066ab479a122f0079d",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 94,
+    "balance_before": 2267,
+    "remaining_micro": 2173,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 79,
+    "episode": 8,
+    "position": 15,
+    "request_id": "three_cny/test/8/15/1d6b0ae171a025078260202ae0ecb0ed436971c3aa1f95d2b44f6b71fb4d8428",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 200,
+    "balance_before": 2173,
+    "remaining_micro": 1973,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 12138,
+    "episode": 8,
+    "position": 16,
+    "request_id": "three_cny/test/8/16/3c193fccfee71d2476a7a5ebf9fae8fe23d04fec525aa41c86f063ad60329149",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 493,
+    "balance_before": 1973,
+    "remaining_micro": 1480,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5155,
+    "episode": 8,
+    "position": 17,
+    "request_id": "three_cny/test/8/17/bd034915d277363c4d7da0f1f64fb2eb5f0cc6133db6e255f361bf38809e4fca",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 84,
+    "balance_before": 1480,
+    "remaining_micro": 1396,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5584,
+    "episode": 8,
+    "position": 18,
+    "request_id": "three_cny/test/8/18/c9fb149a2d8fdac32e4df5aeeb63696aab4d176e1da7d11ad2e684187cd987de",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 81,
+    "balance_before": 1396,
+    "remaining_micro": 1315,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2817,
+    "episode": 8,
+    "position": 19,
+    "request_id": "three_cny/test/8/19/e1956d7dbab51b951128f138986f8b9631a4f8bea67aea63cb7aafd7951f8891",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 113,
+    "balance_before": 1315,
+    "remaining_micro": 1202,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3742,
+    "episode": 8,
+    "position": 20,
+    "request_id": "three_cny/test/8/20/81a97419f53f6bf10bd1c394d3912763d1f153922e75c8464131d0e11413cfe7",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 239,
+    "balance_before": 1202,
+    "remaining_micro": 963,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4487,
+    "episode": 8,
+    "position": 21,
+    "request_id": "three_cny/test/8/21/18a751300b402ccfcb7c70f8406d47ef09f5f873601a6719ebe1457c5e9b2809",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 225,
+    "balance_before": 963,
+    "remaining_micro": 738,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 5810,
+    "episode": 8,
+    "position": 22,
+    "request_id": "three_cny/test/8/22/135f43c1acb1f5844a4d89d534f75cab9e0b10b7192b643aeb7729aeb3e8a3fe",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 101,
+    "balance_before": 738,
+    "remaining_micro": 637,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7050,
+    "episode": 8,
+    "position": 23,
+    "request_id": "three_cny/test/8/23/b80cb104d8cf6ec5421ed0b2985799c0e1d345aba746c31d586c35989dbc9214",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 67,
+    "balance_before": 637,
+    "remaining_micro": 570,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 12018,
+    "episode": 8,
+    "position": 24,
+    "request_id": "three_cny/test/8/24/364ca8a436c4ff676949d4ad7f0888bbd13dda682f1c9a6729c8754a714d96e8",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 247,
+    "balance_before": 570,
+    "remaining_micro": 323,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 11889,
+    "episode": 8,
+    "position": 25,
+    "request_id": "three_cny/test/8/25/4e1d8c6cc50ef9a5e6a477a548ff929def6c7d6e00cbc5023144d4d7ea2eb1c9",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 57,
+    "balance_before": 323,
+    "remaining_micro": 266,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 9661,
+    "episode": 8,
+    "position": 26,
+    "request_id": "three_cny/test/8/26/727d6831abb973c9cdf8f3ef88e72efe8451c4dab1a4f5e91ca2f119888cc8bd",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 61,
+    "balance_before": 266,
+    "remaining_micro": 205,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 11642,
+    "episode": 8,
+    "position": 27,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 7190,
+    "episode": 8,
+    "position": 28,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 77,
+    "episode": 8,
+    "position": 29,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 2748,
+    "episode": 8,
+    "position": 30,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 3808,
+    "episode": 8,
+    "position": 31,
+    "request_id": "three_cny/test/8/31/c3a135edfd7c587a5c137d224fb6503c0fa8b665409399840bed04ede51b6be0",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 52,
+    "balance_before": 205,
+    "remaining_micro": 153,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 10624,
+    "episode": 8,
+    "position": 32,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 4741,
+    "episode": 8,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 10324,
+    "episode": 8,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 2479,
+    "episode": 8,
+    "position": 35,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 11667,
+    "episode": 8,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 12225,
+    "episode": 8,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 6676,
+    "episode": 8,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 716,
+    "episode": 8,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 2827,
+    "episode": 8,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 10879,
+    "episode": 8,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 10500,
+    "episode": 8,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 10360,
+    "episode": 8,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 9241,
+    "episode": 8,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 10862,
+    "episode": 8,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 7185,
+    "episode": 8,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 11727,
+    "episode": 8,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 10904,
+    "episode": 8,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 9420,
+    "episode": 8,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 153,
+    "remaining_micro": 153,
+    "affordable_actions": []
+  },
+  {
+    "id": 11549,
+    "episode": 9,
+    "position": 0,
+    "request_id": "three_cny/test/9/0/54d0f89495e23df03eb5657316ac501f0cfac2a29bb2d332128507bc1f2140cb",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 218,
+    "balance_before": 5853,
+    "remaining_micro": 5635,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 1169,
+    "episode": 9,
+    "position": 1,
+    "request_id": "three_cny/test/9/1/1798541b364216125e659d599912258e2776a7be3d94b443c19c3295b6d60f8a",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 481,
+    "balance_before": 5635,
+    "remaining_micro": 5154,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2190,
+    "episode": 9,
+    "position": 2,
+    "request_id": "three_cny/test/9/2/2e0437466eb3bf62928914f84773d1aaf03833e6e1009268ba8d04307546585e",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 110,
+    "balance_before": 5154,
+    "remaining_micro": 5044,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4202,
+    "episode": 9,
+    "position": 3,
+    "request_id": "three_cny/test/9/3/3a8dd474d04a37a6480f07edb81a01eb3a89b92836f7e7d755169824d90f06dc",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 129,
+    "balance_before": 5044,
+    "remaining_micro": 4915,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 11851,
+    "episode": 9,
+    "position": 4,
+    "request_id": "three_cny/test/9/4/2f88c8f13c93e5b7f0f0aab29a1ab0a9a46608f13b731827dc9287e53268891c",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 318,
+    "balance_before": 4915,
+    "remaining_micro": 4597,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3347,
+    "episode": 9,
+    "position": 5,
+    "request_id": "three_cny/test/9/5/b63a2a6e90234f4a81f9d7de7a9a0a39bfb05266e01ab1af263ce061795ddae9",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 352,
+    "balance_before": 4597,
+    "remaining_micro": 4245,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10480,
+    "episode": 9,
+    "position": 6,
+    "request_id": "three_cny/test/9/6/a3c611c219c362f5090d94b38e654eecb51f8b6b170c7d8743ce6e9d83fd3a33",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 441,
+    "balance_before": 4245,
+    "remaining_micro": 3804,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10206,
+    "episode": 9,
+    "position": 7,
+    "request_id": "three_cny/test/9/7/9684529a126fa195acf505add782000f569172a8a63ade68660c8cc8bf659e58",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 328,
+    "balance_before": 3804,
+    "remaining_micro": 3476,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9585,
+    "episode": 9,
+    "position": 8,
+    "request_id": "three_cny/test/9/8/981477340ac7149eac2e78de1202dedca2592dc024602c29fb04a87c5985c10f",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 100,
+    "balance_before": 3476,
+    "remaining_micro": 3376,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 184,
+    "episode": 9,
+    "position": 9,
+    "request_id": "three_cny/test/9/9/62673094185294c0061bd016da4ee2948d3f980698cebfe5aa88d7fe0967bea2",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 269,
+    "balance_before": 3376,
+    "remaining_micro": 3107,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6518,
+    "episode": 9,
+    "position": 10,
+    "request_id": "three_cny/test/9/10/625dd44f31780d0bea62397004734b5e3a436f9eee1beffbbbfbf0e843872ea8",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 128,
+    "balance_before": 3107,
+    "remaining_micro": 2979,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 3632,
+    "episode": 9,
+    "position": 11,
+    "request_id": "three_cny/test/9/11/34979dcabff7253bf282f49ab0f9d095ba47c2c417a91a852559f7fe6a442e40",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 195,
+    "balance_before": 2979,
+    "remaining_micro": 2784,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 752,
+    "episode": 9,
+    "position": 12,
+    "request_id": "three_cny/test/9/12/f2dfc0c978c166c4cda873115e52e0af2260381e18bddb3d0c4fdc7b67b43a96",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 189,
+    "balance_before": 2784,
+    "remaining_micro": 2595,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 4774,
+    "episode": 9,
+    "position": 13,
+    "request_id": "three_cny/test/9/13/8cb259a7af3d57cb6c3190d005b24b9f622483e9a37cb0af576455543dc1120a",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 313,
+    "balance_before": 2595,
+    "remaining_micro": 2282,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 125,
+    "episode": 9,
+    "position": 14,
+    "request_id": "three_cny/test/9/14/c6682d60bb2bf4e1a351238a1e955778dfe2735c7c23ca6e444ddcb509674129",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 0,
+    "cost_micro": 352,
+    "balance_before": 2282,
+    "remaining_micro": 1930,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 9099,
+    "episode": 9,
+    "position": 15,
+    "request_id": "three_cny/test/9/15/03e259bdbc32144b96ae169750453ec45577262bf91f089fa99fd2ac18919103",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 69,
+    "balance_before": 1930,
+    "remaining_micro": 1861,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2318,
+    "episode": 9,
+    "position": 16,
+    "request_id": "three_cny/test/9/16/971c31cc87b979f66fbcad6b46ee794fdb1c3b14d6eee68f374ff10094a2f32f",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 135,
+    "balance_before": 1861,
+    "remaining_micro": 1726,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 2114,
+    "episode": 9,
+    "position": 17,
+    "request_id": "three_cny/test/9/17/e4ef36e824281982766460281d6a29a505976d0d97717565a5d811c20c50a016",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 118,
+    "balance_before": 1726,
+    "remaining_micro": 1608,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6382,
+    "episode": 9,
+    "position": 18,
+    "request_id": "three_cny/test/9/18/1ab9a01b40f551a7937c207c67e0ebfc5947c76aaa7f913f7a11a8d9e481d315",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 187,
+    "balance_before": 1608,
+    "remaining_micro": 1421,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6432,
+    "episode": 9,
+    "position": 19,
+    "request_id": "three_cny/test/9/19/69e643ae6db2136a6072b864abed85623fecd2cc61a1e7e701911ea77a308c3b",
+    "action": 2,
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "reward": 1,
+    "cost_micro": 280,
+    "balance_before": 1421,
+    "remaining_micro": 1141,
+    "affordable_actions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 10880,
+    "episode": 9,
+    "position": 20,
+    "request_id": "three_cny/test/9/20/67daceb02de6b454c37ef2dad942ad829b0487c85886bbe977730a15329adc58",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 184,
+    "balance_before": 1141,
+    "remaining_micro": 957,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 2745,
+    "episode": 9,
+    "position": 21,
+    "request_id": "three_cny/test/9/21/1a407b5b82cb55f6471b7251d8ab8139c84bdc64242ee1db8f213f0b145783c0",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 172,
+    "balance_before": 957,
+    "remaining_micro": 785,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11522,
+    "episode": 9,
+    "position": 22,
+    "request_id": "three_cny/test/9/22/5dd9dc93d752f90f80631438fa18d6c10e14f191d6d975406e9ba6ccd35f022a",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 192,
+    "balance_before": 785,
+    "remaining_micro": 593,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 3647,
+    "episode": 9,
+    "position": 23,
+    "request_id": "three_cny/test/9/23/96e9d2354688595cfbeeb4a567d0173567f4eefc13360f9bcdaf5f0d268fad62",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 0,
+    "cost_micro": 111,
+    "balance_before": 593,
+    "remaining_micro": 482,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 11431,
+    "episode": 9,
+    "position": 24,
+    "request_id": "three_cny/test/9/24/1d578aad60a4ccb206a121b2206e573d6f8dc092a5db33badd33e2d2f83615d6",
+    "action": 1,
+    "model": "Qwen/Qwen2.5-14B-Instruct",
+    "reward": 1,
+    "cost_micro": 139,
+    "balance_before": 482,
+    "remaining_micro": 343,
+    "affordable_actions": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 10159,
+    "episode": 9,
+    "position": 25,
+    "request_id": "three_cny/test/9/25/b269d721e49f2c71a919b0b6d1e26903ab579bc1b938e1950a09010679c331f6",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 50,
+    "balance_before": 343,
+    "remaining_micro": 293,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 6245,
+    "episode": 9,
+    "position": 26,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 293,
+    "remaining_micro": 293,
+    "affordable_actions": []
+  },
+  {
+    "id": 9572,
+    "episode": 9,
+    "position": 27,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 293,
+    "remaining_micro": 293,
+    "affordable_actions": []
+  },
+  {
+    "id": 11199,
+    "episode": 9,
+    "position": 28,
+    "request_id": "three_cny/test/9/28/49bd70eb4e8d4d86e16fc47a3646afea3fb4d496ace3bc172e79be34ba8eee5b",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 44,
+    "balance_before": 293,
+    "remaining_micro": 249,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 4967,
+    "episode": 9,
+    "position": 29,
+    "request_id": "three_cny/test/9/29/130fc1fde8399c3742458e8f809dde4643b2f61be1fcee2125af59854bf502a4",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 0,
+    "cost_micro": 44,
+    "balance_before": 249,
+    "remaining_micro": 205,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 1616,
+    "episode": 9,
+    "position": 30,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 7483,
+    "episode": 9,
+    "position": 31,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 7915,
+    "episode": 9,
+    "position": 32,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 9257,
+    "episode": 9,
+    "position": 33,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 4094,
+    "episode": 9,
+    "position": 34,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 205,
+    "remaining_micro": 205,
+    "affordable_actions": []
+  },
+  {
+    "id": 12125,
+    "episode": 9,
+    "position": 35,
+    "request_id": "three_cny/test/9/35/97302e5310031db18abee4bb95a7c80fb4259588c11c57919f6260351e9e6cd0",
+    "action": 0,
+    "model": "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "reward": 1,
+    "cost_micro": 42,
+    "balance_before": 205,
+    "remaining_micro": 163,
+    "affordable_actions": [
+      0
+    ]
+  },
+  {
+    "id": 2753,
+    "episode": 9,
+    "position": 36,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 1762,
+    "episode": 9,
+    "position": 37,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 98,
+    "episode": 9,
+    "position": 38,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 3857,
+    "episode": 9,
+    "position": 39,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 12237,
+    "episode": 9,
+    "position": 40,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 2609,
+    "episode": 9,
+    "position": 41,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 6008,
+    "episode": 9,
+    "position": 42,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 733,
+    "episode": 9,
+    "position": 43,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 6779,
+    "episode": 9,
+    "position": 44,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 12036,
+    "episode": 9,
+    "position": 45,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 670,
+    "episode": 9,
+    "position": 46,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 5427,
+    "episode": 9,
+    "position": 47,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 10113,
+    "episode": 9,
+    "position": 48,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  },
+  {
+    "id": 6201,
+    "episode": 9,
+    "position": 49,
+    "request_id": null,
+    "action": 3,
+    "model": null,
+    "reward": 0,
+    "cost_micro": 0,
+    "balance_before": 163,
+    "remaining_micro": 163,
+    "affordable_actions": []
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "budget_per_episode_micro": 5853,
+  "episode_length": 50,
+  "models": [
+    "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "Qwen/Qwen2.5-14B-Instruct",
+    "Qwen/Qwen2.5-32B-Instruct"
+  ],
+  "output_token_reservations": [
+    48,
+    48,
+    48
+  ],
+  "policy_sha256": {
+    "artifacts/policies/feedback_dqn/config.json": "d5187758922f959b600f7f9a99e05fb9290a27d6c509e8c0b443a7656085d2be",
+    "artifacts/policies/feedback_dqn/seed0.pt": "c07c0e023353dff9d3fae8de47cc024573c3932fddc0626e4613800c2c90b12d",
+    "artifacts/policies/feedback_dqn/seed0_history.json": "9a408e9ae5769a8d2b94aedcea7b28319fbceac625c9008f5b924c2884ea04bd",
+    "artifacts/policies/feedback_dqn/seed0_loss.json": "9a3c3f6c041862e19f5a3a244f49a77aa9ce2f05941db5c0cc79354e0f891462",
+    "artifacts/policies/feedback_dqn/seed1.pt": "eb30499610d39b078711643feabdaa578eb41a75bb2c7c8885367cc3cc04fa32",
+    "artifacts/policies/feedback_dqn/seed1_history.json": "30778c562425b001eecaf6fd4549224e1338185f93349ba057a1d3210ac36d63",
+    "artifacts/policies/feedback_dqn/seed1_loss.json": "4a2370003d75e52cf4b0f653478bfc45e32ec47def625e4391d9bcbfdbca53b8",
+    "artifacts/policies/feedback_dqn/seed2.pt": "76fed70ab173446db7582210104c26c93a771294223178065d5b1bf41b6ef08f",
+    "artifacts/policies/feedback_dqn/seed2_history.json": "976e3ee4db9bd972aad397c100b691b839d72af09fc08f84b8bb50338448bb18",
+    "artifacts/policies/feedback_dqn/seed2_loss.json": "3c1c82a05ad1d734cb43983f6f90407750a6e3fb2d67cbde5253c3fb88de3e6c",
+    "artifacts/policies/feedback_dqn/selected.json": "4b75daede8f72a13653d5d2b34d5d57a2e7fdce66ff7d0478416111cad991cc9",
+    "artifacts/policies/feedback_dqn/timing.json": "ba48fab5d01e95eb9856e559e9fcab47fd962a314ce2fc8edb13f2ea57d60f25",
+    "artifacts/policies/linucb/bandit_training.json": "13f11220d3bf185f5a889a788e1e18c4a2d00d565d6cc4935cd4ba80a46fa178",
+    "artifacts/policies/linucb/bandit_weights.json": "424339323424ab3b251e2003c0238ae451021c4dcc41db248ae46a147c66b53b",
+    "artifacts/policies/text_dqn/config.json": "aace64d68de28893ee5bf9e9315f2a551cd6e5d1692a3d2ab9d7a27b57e89808",
+    "artifacts/policies/text_dqn/predictor.joblib": "52a05e8c539f9f466fb33d21c3ec4653278b99f961c2d0159e6382adfcf615c7",
+    "artifacts/policies/text_dqn/seed0.pt": "42c0858da9383d45f2e3046642eb2e5f640ab499c885aca7ebd83c0dd300c60f",
+    "artifacts/policies/text_dqn/seed0_history.json": "3a06946ffcb6db9fe7fa302662b3a55ff24819eeb8368524979d6ae1fecbf63e",
+    "artifacts/policies/text_dqn/seed0_loss.json": "f382720aaacc9d5334be08fedccef14d5e166745ec1fab6a9663a1898a97f81b",
+    "artifacts/policies/text_dqn/seed1.pt": "d8925d4c5a34282747005a414110eb66e4f4d631a46d8fcfb5874e4f8d42556f",
+    "artifacts/policies/text_dqn/seed1_history.json": "c23f48a0748aac142c91a4ae6d1cf0f58713d72b91b259f67d24581374c4d9d4",
+    "artifacts/policies/text_dqn/seed1_loss.json": "698a368cf017c78c3bc6b6c213e55060f0d1bf2b3f147d671806bee2fc36bc8f",
+    "artifacts/policies/text_dqn/seed2.pt": "f061a0ff92b38cde793b2fd249776e31ed31cb2b68e2d5489814f2d30ec1ccf8",
+    "artifacts/policies/text_dqn/seed2_history.json": "1ebaea5fadadd65701488a524feda98514ccc7ad25865b079bd0d64c40a4dc25",
+    "artifacts/policies/text_dqn/seed2_loss.json": "cce6ed23c8ff28de4fd5aa5f7c4cf819472583710b3cdc7e6e15ade8b3a9f83c",
+    "artifacts/policies/text_dqn/selected.json": "6387e250c24478734346d9c7c3f36abcbfb0310c1fa11bccb47220ca7418e571",
+    "artifacts/policies/text_dqn/timing.json": "966cc17dd534e6da8e2474936e166dd88c14ac72983f719618ad05d037bf29d4"
+  },
+  "reference_micro": 117.06,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "static_mixture_weights": [
+    0.75,
+    0.25,
+    0.0
+  ],
+  "train_means": [
+    0.42583333333333334,
+    0.52,
+    0.5775
+  ]
+}

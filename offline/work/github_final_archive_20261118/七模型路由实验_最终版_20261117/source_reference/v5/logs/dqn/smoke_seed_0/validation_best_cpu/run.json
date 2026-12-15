@@ -1,0 +1,12 @@
+{
+  "method": "dqn",
+  "training_seed": 0,
+  "policy_seed": null,
+  "config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+  "protocol_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+  "manifest_sha256": "7a2feb98e67e5591b728707d9f64464a143eac89e4664707d5b677337f228f3b",
+  "checkpoint_sha256": "f3d3acaa39d6480ce5b40fe9dbe6b0b938315c92b60a0d83af03840020ced001",
+  "split": "val",
+  "episode_count": 20,
+  "episode_seed_rule": "(policy_seed if supplied else 0) * 1000003 + episode_index"
+}

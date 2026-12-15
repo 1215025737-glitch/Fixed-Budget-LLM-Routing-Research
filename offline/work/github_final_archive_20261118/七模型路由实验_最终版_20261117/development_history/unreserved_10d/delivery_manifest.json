@@ -1,0 +1,30 @@
+{
+  "scope": "development_validation",
+  "files": {
+    "三种子开发验证报告.md": "81caf75689fcdbe1d65061b0bee8f50843066e07d91a9f086f1f1a38798281f0",
+    "train_prediction_dqn.py": "3e91dde29834d912566897f047f2f5de9399e0df905ff84fa69a7e60cacd7c94",
+    "evaluate_prediction_validation.py": "a9d8328807a428e15fc685aaca5a0803f64c4bc6e806446b5a2b5634e60a1ae8",
+    "runs/seed_0/best.pt": "0040a46ebfc1e5bab0354dae8b7f0a78605b07969d20c5ecdccac9bb023ced94",
+    "runs/seed_0/config.json": "7e86226304c446b414aca8e96396b31f9e66ae799ff023b205b310a013996a03",
+    "runs/seed_0/loss.jsonl": "2b9bde868094accd85da277745538e7461401317c9c8c16286884dc6982a5e15",
+    "runs/seed_0/run.json": "812036c67ba676f030005f330aba104e9e17941a314c801d28d58664fbcc2cfc",
+    "runs/seed_0/train.jsonl": "dbc04d9fdfe07bf4f07c8070409617e7db9e2aebcc56dd5b7b19dbc8617db590",
+    "runs/seed_0/validation.jsonl": "96fe7963220bafd7729698e24ee1d8d04066f18987fcacb43fa82b3894b7fd2d",
+    "runs/seed_1/best.pt": "463906c0297b757cc4e0e4797c720c575b744e04576d10151828db3b7c42bb53",
+    "runs/seed_1/config.json": "7e86226304c446b414aca8e96396b31f9e66ae799ff023b205b310a013996a03",
+    "runs/seed_1/loss.jsonl": "54cec1652984f8f0056f5a1186b41f5d7321f1b0ad54056fef36ec38d33ca340",
+    "runs/seed_1/run.json": "e49f03ac0a5b15f4493de68c2bc0f68ef210a195c5fed1b8f6b6c92d78525889",
+    "runs/seed_1/train.jsonl": "f035b8fc540361d42d136c28a8176727d5fec65d2e8394aa2e1878074265feb8",
+    "runs/seed_1/validation.jsonl": "4b4f2b3ad44b8103279b46f8a85535837c14c61faaf9c8e1b380128f98216043",
+    "runs/seed_2/best.pt": "826942475d74d000a810db69f8ec7c58d54f29d93bafae6e800ed28180d9a7df",
+    "runs/seed_2/config.json": "7e86226304c446b414aca8e96396b31f9e66ae799ff023b205b310a013996a03",
+    "runs/seed_2/loss.jsonl": "d0f58e24e4d50af21d9531a1c716c8744a5b5b856c8f9b01648e9298a49c2f86",
+    "runs/seed_2/run.json": "4924219dc83bff8df63a55cfe29e7c34b69b2bdb190bef262bb5896b8659e9a1",
+    "runs/seed_2/train.jsonl": "1665791adc6f90ac224d8aabc07bd92462da9672edf454b5094d20a1f15f5cee",
+    "runs/seed_2/validation.jsonl": "9e8c52c8eefe5247184d36d7c9570f4d29e206eb3a87c5233fb6e438fbaccbc6",
+    "validation/episodes.csv": "3b34b3f773b4c624b2469a7e175e3e3ba7fcfb632385d2e514ce10fa0d1894a8",
+    "validation/methods.csv": "a2e9cf6f63604b9fe142d8184631e36ea79a754d0722e7831621f4b2b550718c",
+    "validation/run.json": "c06a22cf3600206b4f569d3d93dc1de5c366d64629ec0b8ebc495894e784dc51",
+    "validation/steps.jsonl": "53c618f312c1c4f7ec3460a8828d0bfb8739ccb4a7a13cd9cb0ef29e1f9d0320"
+  }
+}

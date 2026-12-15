@@ -1,0 +1,15 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "repeats": 3,
+  "round_seconds": [
+    91.42091220000111,
+    88.70619020000049,
+    85.16581339999902
+  ],
+  "mean_seconds": 88.43097193333354,
+  "sd_seconds": 3.136618253816881
+}
