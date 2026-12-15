@@ -1,0 +1,61 @@
+{
+  "grid": [
+    [
+      "shaped",
+      1.0,
+      false
+    ],
+    [
+      "scaled",
+      0.125,
+      false
+    ],
+    [
+      "scaled_double",
+      0.125,
+      true
+    ]
+  ],
+  "original_config_sha256": "b12cdb8c5f48a5dda15682cf9126e503f5eb49b03ad7491d9d0c232c8ab59d30",
+  "predictor_sha256": "82f97fdc53d4707615ee687597993b0ebfe106bec7d608c24eafcfa9c103660f",
+  "script_sha256": "f5fe0be8168d744d118bc02a15c292430e32977caa8f6cd8e3d81073ad9ce644",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "selection": "max mean correct, min tokens, then grid order",
+  "splits": {
+    "test": {
+      "additional_rows": 500,
+      "episode_manifest_sha256": "a841407812f80de48eccf156564568e7ccd011a1c6541a7ef11fb9d39ea507b1",
+      "original_prefix": 500,
+      "rows": 1000,
+      "sha256": "7065ef7469c2774645a14a94f098832b64d3cceca327c44c839f9d93acda74f1",
+      "status_counts": {
+        "ok": 6000
+      }
+    },
+    "train": {
+      "additional_rows": 1200,
+      "episode_manifest_sha256": "73c08817c000392cb19dd951870f84100d517da3bf025ce73008a99fcec03a13",
+      "original_prefix": 1200,
+      "rows": 2400,
+      "sha256": "9a63a892aef491f6c574943ef435fff698c7fc078f61fdda7bd1e46b2ad0f8db",
+      "status_counts": {
+        "ok": 14398,
+        "refused": 2
+      }
+    },
+    "val": {
+      "additional_rows": 300,
+      "episode_manifest_sha256": "a6add90eed93d44b46791d7f7d70d6b220cb6990fac6ec63bd417d9c25fba85a",
+      "original_prefix": 300,
+      "rows": 600,
+      "sha256": "498ec62098f3b20bf16ce931f81dbbc6c14955b802e9a6c345b91c10c36d0119",
+      "status_counts": {
+        "ok": 3600
+      }
+    }
+  }
+}

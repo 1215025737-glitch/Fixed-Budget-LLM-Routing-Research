@@ -1,0 +1,88 @@
+{
+  "mode": "test",
+  "wall_seconds_this_run": 101.71323050000001,
+  "groups": {
+    "six_token": {
+      "questions": 500,
+      "correct": 213,
+      "accuracy": 0.426,
+      "served": 317,
+      "served_fraction": 0.634,
+      "tokens_charged": 70755,
+      "actions": {
+        "Qwen/Qwen3.5-27B": 227,
+        "Qwen/Qwen3-32B": 62,
+        "Qwen/Qwen3-30B-A3B-Instruct-2507": 18,
+        "skip": 183,
+        "Qwen/Qwen3.5-35B-A3B": 9,
+        "Qwen/Qwen3.5-9B": 1
+      },
+      "forced_skips": 183,
+      "judge_calls": 317,
+      "api_attempts": 317,
+      "api_retries": 0,
+      "judge_prompt_tokens": 238988,
+      "judge_completion_tokens": 1585,
+      "judge_cost_estimate_uncached_cny": 0.490656,
+      "conservative_booked_cny": 0.490656,
+      "judge_success_median_seconds": 1.1601,
+      "judge_success_mean_seconds": 1.5096990536277604,
+      "returned_judge_ids": {
+        "deepseek-ai/DeepSeek-V4.1-Flash": 317
+      },
+      "budget_violations": 0,
+      "comparison": {
+        "rank": 6,
+        "total_policies": 20,
+        "archived_top": {
+          "method": "dqn_text",
+          "correct": "227.33333333333334"
+        },
+        "text_dqn": {
+          "method": "dqn_text",
+          "correct": "227.33333333333334"
+        }
+      }
+    },
+    "three_cny": {
+      "questions": 500,
+      "correct": 167,
+      "accuracy": 0.334,
+      "served": 294,
+      "served_fraction": 0.588,
+      "cost_micro": 56945,
+      "actions": {
+        "Qwen/Qwen2.5-32B-Instruct": 134,
+        "Qwen/Qwen2.5-14B-Instruct": 101,
+        "Pro/Qwen/Qwen2.5-7B-Instruct": 59,
+        "skip": 206
+      },
+      "forced_skips": 206,
+      "judge_calls": 294,
+      "api_attempts": 294,
+      "api_retries": 0,
+      "judge_prompt_tokens": 160413,
+      "judge_completion_tokens": 1470,
+      "judge_cost_estimate_uncached_cny": 0.332586,
+      "conservative_booked_cny": 0.332586,
+      "judge_success_median_seconds": 1.1592500000000001,
+      "judge_success_mean_seconds": 1.5428142857142857,
+      "returned_judge_ids": {
+        "deepseek-ai/DeepSeek-V4.1-Flash": 294
+      },
+      "budget_violations": 0,
+      "comparison": {
+        "rank": 15,
+        "total_policies": 17,
+        "archived_top": {
+          "method": "text_rule_guided_dqn",
+          "correct": "242.33333333333334"
+        },
+        "text_dqn": {
+          "method": "dqn_text",
+          "correct": "240.66666666666666"
+        }
+      }
+    }
+  }
+}

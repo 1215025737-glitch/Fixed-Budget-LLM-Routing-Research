@@ -1,0 +1,201 @@
+{
+  "status": "DEVELOPMENT_VALIDATION_ONLY",
+  "prediction_input": {
+    "status": "DEVELOPMENT_PILOT_SMOKE",
+    "extension_proposal_sha256": "750d9f44fb26d876862043989abd309645a8c1b363718a45a95b27beff9bc539",
+    "base_config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+    "base_protocol_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+    "validation_episode_manifest_sha256": "7a2feb98e67e5591b728707d9f64464a143eac89e4664707d5b677337f228f3b",
+    "train": {
+      "rows": 6025,
+      "manifest_sha256": "f7e5adddf59731f2b42e8090cb1923e4174ba8f646ec9152d631a0282a5d86c6",
+      "prediction_sha256": "774bfc31709e9f81664ad151324ae4fe04316f616d89f26f5d0cbc6b65f63f1f",
+      "status": "PILOT_NOT_FROZEN_FOR_FINAL_TRAINING",
+      "declared_source": "out_of_fold",
+      "source_order_matches": true
+    },
+    "val": {
+      "rows": 2008,
+      "manifest_sha256": "6e74722272fdc90a100e37599617d9073250589d0911498ceafd401035e22237",
+      "prediction_sha256": "ed1fbf04bb982c40571ec5640b91bf4321539a79e0d4d2e35b91dc2e1094ad7c",
+      "status": "DEVELOPMENT_VALIDATION_NOT_FINAL_TEST",
+      "declared_source": "full_train_fit",
+      "source_order_matches": true
+    }
+  },
+  "variant": {
+    "method": "dqn_pred7_with_reserve",
+    "mean_reward_per_request": 0.632,
+    "reward_std_across_seeds": 0.027744368798010097,
+    "mean_spent_cost": 292.7583333333333,
+    "coverage": 1.0
+  },
+  "training_seeds": [
+    {
+      "seed": 0,
+      "episode": 200,
+      "mean_reward_per_request": 0.6235,
+      "mean_spent_cost": 300.0,
+      "mean_coverage": 1.0,
+      "old_score": 0.563,
+      "checkpoint_sha256": "c7192b8d3f259a272df561b3e47b96e393101d7a9c4d96083e2a5140ce9e0832",
+      "validation_episodes_reproduced": 20,
+      "elapsed_seconds": 67.79430129999992
+    },
+    {
+      "seed": 1,
+      "episode": 450,
+      "mean_reward_per_request": 0.6629999999999999,
+      "mean_spent_cost": 299.825,
+      "mean_coverage": 1.0,
+      "old_score": 0.5,
+      "checkpoint_sha256": "d96bc739176397bdb128d115664b5205ad9dae1f03ff3e984be47fc471d0b674",
+      "validation_episodes_reproduced": 20,
+      "elapsed_seconds": 68.52325569999994
+    },
+    {
+      "seed": 2,
+      "episode": 475,
+      "mean_reward_per_request": 0.6095,
+      "mean_spent_cost": 278.45,
+      "mean_coverage": 1.0,
+      "old_score": 0.5795,
+      "checkpoint_sha256": "0e18c5d452de65abab88a1f328ba0aa48e7752b00c458944178e659f930375db",
+      "validation_episodes_reproduced": 20,
+      "elapsed_seconds": 68.37272540000004
+    }
+  ],
+  "difference_from_original": 0.08450000000000002,
+  "benchmark_reference": [
+    {
+      "method": "predicted_reserve_rule",
+      "runs": 1,
+      "mean_reward_per_request": 0.6345000000000001,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 300.0,
+      "coverage": 1.0
+    },
+    {
+      "method": "static_mixture",
+      "runs": 3,
+      "mean_reward_per_request": 0.5965,
+      "reward_std_across_seeds": 0.0025980762113532864,
+      "mean_spent_cost": 297.95,
+      "coverage": 1.0
+    },
+    {
+      "method": "dqn_v1",
+      "runs": 3,
+      "mean_reward_per_request": 0.5785,
+      "reward_std_across_seeds": 0.015716233645501725,
+      "mean_spent_cost": 286.78333333333336,
+      "coverage": 0.9458333333333333
+    },
+    {
+      "method": "fixed_3",
+      "runs": 1,
+      "mean_reward_per_request": 0.565,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 300.0,
+      "coverage": 0.75
+    },
+    {
+      "method": "dqn_pred7_v1",
+      "runs": 3,
+      "mean_reward_per_request": 0.5475,
+      "reward_std_across_seeds": 0.04195533339159635,
+      "mean_spent_cost": 290.44166666666666,
+      "coverage": 0.8603333333333333
+    },
+    {
+      "method": "fixed_4",
+      "runs": 1,
+      "mean_reward_per_request": 0.44799999999999995,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 300.0,
+      "coverage": 0.75
+    },
+    {
+      "method": "fixed_2",
+      "runs": 1,
+      "mean_reward_per_request": 0.423,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 300.0,
+      "coverage": 1.0
+    },
+    {
+      "method": "reserve_random",
+      "runs": 3,
+      "mean_reward_per_request": 0.35133333333333333,
+      "reward_std_across_seeds": 0.015019431857874457,
+      "mean_spent_cost": 300.0,
+      "coverage": 1.0
+    },
+    {
+      "method": "fixed_5",
+      "runs": 1,
+      "mean_reward_per_request": 0.3475,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 300.0,
+      "coverage": 0.6
+    },
+    {
+      "method": "fixed_1",
+      "runs": 1,
+      "mean_reward_per_request": 0.3395,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 150.0,
+      "coverage": 1.0
+    },
+    {
+      "method": "reserve_mean_greedy",
+      "runs": 1,
+      "mean_reward_per_request": 0.301,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 300.0,
+      "coverage": 1.0
+    },
+    {
+      "method": "fixed_0",
+      "runs": 1,
+      "mean_reward_per_request": 0.27149999999999996,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 100.0,
+      "coverage": 1.0
+    },
+    {
+      "method": "uniform_affordable",
+      "runs": 3,
+      "mean_reward_per_request": 0.19466666666666665,
+      "reward_std_across_seeds": 0.017960605038064084,
+      "mean_spent_cost": 299.7916666666667,
+      "coverage": 0.37866666666666665
+    },
+    {
+      "method": "fixed_6",
+      "runs": 1,
+      "mean_reward_per_request": 0.048499999999999995,
+      "reward_std_across_seeds": null,
+      "mean_spent_cost": 300.0,
+      "coverage": 0.06
+    }
+  ],
+  "length_rule_reference_from_A": {
+    "method": "length_reserve_rule",
+    "selected_lambda": 0.1,
+    "episode_runs": 20,
+    "mean_reward_per_request": 0.661,
+    "mean_total_reward": 66.1,
+    "mean_spent_cost": 299.95,
+    "coverage": 1.0,
+    "action_0_count": 222,
+    "action_1_count": 534,
+    "action_2_count": 0,
+    "action_3_count": 1244,
+    "action_4_count": 0,
+    "action_5_count": 0,
+    "action_6_count": 0,
+    "skip_count": 0
+  },
+  "test_data_read": false
+}

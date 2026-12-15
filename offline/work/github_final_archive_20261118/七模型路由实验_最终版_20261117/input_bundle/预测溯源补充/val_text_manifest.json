@@ -1,0 +1,37 @@
+{
+  "status": "DEVELOPMENT_VALIDATION_NOT_FINAL_TEST",
+  "split": "val",
+  "models": [
+    "mistralai/mistral-7b-chat",
+    "WizardLM/WizardLM-13B-V1.2",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat",
+    "claude-instant-v1",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview"
+  ],
+  "row_count": 2008,
+  "prediction_source": "full_train_fit",
+  "feature_version": "tfidf_lr_pred7_fulltrain_v1",
+  "source_train_sha256": "ee5c699bad8c996fb55a51afe9cb29d5bdf80c9f660338a4e4fb1b6fc47525db",
+  "source_split_sha256": "b9d2f0741d2c8d2c334bab55266cdee08595cc284e2ce965885eec1a35801544",
+  "prediction_sha256": "ed1fbf04bb982c40571ec5640b91bf4321539a79e0d4d2e35b91dc2e1094ad7c",
+  "predictor_bundle_sha256": "5165ab6a25e7ff64e58af94e40220c993c5d0b91abe438c39804aeacc08e0807",
+  "fit_rows": 6025,
+  "fit_fields": [
+    "training.question",
+    "training.scores"
+  ],
+  "inference_fields": [
+    "question"
+  ],
+  "sample_id_use": "joining_only_not_feature",
+  "validation_labels_used_for_predictor_fit": false,
+  "calibration_proven": false,
+  "test_read": false,
+  "script_sha256": "782c69173d03cd5d5a5c91e01c252b779cfd85ada463c2025e5c626754a79818",
+  "extension_config_sha256": "750d9f44fb26d876862043989abd309645a8c1b363718a45a95b27beff9bc539",
+  "python_version": "3.13.5",
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.1.3"
+}

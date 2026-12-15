@@ -1,0 +1,184 @@
+{
+  "source": "TIGER-Lab/MMLU-Pro test",
+  "source_sha256": "0e24a191921c2f453518a537a8b2117bd137e7714d4ef1565e9ba06c1ecb9ad8",
+  "seed": 20261208,
+  "frozen_utc": "2026-12-09T07:47:43.938574+00:00",
+  "groups": {
+    "six_token": {
+      "budget": 7500,
+      "unit": "total_tokens",
+      "models": [
+        "Qwen/Qwen3.5-9B",
+        "Qwen/Qwen3.5-27B",
+        "Qwen/Qwen3.5-35B-A3B",
+        "Qwen/Qwen3-14B",
+        "Qwen/Qwen3-32B",
+        "Qwen/Qwen3-30B-A3B-Instruct-2507"
+      ],
+      "episode_length": 50,
+      "output_caps": [
+        48,
+        256,
+        48,
+        48,
+        48,
+        48
+      ],
+      "source_files": {
+        "train": {
+          "path": "qwen-six-2000-token-final/data/scored/train.jsonl",
+          "sha256": "8e6fa674473559d9d3cf961f0ebed77e708e152e3c12566a0014a653267aba72"
+        },
+        "val": {
+          "path": "qwen-six-2000-token-final/data/scored/val.jsonl",
+          "sha256": "31d67535429a29b3c73bb22adbad6246752beb606d916438454c09c73fc788a9"
+        },
+        "test": {
+          "path": "qwen-six-2000-token-final/data/scored/test.jsonl",
+          "sha256": "dce326c9af3cd66464af1b04cd903f11ea96fde0531c6e4dc01a422bf93e25db"
+        }
+      },
+      "rates": {
+        "Qwen/Qwen3.5-9B": [
+          "0.5",
+          "4"
+        ],
+        "Qwen/Qwen3.5-27B": [
+          "0.6",
+          "4.8"
+        ],
+        "Qwen/Qwen3.5-35B-A3B": [
+          "0.4",
+          "3.2"
+        ],
+        "Qwen/Qwen3-14B": [
+          "0.5",
+          "2"
+        ],
+        "Qwen/Qwen3-32B": [
+          "1",
+          "4"
+        ],
+        "Qwen/Qwen3-30B-A3B-Instruct-2507": [
+          "0.7",
+          "2.8"
+        ]
+      }
+    },
+    "three_cny": {
+      "budget": 5853,
+      "unit": "micro_CNY",
+      "models": [
+        "Pro/Qwen/Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-14B-Instruct",
+        "Qwen/Qwen2.5-32B-Instruct"
+      ],
+      "episode_length": 50,
+      "output_caps": [
+        48,
+        48,
+        48
+      ],
+      "source_files": {
+        "train": {
+          "path": "ladder-qwen25-pro-cny-final/data/train.jsonl",
+          "sha256": "51e084f61e811f2669037997bfb92a3ed3f09308bb8728c0925cbbba8873b589"
+        },
+        "val": {
+          "path": "ladder-qwen25-pro-cny-final/data/val.jsonl",
+          "sha256": "b0d12de72e12a0b3097b4c4138ccc2ef8422371220399cd72c901db37aeecf8a"
+        },
+        "test": {
+          "path": "ladder-qwen25-pro-cny-final/data/test.jsonl",
+          "sha256": "d31a94d4aeb64944b2b53f4848a69960de4c05f07ecb06f9118bbdcd1f912fea"
+        }
+      },
+      "rates": {
+        "Pro/Qwen/Qwen2.5-7B-Instruct": [
+          "0.35",
+          "0.35"
+        ],
+        "Qwen/Qwen2.5-14B-Instruct": [
+          "0.70",
+          "0.70"
+        ],
+        "Qwen/Qwen2.5-32B-Instruct": [
+          "1.26",
+          "1.26"
+        ]
+      }
+    }
+  },
+  "final_split_sizes": {
+    "train": 2400,
+    "val": 600,
+    "test": 1000
+  },
+  "original_split_sizes": {
+    "train": 1200,
+    "val": 300,
+    "test": 500
+  },
+  "episode_length": 50,
+  "additional_questions_sha256": "723b0bd15141b5f8fc429794ea33d3e0b5c5a624fc4631aa026aeeb24e7be74b",
+  "reused_train_responses_sha256": "fef936193777253e06eca19c41d689441fb288163b005fb3f62105d49f8d4d30",
+  "excluded_independent_questions": 1500,
+  "excluded_independent_hashes": {
+    "mmlupro_5000_confirmation": "3de22c7964b8e32f72fd312e8e007155a1f049d343c301e609e16f27b05bb45b",
+    "mmlupro_soft_budget_independent": "9caea299911d87230e84a6a68b4b1ccff239194ee1f5b887e3ab8f17955892b7"
+  },
+  "known_prior_question_ids": 4092,
+  "train_questions_with_reuse": 502,
+  "reused_attempts": 2456,
+  "planned_api_calls": 15544,
+  "nominal_estimated_cny": 2.569177,
+  "additional_category_counts": {
+    "test": {
+      "chemistry": 37,
+      "physics": 37,
+      "engineering": 37,
+      "other": 37,
+      "math": 37,
+      "computer science": 37,
+      "philosophy": 37,
+      "health": 36,
+      "law": 37,
+      "economics": 36,
+      "history": 22,
+      "psychology": 36,
+      "business": 37,
+      "biology": 37
+    },
+    "val": {
+      "computer science": 23,
+      "psychology": 23,
+      "law": 23,
+      "health": 23,
+      "philosophy": 23,
+      "economics": 23,
+      "chemistry": 24,
+      "engineering": 23,
+      "physics": 23,
+      "other": 23,
+      "math": 23,
+      "business": 23,
+      "biology": 23
+    },
+    "train": {
+      "other": 90,
+      "engineering": 90,
+      "law": 90,
+      "history": 37,
+      "math": 91,
+      "business": 90,
+      "economics": 91,
+      "philosophy": 89,
+      "biology": 89,
+      "computer science": 82,
+      "health": 90,
+      "psychology": 91,
+      "chemistry": 90,
+      "physics": 90
+    }
+  }
+}

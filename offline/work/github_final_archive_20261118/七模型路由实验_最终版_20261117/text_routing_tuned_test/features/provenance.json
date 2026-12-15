@@ -1,0 +1,33 @@
+{
+  "text_validation_max_abs_error": 2.220446049250313e-16,
+  "B_refit_rejected_max_abs_error": 0.03531120653894537,
+  "provenance": {
+    "status": "DEVELOPMENT_PILOT_SMOKE",
+    "extension_proposal_sha256": "750d9f44fb26d876862043989abd309645a8c1b363718a45a95b27beff9bc539",
+    "base_config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+    "base_protocol_sha256": "ec9cf21f968590797070facc74268270b5dd1359ca94c0896f46400a8d5522dd",
+    "validation_episode_manifest_sha256": "7a2feb98e67e5591b728707d9f64464a143eac89e4664707d5b677337f228f3b",
+    "train": {
+      "rows": 6025,
+      "manifest_sha256": "f7e5adddf59731f2b42e8090cb1923e4174ba8f646ec9152d631a0282a5d86c6",
+      "prediction_sha256": "774bfc31709e9f81664ad151324ae4fe04316f616d89f26f5d0cbc6b65f63f1f",
+      "status": "PILOT_NOT_FROZEN_FOR_FINAL_TRAINING",
+      "declared_source": "out_of_fold",
+      "source_order_matches": true
+    },
+    "val": {
+      "rows": 2008,
+      "manifest_sha256": "6e74722272fdc90a100e37599617d9073250589d0911498ceafd401035e22237",
+      "prediction_sha256": "ed1fbf04bb982c40571ec5640b91bf4321539a79e0d4d2e35b91dc2e1094ad7c",
+      "status": "DEVELOPMENT_VALIDATION_NOT_FINAL_TEST",
+      "declared_source": "full_train_fit",
+      "source_order_matches": true
+    }
+  },
+  "files": {
+    "train_length.json": "f4e6ba12e9a7f1acbdf96aaf7e6e1aafaf3e94c28d84cc4204c833e7f7bd20a8",
+    "val_length.json": "d1a6074ca59554faf0a7ef02c6b43a2c6133327891b8f7892f103453b86fc82c",
+    "verified_fulltrain.joblib": "5165ab6a25e7ff64e58af94e40220c993c5d0b91abe438c39804aeacc08e0807"
+  },
+  "feature_scope": "Length OOF from published folds, frozen A full-train predictor for validation and test."
+}

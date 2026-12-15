@@ -1,26 +1,9 @@
-# Python and local editors
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.ruff_cache/
+*.pyc
 .venv/
-venv/
-.vscode/
-.idea/
-
-# Local credentials and environment overrides
+run-*/
 .env
 .env.*
-!.env.example
 *.pem
 *.key
-
-# Generated experiment outputs (keep the checked-in artifacts/ examples)
-/results/
-/logs/
-/checkpoints/
-
-# Local archives
-*.zip
-*.rar
-*.7z
+api_key.txt

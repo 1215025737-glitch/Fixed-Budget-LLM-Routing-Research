@@ -1,0 +1,27 @@
+{
+  "commit": "5fce1ec14d305bbdf98be6a91942ab0b0e067286",
+  "base": "bd047b570a0a4094747855900494333c54b4eac5",
+  "source": "source_reference/v5",
+  "files": [
+    {
+      "path": "artifacts/text-routing/B2_DEVELOPMENT_PILOT_SMOKE.json",
+      "sha256": "3acaaef23b6d87de18b727789ad3b82437ddbe1f4c3a570532d185da820f80f2"
+    },
+    {
+      "path": "artifacts/text-routing/B2_真实预测开发联调.md",
+      "sha256": "996dba2fc401be56155b5331974a96411117edaa4ea44761b3b876ad0517443b"
+    },
+    {
+      "path": "src/smoke_prediction_dqn.py",
+      "sha256": "3c1d8d980970a7385813514ede0fe55314d94a907738e34b1a8e07e0e9a9ac2b"
+    },
+    {
+      "path": "src/text_prediction_inputs.py",
+      "sha256": "e6228a61d767daf9fc48ea034a012d88826fd6802d5150dea090e51b8c00d40f"
+    },
+    {
+      "path": "tests/test_text_prediction_inputs.py",
+      "sha256": "d6981af8ca0728bbe3cd0a5eb23f08b4e444c43cb6345bbf76ce7fc00aaaede0"
+    }
+  ]
+}

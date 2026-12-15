@@ -1,0 +1,456 @@
+{
+  "scope": "B2_30_EPISODE_CPU_SMOKE_ONLY",
+  "code_commit": "5fce1ec14d305bbdf98be6a91942ab0b0e067286",
+  "package_files_hash_verified": 53,
+  "code_and_inputs_match_previous_verified_bundle": 30,
+  "predictor_bundle_hash_verified": true,
+  "predictor_bundle_loaded": false,
+  "A_two_runs_equal_sha256": {
+    "config.json": "b2c7272a1afb27085d9a11af4d0790a67510cc0072020042c4f3712fa07a8263",
+    "run.json": "01cc627614a6325b238aed9b3009ed9cb16d0ba641e908b660188894a8fd137b",
+    "train.jsonl": "22a6fd8675450538b2afb2763e43a8aac47c2fcfdf90da554f30c228619fbfd0",
+    "loss.jsonl": "515f40c30ec5acab64661e206e8c75df5b19c301d04b32a1062664094f809132",
+    "validation.jsonl": "6f7d4129b25e8118547c4483f51c5dd0910d7b288d89cfa8d433be0d98b28b02",
+    "best.pt": "52644e7ecee740c7b02c054cf51a8f0c8e4929450c9916fb66a18911236a2e9c"
+  },
+  "B_traced_and_original_equal_sha256": {
+    "config.json": "b2c7272a1afb27085d9a11af4d0790a67510cc0072020042c4f3712fa07a8263",
+    "run.json": "382ef85f3f9a97939090efe0f64b98622aca63e270d38511eb664b4b51c87d74",
+    "train.jsonl": "08807550a04bd3da60d19be8edb545449f9764d8e2eaac7c2577a55027ec9aa3",
+    "loss.jsonl": "174dc8c49df596ae47bee85bcdd95d3b54dd3b11fe2d8d8998d3307e367ab1da",
+    "validation.jsonl": "9531e864e11893c59390ffdcaa7dfd6c00d5be59ac12ca416d03a438f011d34c",
+    "best.pt": "07a21fea3ff3360de5b7be9d38e3202736006558a783e7bd2e28ffaff287d728"
+  },
+  "same_cpu_checkpoint_evaluation": [
+    {
+      "summary": {
+        "run": "A",
+        "mean_reward_per_request": 0.4725,
+        "mean_spent_cost": 299.975,
+        "coverage": 0.6385,
+        "historical_declared_score": 0.4725,
+        "score_matches_historical": true,
+        "all_20_episode_metrics_match_historical": true,
+        "checkpoint_sha256": "52644e7ecee740c7b02c054cf51a8f0c8e4929450c9916fb66a18911236a2e9c",
+        "training_python": "3.11.18",
+        "training_torch": "2.15.0+cpu",
+        "evaluation_device": "cpu"
+      },
+      "episodes": [
+        {
+          "run": "A",
+          "episode_id": "val_00",
+          "total_reward": 44.0,
+          "reward_per_request": 0.44,
+          "spent_cost": 300.0,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_01",
+          "total_reward": 45.0,
+          "reward_per_request": 0.45,
+          "spent_cost": 300.0,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_02",
+          "total_reward": 58.0,
+          "reward_per_request": 0.58,
+          "spent_cost": 300.0,
+          "coverage": 0.71,
+          "answered_count": 71
+        },
+        {
+          "run": "A",
+          "episode_id": "val_03",
+          "total_reward": 52.0,
+          "reward_per_request": 0.52,
+          "spent_cost": 300.0,
+          "coverage": 0.72,
+          "answered_count": 72
+        },
+        {
+          "run": "A",
+          "episode_id": "val_04",
+          "total_reward": 46.0,
+          "reward_per_request": 0.46,
+          "spent_cost": 300.0,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_05",
+          "total_reward": 42.0,
+          "reward_per_request": 0.42,
+          "spent_cost": 300.0,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_06",
+          "total_reward": 43.0,
+          "reward_per_request": 0.43,
+          "spent_cost": 300.0,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_07",
+          "total_reward": 44.0,
+          "reward_per_request": 0.44,
+          "spent_cost": 300.0,
+          "coverage": 0.62,
+          "answered_count": 62
+        },
+        {
+          "run": "A",
+          "episode_id": "val_08",
+          "total_reward": 44.0,
+          "reward_per_request": 0.44,
+          "spent_cost": 300.0,
+          "coverage": 0.62,
+          "answered_count": 62
+        },
+        {
+          "run": "A",
+          "episode_id": "val_09",
+          "total_reward": 49.0,
+          "reward_per_request": 0.49,
+          "spent_cost": 300.0,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_10",
+          "total_reward": 48.0,
+          "reward_per_request": 0.48,
+          "spent_cost": 300.0,
+          "coverage": 0.71,
+          "answered_count": 71
+        },
+        {
+          "run": "A",
+          "episode_id": "val_11",
+          "total_reward": 52.0,
+          "reward_per_request": 0.52,
+          "spent_cost": 300.0,
+          "coverage": 0.7,
+          "answered_count": 70
+        },
+        {
+          "run": "A",
+          "episode_id": "val_12",
+          "total_reward": 47.0,
+          "reward_per_request": 0.47,
+          "spent_cost": 300.0,
+          "coverage": 0.62,
+          "answered_count": 62
+        },
+        {
+          "run": "A",
+          "episode_id": "val_13",
+          "total_reward": 45.0,
+          "reward_per_request": 0.45,
+          "spent_cost": 300.0,
+          "coverage": 0.62,
+          "answered_count": 62
+        },
+        {
+          "run": "A",
+          "episode_id": "val_14",
+          "total_reward": 51.0,
+          "reward_per_request": 0.51,
+          "spent_cost": 299.5,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_15",
+          "total_reward": 50.0,
+          "reward_per_request": 0.5,
+          "spent_cost": 300.0,
+          "coverage": 0.62,
+          "answered_count": 62
+        },
+        {
+          "run": "A",
+          "episode_id": "val_16",
+          "total_reward": 46.0,
+          "reward_per_request": 0.46,
+          "spent_cost": 300.0,
+          "coverage": 0.61,
+          "answered_count": 61
+        },
+        {
+          "run": "A",
+          "episode_id": "val_17",
+          "total_reward": 53.0,
+          "reward_per_request": 0.53,
+          "spent_cost": 300.0,
+          "coverage": 0.71,
+          "answered_count": 71
+        },
+        {
+          "run": "A",
+          "episode_id": "val_18",
+          "total_reward": 43.0,
+          "reward_per_request": 0.43,
+          "spent_cost": 300.0,
+          "coverage": 0.62,
+          "answered_count": 62
+        },
+        {
+          "run": "A",
+          "episode_id": "val_19",
+          "total_reward": 43.0,
+          "reward_per_request": 0.43,
+          "spent_cost": 300.0,
+          "coverage": 0.62,
+          "answered_count": 62
+        }
+      ]
+    },
+    {
+      "summary": {
+        "run": "B",
+        "mean_reward_per_request": 0.1795,
+        "mean_spent_cost": 299.9,
+        "coverage": 0.241,
+        "historical_declared_score": 0.1795,
+        "score_matches_historical": true,
+        "all_20_episode_metrics_match_historical": true,
+        "checkpoint_sha256": "07a21fea3ff3360de5b7be9d38e3202736006558a783e7bd2e28ffaff287d728",
+        "training_python": "3.12.0",
+        "training_torch": "2.11.0+cu128",
+        "evaluation_device": "cpu"
+      },
+      "episodes": [
+        {
+          "run": "B",
+          "episode_id": "val_00",
+          "total_reward": 14.0,
+          "reward_per_request": 0.14,
+          "spent_cost": 300.0,
+          "coverage": 0.18,
+          "answered_count": 18
+        },
+        {
+          "run": "B",
+          "episode_id": "val_01",
+          "total_reward": 12.0,
+          "reward_per_request": 0.12,
+          "spent_cost": 300.0,
+          "coverage": 0.17,
+          "answered_count": 17
+        },
+        {
+          "run": "B",
+          "episode_id": "val_02",
+          "total_reward": 23.0,
+          "reward_per_request": 0.23,
+          "spent_cost": 300.0,
+          "coverage": 0.29,
+          "answered_count": 29
+        },
+        {
+          "run": "B",
+          "episode_id": "val_03",
+          "total_reward": 13.0,
+          "reward_per_request": 0.13,
+          "spent_cost": 300.0,
+          "coverage": 0.19,
+          "answered_count": 19
+        },
+        {
+          "run": "B",
+          "episode_id": "val_04",
+          "total_reward": 13.0,
+          "reward_per_request": 0.13,
+          "spent_cost": 300.0,
+          "coverage": 0.17,
+          "answered_count": 17
+        },
+        {
+          "run": "B",
+          "episode_id": "val_05",
+          "total_reward": 22.0,
+          "reward_per_request": 0.22,
+          "spent_cost": 299.5,
+          "coverage": 0.28,
+          "answered_count": 28
+        },
+        {
+          "run": "B",
+          "episode_id": "val_06",
+          "total_reward": 19.0,
+          "reward_per_request": 0.19,
+          "spent_cost": 300.0,
+          "coverage": 0.26,
+          "answered_count": 26
+        },
+        {
+          "run": "B",
+          "episode_id": "val_07",
+          "total_reward": 18.0,
+          "reward_per_request": 0.18,
+          "spent_cost": 300.0,
+          "coverage": 0.29,
+          "answered_count": 29
+        },
+        {
+          "run": "B",
+          "episode_id": "val_08",
+          "total_reward": 11.0,
+          "reward_per_request": 0.11,
+          "spent_cost": 300.0,
+          "coverage": 0.19,
+          "answered_count": 19
+        },
+        {
+          "run": "B",
+          "episode_id": "val_09",
+          "total_reward": 23.0,
+          "reward_per_request": 0.23,
+          "spent_cost": 300.0,
+          "coverage": 0.27,
+          "answered_count": 27
+        },
+        {
+          "run": "B",
+          "episode_id": "val_10",
+          "total_reward": 13.0,
+          "reward_per_request": 0.13,
+          "spent_cost": 300.0,
+          "coverage": 0.17,
+          "answered_count": 17
+        },
+        {
+          "run": "B",
+          "episode_id": "val_11",
+          "total_reward": 24.0,
+          "reward_per_request": 0.24,
+          "spent_cost": 300.0,
+          "coverage": 0.27,
+          "answered_count": 27
+        },
+        {
+          "run": "B",
+          "episode_id": "val_12",
+          "total_reward": 23.0,
+          "reward_per_request": 0.23,
+          "spent_cost": 299.5,
+          "coverage": 0.28,
+          "answered_count": 28
+        },
+        {
+          "run": "B",
+          "episode_id": "val_13",
+          "total_reward": 11.0,
+          "reward_per_request": 0.11,
+          "spent_cost": 300.0,
+          "coverage": 0.18,
+          "answered_count": 18
+        },
+        {
+          "run": "B",
+          "episode_id": "val_14",
+          "total_reward": 23.0,
+          "reward_per_request": 0.23,
+          "spent_cost": 299.5,
+          "coverage": 0.28,
+          "answered_count": 28
+        },
+        {
+          "run": "B",
+          "episode_id": "val_15",
+          "total_reward": 21.0,
+          "reward_per_request": 0.21,
+          "spent_cost": 299.5,
+          "coverage": 0.28,
+          "answered_count": 28
+        },
+        {
+          "run": "B",
+          "episode_id": "val_16",
+          "total_reward": 21.0,
+          "reward_per_request": 0.21,
+          "spent_cost": 300.0,
+          "coverage": 0.3,
+          "answered_count": 30
+        },
+        {
+          "run": "B",
+          "episode_id": "val_17",
+          "total_reward": 13.0,
+          "reward_per_request": 0.13,
+          "spent_cost": 300.0,
+          "coverage": 0.18,
+          "answered_count": 18
+        },
+        {
+          "run": "B",
+          "episode_id": "val_18",
+          "total_reward": 19.0,
+          "reward_per_request": 0.19,
+          "spent_cost": 300.0,
+          "coverage": 0.3,
+          "answered_count": 30
+        },
+        {
+          "run": "B",
+          "episode_id": "val_19",
+          "total_reward": 23.0,
+          "reward_per_request": 0.23,
+          "spent_cost": 300.0,
+          "coverage": 0.29,
+          "answered_count": 29
+        }
+      ]
+    }
+  ],
+  "first_logged_loss_equal": {
+    "env_step": 1001,
+    "loss": 0.11861326545476913,
+    "gradient_step": 1
+  },
+  "first_logged_loss_difference": {
+    "A": {
+      "env_step": 1002,
+      "loss": 0.10508286207914352,
+      "gradient_step": 2
+    },
+    "B": {
+      "env_step": 1002,
+      "loss": 0.10508284717798233,
+      "gradient_step": 2
+    },
+    "absolute_difference": 1.4901161193847656e-08
+  },
+  "first_training_episode_summary_difference_excluding_loss": {
+    "A": {
+      "episode": 22,
+      "total_reward": 20.0,
+      "spent_cost": 300.0,
+      "answered_count": 37,
+      "skip_count": 63
+    },
+    "B": {
+      "episode": 22,
+      "total_reward": 19.0,
+      "spent_cost": 299.5,
+      "answered_count": 36,
+      "skip_count": 64
+    }
+  },
+  "A_detailed_trace_provided": false,
+  "first_different_action_between_A_and_B": null
+}

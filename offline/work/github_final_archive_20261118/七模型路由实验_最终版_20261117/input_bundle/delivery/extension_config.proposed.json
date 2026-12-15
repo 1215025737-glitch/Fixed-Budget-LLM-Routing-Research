@@ -1,0 +1,125 @@
+{
+  "status": "PROPOSED_EXTENSION_V1_NOT_FINAL_APPROVAL",
+  "scope": "train_only_text_predictor_pilot_then_budget_routing_extension",
+  "base_source_commit": "69f2f4d45fd0184268edd5cc02bb8cc2ba976dbd",
+  "base_config_sha256": "38c664e79baefa4ffd060f982a4bea8290a142f55896af9ce1054552b803d948",
+  "models": [
+    "mistralai/mistral-7b-chat",
+    "WizardLM/WizardLM-13B-V1.2",
+    "mistralai/mixtral-8x7b-chat",
+    "zero-one-ai/Yi-34B-Chat",
+    "claude-instant-v1",
+    "gpt-3.5-turbo-1106",
+    "gpt-4-1106-preview"
+  ],
+  "costs": [
+    1,
+    1.5,
+    3,
+    4,
+    4,
+    5,
+    50
+  ],
+  "budget": 300,
+  "episode_length": 100,
+  "source": {
+    "train_rows": 6025,
+    "train_sha256": "ee5c699bad8c996fb55a51afe9cb29d5bdf80c9f660338a4e4fb1b6fc47525db"
+  },
+  "predictor_feature_version": "tfidf_lr_pred7_oof_v1",
+  "predictor": {
+    "input": "full_question_including_options_and_instruction",
+    "folds": 3,
+    "fold_seed": 1601,
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_features": 15000,
+      "sublinear_tf": true
+    },
+    "estimator": "seven_independent_binary_logistic_regressions",
+    "C": 1.0,
+    "max_iter": 1000,
+    "solver": "liblinear",
+    "class_weight": null,
+    "calibration": "not_claimed"
+  },
+  "proposed_state_version": "budget_progress_charlen_pred7_v1",
+  "state_dim": 10,
+  "action_dim": 8,
+  "state_order": [
+    "remaining_budget/300",
+    "remaining_requests/100",
+    "full_question_characters/1000",
+    "predicted_score_action_0",
+    "predicted_score_action_1",
+    "predicted_score_action_2",
+    "predicted_score_action_3",
+    "predicted_score_action_4",
+    "predicted_score_action_5",
+    "predicted_score_action_6"
+  ],
+  "dqn_initial_settings": {
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "activation": "ReLU",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "gamma": 1.0,
+    "batch_size": 64,
+    "replay_capacity": 20000,
+    "warmup_env_steps": 1000,
+    "train_every_env_steps": 1,
+    "target_sync_gradient_steps": 500,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_env_steps": 20000,
+    "loss": "SmoothL1/Huber",
+    "gradient_clip_norm": 10.0,
+    "smoke_episodes": 30,
+    "formal_episodes_per_seed": 500,
+    "validate_every_episodes": 25
+  },
+  "train_seeds": [
+    0,
+    1,
+    2
+  ],
+  "rule": {
+    "name": "predicted_reserve_rule",
+    "score": "p_i - lambda * public_cost_i",
+    "lambda_candidates": [
+      0,
+      0.002,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.5,
+      1
+    ],
+    "selection": "development/validation reward then lower cost then smaller lambda",
+    "reserve": "budget-cost >= (remaining_requests-1)*min_cost",
+    "fallback": "affordable set if no reserved action; skip only if none affordable"
+  },
+  "evaluation_status": "discuss_before_new_final_scoring_existing_test_is_seen",
+  "data_included": [
+    "train_only"
+  ],
+  "no_formal_pilot_run_in_delivery": true,
+  "notes": [
+    "Proposed extension; old A07 applies to old experiment only.",
+    "Do not replace the original frozen configuration or checkpoint files.",
+    "Predictor diagnostics do not prove routing uplift.",
+    "All external evaluation data already used for old model selection/results is seen.",
+    "Do not claim an independently untouched test by reshuffling known records."
+  ]
+}

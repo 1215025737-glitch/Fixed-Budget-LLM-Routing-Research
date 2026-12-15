@@ -1,0 +1,13 @@
+{
+  "judge_log_original_sha256": "3144946a18891ad6981da039e738daf96729c740afcf3688490259c510153931",
+  "calls": 611,
+  "fields_retained": [
+    "request_id",
+    "action",
+    "model",
+    "input",
+    "output",
+    "http_status",
+    "estimated_millionths_cny"
+  ]
+}

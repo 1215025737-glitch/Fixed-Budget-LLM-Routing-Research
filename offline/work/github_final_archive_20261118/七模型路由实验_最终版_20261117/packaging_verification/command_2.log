@@ -1,0 +1,6 @@
+{"weight": 0.01, "score": 0.6358333333333334, "mean_cost": 300.0}
+{"weight": 0.03, "score": 0.6351666666666667, "mean_cost": 300.0}
+{"weight": 0.06, "score": 0.6363333333333333, "mean_cost": 300.0}
+{"weight": 0.1, "score": 0.6403333333333333, "mean_cost": 300.0}
+{"weight": 0.2, "score": 0.644, "mean_cost": 299.94166666666666}
+Frozen Q weight: 0.2

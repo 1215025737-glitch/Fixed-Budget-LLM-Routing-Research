@@ -1,0 +1,98 @@
+{
+  "budget": 7500,
+  "unit": "total_tokens",
+  "models": [
+    "Qwen/Qwen3.5-9B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.5-35B-A3B",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-30B-A3B-Instruct-2507"
+  ],
+  "episode_length": 50,
+  "output_caps": [
+    48,
+    256,
+    48,
+    48,
+    48,
+    48
+  ],
+  "source_files": {
+    "train": {
+      "path": "qwen-six-2000-token-final/data/scored/train.jsonl",
+      "sha256": "8e6fa674473559d9d3cf961f0ebed77e708e152e3c12566a0014a653267aba72"
+    },
+    "val": {
+      "path": "qwen-six-2000-token-final/data/scored/val.jsonl",
+      "sha256": "31d67535429a29b3c73bb22adbad6246752beb606d916438454c09c73fc788a9"
+    },
+    "test": {
+      "path": "qwen-six-2000-token-final/data/scored/test.jsonl",
+      "sha256": "dce326c9af3cd66464af1b04cd903f11ea96fde0531c6e4dc01a422bf93e25db"
+    }
+  },
+  "rates": {
+    "Qwen/Qwen3.5-9B": [
+      "0.5",
+      "4"
+    ],
+    "Qwen/Qwen3.5-27B": [
+      "0.6",
+      "4.8"
+    ],
+    "Qwen/Qwen3.5-35B-A3B": [
+      "0.4",
+      "3.2"
+    ],
+    "Qwen/Qwen3-14B": [
+      "0.5",
+      "2"
+    ],
+    "Qwen/Qwen3-32B": [
+      "1",
+      "4"
+    ],
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": [
+      "0.7",
+      "2.8"
+    ]
+  },
+  "splits": {
+    "train": {
+      "rows": 2400,
+      "original_prefix": 1200,
+      "additional_rows": 1200,
+      "sha256": "9a63a892aef491f6c574943ef435fff698c7fc078f61fdda7bd1e46b2ad0f8db",
+      "episode_manifest_sha256": "73c08817c000392cb19dd951870f84100d517da3bf025ce73008a99fcec03a13",
+      "status_counts": {
+        "ok": 14398,
+        "refused": 2
+      }
+    },
+    "val": {
+      "rows": 600,
+      "original_prefix": 300,
+      "additional_rows": 300,
+      "sha256": "498ec62098f3b20bf16ce931f81dbbc6c14955b802e9a6c345b91c10c36d0119",
+      "episode_manifest_sha256": "a6add90eed93d44b46791d7f7d70d6b220cb6990fac6ec63bd417d9c25fba85a",
+      "status_counts": {
+        "ok": 3600
+      }
+    },
+    "test": {
+      "rows": 1000,
+      "original_prefix": 500,
+      "additional_rows": 500,
+      "sha256": "7065ef7469c2774645a14a94f098832b64d3cceca327c44c839f9d93acda74f1",
+      "episode_manifest_sha256": "a841407812f80de48eccf156564568e7ccd011a1c6541a7ef11fb9d39ea507b1",
+      "status_counts": {
+        "ok": 6000
+      }
+    }
+  },
+  "historical_test_prefix": 500,
+  "new_test_suffix": 500,
+  "additional_attempt_sha256": "17e03444c73c00a2f98c2169771f47fd9472c9404a6af63738b3ed42eca3e7ba",
+  "additional_reuse_sources_sha256": "a311e183bebd9d054586043b724750e7b5e93e92b48f39e427e04f5577704fbb"
+}

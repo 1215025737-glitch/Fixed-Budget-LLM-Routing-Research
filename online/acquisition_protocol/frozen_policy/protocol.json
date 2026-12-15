@@ -1,0 +1,108 @@
+{
+  "task": "MMLU-Pro six-Qwen offline replay, 5,000 total charged tokens per 50-question episode",
+  "models_in_action_order": [
+    "Qwen/Qwen3.5-9B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.5-35B-A3B",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-30B-A3B-Instruct-2507"
+  ],
+  "cost_units": "total prompt plus completion tokens",
+  "output_token_reservations_in_model_order": [
+    48,
+    256,
+    48,
+    48,
+    48,
+    48
+  ],
+  "nominal_rates_in_model_order": {
+    "Qwen/Qwen3.5-9B": [
+      "0.5",
+      "4"
+    ],
+    "Qwen/Qwen3.5-27B": [
+      "0.6",
+      "4.8"
+    ],
+    "Qwen/Qwen3.5-35B-A3B": [
+      "0.4",
+      "3.2"
+    ],
+    "Qwen/Qwen3-14B": [
+      "0.5",
+      "2"
+    ],
+    "Qwen/Qwen3-32B": [
+      "1",
+      "4"
+    ],
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": [
+      "0.7",
+      "2.8"
+    ]
+  },
+  "reference_tokens_for_score_normalization": 211.26,
+  "original_prompt_sha256": "27a9a9b029b3bf7e09ade9ab23fa93a77b22fbbb926106e1e91293c863166dbd",
+  "repair_protocol_sha256": "4ab72dbdbc17ce826d15fb8094d048c394376cf62cc4437512e0c9e5590219e3",
+  "question_pool": {
+    "unique_questions": 500,
+    "episodes": 10,
+    "questions_per_episode": 50
+  },
+  "fixed_text_rule_with_skip": {
+    "lambda": 0.025,
+    "skip_threshold": 0.5,
+    "validation_accuracy": 0.35,
+    "validation_rows": 300
+  },
+  "dynamic_text_rule": {
+    "base_penalty": 0.15,
+    "sensitivity": 1.0,
+    "skip_threshold": 0.05
+  },
+  "dqn": {
+    "gamma": 1.0,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "validation_selected_checkpoint_episodes": {
+      "0": 550,
+      "1": 575,
+      "2": 500
+    },
+    "config_sha256": "5243f562789917b04ee801f50d8ba7a26dd5a78c796bd8621d6eb68d65e49430"
+  },
+  "predictor_sha256": "6571a5b92a58826c3ea23adf29bd4de813c1c14406507326bfc5abd2ec8f76ec",
+  "frozen_selection_sha256": "5e792cd0f210c6da2c04cba9e3a199e1d8d2e1850ab671481080f06b67b17553",
+  "reference_test_results": {
+    "fixed_text": {
+      "accuracy_pct": 27.200000000000003,
+      "coverage_pct": 41.2,
+      "answered_accuracy_pct": 66.01941747572816,
+      "charged_tokens_per_50": 4553.2
+    },
+    "fixed_text_with_skip": {
+      "accuracy_pct": 35.6,
+      "coverage_pct": 46.6,
+      "answered_accuracy_pct": 76.39484978540773,
+      "charged_tokens_per_50": 4496.9
+    },
+    "dynamic_text_with_skip": {
+      "accuracy_pct": 34.2,
+      "coverage_pct": 50.6,
+      "answered_accuracy_pct": 67.58893280632411,
+      "charged_tokens_per_50": 4456.7
+    },
+    "dqn": {
+      "accuracy_pct": 32.666666666666664,
+      "coverage_pct": 46.53333333333333,
+      "answered_accuracy_pct": 70.21120399807418,
+      "charged_tokens_per_50": 4483.2
+    }
+  },
+  "status": "New-question evaluation plan. Historical reference results are not new-sample results."
+}

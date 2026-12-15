@@ -1,0 +1,8 @@
+{
+  "dataset_sha256": {
+    "train": "9a63a892aef491f6c574943ef435fff698c7fc078f61fdda7bd1e46b2ad0f8db",
+    "val": "498ec62098f3b20bf16ce931f81dbbc6c14955b802e9a6c345b91c10c36d0119"
+  },
+  "group": "six_token",
+  "source_protocol_sha256": "fb605dfcc29b683d956a8c3512059f49449900ef141600d181ae609851719795"
+}

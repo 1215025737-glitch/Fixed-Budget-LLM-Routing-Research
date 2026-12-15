@@ -1,0 +1,59 @@
+{
+  "scope": "validation search before any test scoring",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "episodes_per_seed": 500,
+  "candidates": [
+    {
+      "id": "c00",
+      "family": "text",
+      "lr": 0.001,
+      "decay": 20000
+    },
+    {
+      "id": "c01",
+      "family": "text",
+      "lr": 0.0003,
+      "decay": 10000
+    },
+    {
+      "id": "c02",
+      "family": "text",
+      "lr": 0.0003,
+      "decay": 20000
+    },
+    {
+      "id": "c03",
+      "family": "text",
+      "lr": 0.001,
+      "decay": 5000
+    },
+    {
+      "id": "c04",
+      "family": "length",
+      "lr": 0.001,
+      "decay": 10000
+    },
+    {
+      "id": "c05",
+      "family": "length",
+      "lr": 0.0003,
+      "decay": 10000
+    },
+    {
+      "id": "c06",
+      "family": "blend",
+      "lr": 0.0003,
+      "decay": 10000
+    }
+  ],
+  "selection": [
+    "highest three-seed mean validation reward",
+    "lowest mean validation cost",
+    "smallest candidate ID"
+  ],
+  "test": "frozen winner and fixed baselines, previously used v5 test manifest"
+}

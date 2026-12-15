@@ -1,0 +1,74 @@
+{
+  "dataset": "MMLU-Pro",
+  "budget_mode": "cny",
+  "episode_length": 50,
+  "budget_per_episode_micro": 5853,
+  "model_order": [
+    "Pro/Qwen/Qwen2.5-7B-Instruct",
+    "Qwen/Qwen2.5-14B-Instruct",
+    "Qwen/Qwen2.5-32B-Instruct"
+  ],
+  "rates_cny_per_million": {
+    "Pro/Qwen/Qwen2.5-7B-Instruct": [
+      "0.35",
+      "0.35"
+    ],
+    "Qwen/Qwen2.5-14B-Instruct": [
+      "0.70",
+      "0.70"
+    ],
+    "Qwen/Qwen2.5-32B-Instruct": [
+      "1.26",
+      "1.26"
+    ]
+  },
+  "splits": {
+    "train": {
+      "rows": 1200,
+      "sha256": "51e084f61e811f2669037997bfb92a3ed3f09308bb8728c0925cbbba8873b589",
+      "status_counts": {
+        "Pro/Qwen/Qwen2.5-7B-Instruct": {
+          "ok": 1200
+        },
+        "Qwen/Qwen2.5-14B-Instruct": {
+          "ok": 1200
+        },
+        "Qwen/Qwen2.5-32B-Instruct": {
+          "ok": 1200
+        }
+      }
+    },
+    "val": {
+      "rows": 300,
+      "sha256": "b0d12de72e12a0b3097b4c4138ccc2ef8422371220399cd72c901db37aeecf8a",
+      "status_counts": {
+        "Pro/Qwen/Qwen2.5-7B-Instruct": {
+          "ok": 300
+        },
+        "Qwen/Qwen2.5-14B-Instruct": {
+          "ok": 299,
+          "refused": 1
+        },
+        "Qwen/Qwen2.5-32B-Instruct": {
+          "ok": 300
+        }
+      }
+    },
+    "test": {
+      "rows": 500,
+      "sha256": "d31a94d4aeb64944b2b53f4848a69960de4c05f07ecb06f9118bbdcd1f912fea",
+      "status_counts": {
+        "Pro/Qwen/Qwen2.5-7B-Instruct": {
+          "ok": 500
+        },
+        "Qwen/Qwen2.5-14B-Instruct": {
+          "ok": 499,
+          "refused": 1
+        },
+        "Qwen/Qwen2.5-32B-Instruct": {
+          "ok": 500
+        }
+      }
+    }
+  }
+}

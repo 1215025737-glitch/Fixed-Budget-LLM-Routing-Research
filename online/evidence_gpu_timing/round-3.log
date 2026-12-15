@@ -1,0 +1,88 @@
+Training shaped
+Parallel CUDA DQN started with 3 independent seeds.
+CUDA DQN episode 25/600: validation [261, 220, 232] (1.3s)
+CUDA DQN episode 50/600: validation [243, 276, 235] (2.5s)
+CUDA DQN episode 75/600: validation [219, 262, 264] (3.7s)
+CUDA DQN episode 100/600: validation [273, 270, 255] (4.9s)
+CUDA DQN episode 125/600: validation [263, 265, 257] (6.0s)
+CUDA DQN episode 150/600: validation [264, 256, 260] (7.2s)
+CUDA DQN episode 175/600: validation [263, 273, 268] (8.4s)
+CUDA DQN episode 200/600: validation [286, 284, 270] (9.7s)
+CUDA DQN episode 225/600: validation [276, 235, 279] (10.8s)
+CUDA DQN episode 250/600: validation [283, 262, 282] (11.9s)
+CUDA DQN episode 275/600: validation [281, 275, 278] (13.0s)
+CUDA DQN episode 300/600: validation [292, 264, 275] (14.1s)
+CUDA DQN episode 325/600: validation [266, 279, 284] (15.3s)
+CUDA DQN episode 350/600: validation [296, 280, 272] (16.5s)
+CUDA DQN episode 375/600: validation [290, 276, 293] (17.6s)
+CUDA DQN episode 400/600: validation [298, 295, 292] (18.7s)
+CUDA DQN episode 425/600: validation [291, 280, 292] (19.9s)
+CUDA DQN episode 450/600: validation [286, 282, 279] (21.0s)
+CUDA DQN episode 475/600: validation [272, 290, 290] (22.0s)
+CUDA DQN episode 500/600: validation [293, 290, 297] (23.2s)
+CUDA DQN episode 525/600: validation [288, 290, 292] (24.3s)
+CUDA DQN episode 550/600: validation [288, 280, 294] (25.4s)
+CUDA DQN episode 575/600: validation [291, 277, 297] (26.5s)
+CUDA DQN episode 600/600: validation [300, 290, 293] (27.7s)
+DQN seed 0: selected episode 600, accuracy 0.5000
+DQN seed 1: selected episode 400, accuracy 0.4917
+DQN seed 2: selected episode 500, accuracy 0.4950
+Training scaled
+Parallel CUDA DQN started with 3 independent seeds.
+CUDA DQN episode 25/600: validation [229, 227, 215] (1.0s)
+CUDA DQN episode 50/600: validation [262, 251, 256] (2.1s)
+CUDA DQN episode 75/600: validation [251, 258, 252] (3.2s)
+CUDA DQN episode 100/600: validation [268, 259, 264] (4.3s)
+CUDA DQN episode 125/600: validation [275, 260, 272] (5.5s)
+CUDA DQN episode 150/600: validation [267, 254, 272] (6.5s)
+CUDA DQN episode 175/600: validation [278, 273, 283] (7.7s)
+CUDA DQN episode 200/600: validation [271, 280, 278] (8.8s)
+CUDA DQN episode 225/600: validation [274, 267, 284] (10.0s)
+CUDA DQN episode 250/600: validation [284, 269, 284] (11.1s)
+CUDA DQN episode 275/600: validation [285, 262, 291] (12.2s)
+CUDA DQN episode 300/600: validation [284, 276, 286] (13.4s)
+CUDA DQN episode 325/600: validation [276, 276, 289] (14.5s)
+CUDA DQN episode 350/600: validation [291, 278, 287] (15.6s)
+CUDA DQN episode 375/600: validation [284, 276, 286] (16.7s)
+CUDA DQN episode 400/600: validation [292, 281, 292] (17.8s)
+CUDA DQN episode 425/600: validation [286, 280, 288] (19.0s)
+CUDA DQN episode 450/600: validation [283, 285, 283] (20.1s)
+CUDA DQN episode 475/600: validation [279, 292, 287] (21.2s)
+CUDA DQN episode 500/600: validation [292, 286, 294] (22.4s)
+CUDA DQN episode 525/600: validation [288, 283, 287] (23.6s)
+CUDA DQN episode 550/600: validation [285, 283, 295] (24.8s)
+CUDA DQN episode 575/600: validation [288, 283, 289] (26.0s)
+CUDA DQN episode 600/600: validation [292, 288, 283] (27.1s)
+DQN seed 0: selected episode 500, accuracy 0.4867
+DQN seed 1: selected episode 475, accuracy 0.4867
+DQN seed 2: selected episode 550, accuracy 0.4917
+Training scaled_double
+Parallel CUDA DQN started with 3 independent seeds.
+CUDA DQN episode 25/600: validation [235, 210, 212] (1.0s)
+CUDA DQN episode 50/600: validation [258, 243, 240] (2.2s)
+CUDA DQN episode 75/600: validation [254, 257, 255] (3.4s)
+CUDA DQN episode 100/600: validation [271, 256, 262] (4.5s)
+CUDA DQN episode 125/600: validation [272, 264, 271] (5.6s)
+CUDA DQN episode 150/600: validation [270, 265, 264] (6.8s)
+CUDA DQN episode 175/600: validation [274, 287, 280] (7.9s)
+CUDA DQN episode 200/600: validation [265, 283, 280] (9.1s)
+CUDA DQN episode 225/600: validation [273, 274, 287] (10.2s)
+CUDA DQN episode 250/600: validation [284, 274, 278] (11.3s)
+CUDA DQN episode 275/600: validation [279, 273, 289] (12.5s)
+CUDA DQN episode 300/600: validation [277, 270, 285] (13.6s)
+CUDA DQN episode 325/600: validation [268, 285, 292] (14.7s)
+CUDA DQN episode 350/600: validation [284, 285, 284] (15.8s)
+CUDA DQN episode 375/600: validation [278, 282, 288] (17.0s)
+CUDA DQN episode 400/600: validation [283, 282, 294] (18.1s)
+CUDA DQN episode 425/600: validation [284, 275, 291] (19.3s)
+CUDA DQN episode 450/600: validation [285, 288, 289] (20.4s)
+CUDA DQN episode 475/600: validation [283, 294, 296] (21.7s)
+CUDA DQN episode 500/600: validation [287, 286, 295] (23.0s)
+CUDA DQN episode 525/600: validation [288, 291, 293] (24.3s)
+CUDA DQN episode 550/600: validation [280, 289, 290] (25.5s)
+CUDA DQN episode 575/600: validation [286, 286, 295] (26.6s)
+CUDA DQN episode 600/600: validation [294, 290, 290] (27.8s)
+DQN seed 0: selected episode 600, accuracy 0.4900
+DQN seed 1: selected episode 475, accuracy 0.4900
+DQN seed 2: selected episode 475, accuracy 0.4933
+[{'name': 'original', 'correct': 261.3333333333333, 'tokens': 83586.66666666667}, {'name': 'shaped', 'correct': 297.3333333333333, 'tokens': 80501.33333333333}, {'name': 'scaled', 'correct': 293, 'tokens': 80244.66666666667}, {'name': 'scaled_double', 'correct': 294.6666666666667, 'tokens': 80362}]

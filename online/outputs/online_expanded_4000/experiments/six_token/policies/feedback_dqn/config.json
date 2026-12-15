@@ -1,0 +1,104 @@
+{
+  "action_dim": 7,
+  "budget_per_episode_tokens": 7500,
+  "budget_rule": "Lower cap selected on fixed-model validation coverage",
+  "budget_unit": "tokens",
+  "costs": "total_prompt_and_completion_tokens",
+  "dataset_sha256": {
+    "train": "9a63a892aef491f6c574943ef435fff698c7fc078f61fdda7bd1e46b2ad0f8db",
+    "val": "498ec62098f3b20bf16ce931f81dbbc6c14955b802e9a6c345b91c10c36d0119"
+  },
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "dqn": {
+    "activation": "ReLU",
+    "batch_size": 64,
+    "epsilon_decay_env_steps": 10000,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 1.0,
+    "gradient_clip_norm": 10.0,
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "learning_rate": 0.0003,
+    "loss": "SmoothL1/Huber",
+    "optimizer": "Adam",
+    "replay_capacity": 60000,
+    "target_sync_gradient_steps": 1000,
+    "train_every_env_steps": 1,
+    "warmup_env_steps": 500
+  },
+  "dqn_seeds": [
+    0,
+    1,
+    2
+  ],
+  "episode_length": 50,
+  "fee_reporting": "Only usage-backed nominal fees enter observed_cost_cny.",
+  "max_question_bytes": 1800,
+  "missing_usage_assumption": "An observed HTTP 451 refusal keeps the token reservation and gives no reward.",
+  "models": [
+    "Qwen/Qwen3.5-9B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.5-35B-A3B",
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-30B-A3B-Instruct-2507"
+  ],
+  "output_token_reservations": [
+    48,
+    256,
+    48,
+    48,
+    48,
+    48
+  ],
+  "rates": {
+    "Qwen/Qwen3-14B": [
+      "0.5",
+      "2"
+    ],
+    "Qwen/Qwen3-30B-A3B-Instruct-2507": [
+      "0.7",
+      "2.8"
+    ],
+    "Qwen/Qwen3-32B": [
+      "1",
+      "4"
+    ],
+    "Qwen/Qwen3.5-27B": [
+      "0.6",
+      "4.8"
+    ],
+    "Qwen/Qwen3.5-35B-A3B": [
+      "0.4",
+      "3.2"
+    ],
+    "Qwen/Qwen3.5-9B": [
+      "0.5",
+      "4"
+    ]
+  },
+  "reference_model": null,
+  "reference_tokens": 211.26,
+  "reserve_per_future_request_tokens": 2161,
+  "selection_every": 25,
+  "state_dim": 15,
+  "state_version": "api_six_15_tokens_feedback_v1",
+  "text_cost_penalties": [
+    0,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "text_oof_seed": 1601,
+  "text_probability_features": "six constant zero columns",
+  "torch_version": "2.11.0+cu128",
+  "training_backend": "cuda_graph",
+  "training_episodes_per_seed": 600,
+  "validate_every": 25
+}
