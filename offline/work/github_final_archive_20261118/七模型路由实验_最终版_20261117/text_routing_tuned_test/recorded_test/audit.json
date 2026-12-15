@@ -1,0 +1,44 @@
+{
+  "budget_reward_ledger_verified_steps": 56000,
+  "groups": 28,
+  "paired_episodes": 20,
+  "mean_advantage_over_length": 0.0013333333333333363,
+  "paired_episode_bootstrap_95_interval": [
+    -0.0009999999999999788,
+    0.0036666666666666627
+  ],
+  "comparison_by_episode_after_averaging_seeds": {
+    "loss": 5,
+    "win": 9,
+    "tie": 6
+  },
+  "guided_seed_test": [
+    {
+      "run_id": 23,
+      "method": "dqn_reserve_guided",
+      "policy_seed": null,
+      "training_seed": 0,
+      "score": 0.6475,
+      "mean_cost": 299.725,
+      "coverage": 1.0
+    },
+    {
+      "run_id": 25,
+      "method": "dqn_reserve_guided",
+      "policy_seed": null,
+      "training_seed": 1,
+      "score": 0.6495000000000001,
+      "mean_cost": 299.4,
+      "coverage": 1.0
+    },
+    {
+      "run_id": 27,
+      "method": "dqn_reserve_guided",
+      "policy_seed": null,
+      "training_seed": 2,
+      "score": 0.6509999999999999,
+      "mean_cost": 299.325,
+      "coverage": 1.0
+    }
+  ]
+}
